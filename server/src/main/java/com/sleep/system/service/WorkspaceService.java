@@ -76,6 +76,7 @@ public class WorkspaceService {
         result.put("continueListening", continueListening());
         result.put("mixes", mixes());
         result.put("morningCheckin", morningCheckin());
+        result.put("moodTrend", moodTrend(records));
         result.put("rituals", rituals());
         return result;
     }
@@ -381,6 +382,43 @@ public class WorkspaceService {
         vo.put("mood", checkin.getMood());
         vo.put("note", checkin.getNote());
         return vo;
+    }
+
+    /**
+     * 近 14 天晨间打卡与当晚睡眠记录的关联样本
+     */
+    private List<Map<String, Object>> moodTrend(List<SleepRecord> records) {
+        Long userId = UserContext.requireUserId();
+        LocalDate start = LocalDate.now().minusDays(13);
+        List<MorningCheckin> checkins = morningCheckinMapper.selectList(new LambdaQueryWrapper<MorningCheckin>()
+                .eq(MorningCheckin::getUserId, userId)
+                .ge(MorningCheckin::getCheckinDate, start)
+                .orderByAsc(MorningCheckin::getCheckinDate));
+        Map<LocalDate, SleepRecord> recordMap = records.stream()
+                .collect(Collectors.toMap(SleepRecord::getSleepDate, item -> item, (a, b) -> a));
+        List<Map<String, Object>> list = new ArrayList<>();
+        for (MorningCheckin checkin : checkins) {
+            SleepRecord record = recordMap.get(checkin.getCheckinDate());
+            if (record == null) {
+                record = records.stream()
+                        .filter(item -> !item.getSleepDate().isAfter(checkin.getCheckinDate()))
+                        .findFirst()
+                        .orElse(null);
+            }
+            if (record == null) {
+                continue;
+            }
+            Map<String, Object> item = new LinkedHashMap<>();
+            item.put("date", checkin.getCheckinDate().format(DATE_FMT));
+            item.put("label", checkin.getCheckinDate().getMonthValue() + " 月 "
+                    + checkin.getCheckinDate().getDayOfMonth() + " 日");
+            item.put("mood", checkin.getMood());
+            item.put("energy", checkin.getEnergy());
+            item.put("hours", round(record.getTotalMinutes() / 60.0, 1));
+            item.put("score", record.getScore());
+            list.add(item);
+        }
+        return list;
     }
 
     private Map<String, Object> rituals() {

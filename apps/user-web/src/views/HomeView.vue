@@ -291,6 +291,125 @@
                 </section>
 
                 <section
+                    v-show="!layout.hidden.includes('weekly')"
+                    class="card bento-card span-8 weekly-card"
+                    :class="{ dragging: dragKey === 'weekly', 'drag-over': dragOverKey === 'weekly' }"
+                    :style="cardStyle('weekly')"
+                    :draggable="layoutEditing"
+                    @dragstart="onDragStart('weekly', $event)"
+                    @dragover.prevent="onDragOver('weekly')"
+                    @drop.prevent="onDrop('weekly')"
+                    @dragend="onDragEnd"
+                >
+                    <button v-if="layoutEditing" class="card-hide" title="隐藏模块" @click.stop="toggleCard('weekly')">
+                        <AppIcon name="close" :size="12" />
+                    </button>
+                    <span v-if="layoutEditing" class="drag-handle"><AppIcon name="grid" :size="12" />拖动</span>
+                    <div class="section-head">
+                        <div class="row gap-8">
+                            <span class="weekly-badge"><AppIcon name="calendar" :size="15" /></span>
+                            <h3 class="section-title">睡眠周报</h3>
+                            <span class="tag tag-gray">近 7 天</span>
+                        </div>
+                        <button class="link link-muted" @click="router.push('/sleep/trend')">
+                            趋势分析<AppIcon name="right" :size="14" />
+                        </button>
+                    </div>
+                    <div class="weekly-body">
+                        <div class="weekly-summary">
+                            <div class="weekly-score">
+                                <b>{{ data.weekly.avgScore }}</b>
+                                <span>{{ data.weekly.scoreLevel }}</span>
+                            </div>
+                            <div class="weekly-stats">
+                                <span>
+                                    <i>平均时长</i>
+                                    <b>{{ data.weekly.avgHours }}h</b>
+                                    <em :class="{ down: data.weekly.hoursDelta < 0 }">
+                                        {{ data.weekly.hoursDelta >= 0 ? '+' : '' }}{{ data.weekly.hoursDelta }}h
+                                    </em>
+                                </span>
+                                <span>
+                                    <i>深睡占比</i>
+                                    <b>{{ weeklyReport.deepRate }}%</b>
+                                    <em>理想 20-25%</em>
+                                </span>
+                                <span>
+                                    <i>记录天数</i>
+                                    <b>{{ data.weekly.recordDays }}/7</b>
+                                    <em>连续 {{ data.streakDays }} 天</em>
+                                </span>
+                            </div>
+                            <div class="weekly-best">
+                                <span v-if="weeklyReport.best">
+                                    最佳 <b>{{ weeklyReport.best.date.slice(5).replace('-', '.') }}</b> · {{ weeklyReport.best.score }} 分
+                                </span>
+                                <span v-if="weeklyReport.worst">
+                                    最低 <b>{{ weeklyReport.worst.date.slice(5).replace('-', '.') }}</b> · {{ weeklyReport.worst.score }} 分
+                                </span>
+                            </div>
+                        </div>
+                        <div class="weekly-chart">
+                            <div class="weekly-bars">
+                                <div v-for="day in data.trend7" :key="day.date" class="weekly-bar-col">
+                                    <span class="weekly-bar-hours">{{ day.hours > 0 ? `${day.hours}h` : '—' }}</span>
+                                    <div class="weekly-bar-track">
+                                        <span
+                                            class="weekly-bar"
+                                            :style="{ height: `${barHeight(day)}%`, background: barColor(day) }"
+                                        />
+                                    </div>
+                                    <span class="weekly-day">{{ day.label }}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section
+                    v-show="!layout.hidden.includes('achievements')"
+                    class="card bento-card span-4 achievements-card"
+                    :class="{ dragging: dragKey === 'achievements', 'drag-over': dragOverKey === 'achievements' }"
+                    :style="cardStyle('achievements')"
+                    :draggable="layoutEditing"
+                    @dragstart="onDragStart('achievements', $event)"
+                    @dragover.prevent="onDragOver('achievements')"
+                    @drop.prevent="onDrop('achievements')"
+                    @dragend="onDragEnd"
+                >
+                    <button v-if="layoutEditing" class="card-hide" title="隐藏模块" @click.stop="toggleCard('achievements')">
+                        <AppIcon name="close" :size="12" />
+                    </button>
+                    <span v-if="layoutEditing" class="drag-handle"><AppIcon name="grid" :size="12" />拖动</span>
+                    <div class="section-head">
+                        <div class="row gap-8">
+                            <span class="achieve-badge"><AppIcon name="target" :size="15" /></span>
+                            <h3 class="card-title">成就徽章</h3>
+                        </div>
+                        <span class="tag">{{ unlockedBadges.length }}/{{ badges.length }}</span>
+                    </div>
+                    <div class="badge-grid">
+                        <div
+                            v-for="badge in badges"
+                            :key="badge.key"
+                            class="badge-item"
+                            :class="{ locked: !badge.unlocked }"
+                            :title="`${badge.name} · ${badge.desc}（${badge.progress}%）`"
+                        >
+                            <span class="badge-medal"><AppIcon :name="badge.icon" :size="17" /></span>
+                            <span class="badge-name">{{ badge.name }}</span>
+                        </div>
+                    </div>
+                    <div v-if="nextBadge" class="badge-progress">
+                        <div class="badge-progress-head">
+                            <span>下一个：{{ nextBadge.name }}</span>
+                            <span>{{ nextBadge.progress }}%</span>
+                        </div>
+                        <div class="badge-progress-bar"><span :style="{ width: `${nextBadge.progress}%` }" /></div>
+                    </div>
+                </section>
+
+                <section
                     v-show="!layout.hidden.includes('todo')"
                     class="card bento-card span-5 todo-card"
                     :class="{ dragging: dragKey === 'todo', 'drag-over': dragOverKey === 'todo' }"
@@ -438,6 +557,56 @@
                     </section>
 
                     <section
+                        v-show="!layout.hidden.includes('prescription')"
+                        class="card bento-card span-5 prescription-card"
+                        :class="{ dragging: dragKey === 'prescription', 'drag-over': dragOverKey === 'prescription' }"
+                        :style="cardStyle('prescription')"
+                        :draggable="layoutEditing"
+                        @dragstart="onDragStart('prescription', $event)"
+                        @dragover.prevent="onDragOver('prescription')"
+                        @drop.prevent="onDrop('prescription')"
+                        @dragend="onDragEnd"
+                    >
+                        <button v-if="layoutEditing" class="card-hide" title="隐藏模块" @click.stop="toggleCard('prescription')">
+                            <AppIcon name="close" :size="12" />
+                        </button>
+                        <span v-if="layoutEditing" class="drag-handle"><AppIcon name="grid" :size="12" />拖动</span>
+                        <div class="section-head">
+                            <div class="row gap-8">
+                                <span class="prescription-badge"><AppIcon name="sparkle" :size="15" /></span>
+                                <h3 class="card-title">今晚睡眠处方</h3>
+                            </div>
+                            <span class="prescription-count">{{ prescriptionDoneCount }}/{{ prescriptionSteps.length }}</span>
+                        </div>
+                        <p class="prescription-sub">为 {{ data.bedtime.remindTime }} 就寝定制，完成三步更易入睡</p>
+                        <ul class="prescription-list">
+                            <li v-for="step in prescriptionSteps" :key="step.key">
+                                <button
+                                    class="prescription-step"
+                                    :class="{ done: isPrescriptionDone(step.key) }"
+                                    @click="togglePrescription(step.key)"
+                                >
+                                    <span class="step-check">
+                                        <AppIcon :name="isPrescriptionDone(step.key) ? 'check' : 'circle'" :size="13" />
+                                    </span>
+                                    <span class="step-time">{{ step.time }}</span>
+                                    <span class="step-main">
+                                        <b>{{ step.title }}</b>
+                                        <i>{{ step.sub }}</i>
+                                    </span>
+                                    <AppIcon :name="step.icon" :size="16" class="step-icon" />
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="prescription-foot">
+                            <div class="prescription-progress"><span :style="{ width: `${prescriptionProgress}%` }" /></div>
+                            <button class="btn btn-soft prescription-cta" @click="startSleep">
+                                <AppIcon name="play" :size="13" />开始助眠
+                            </button>
+                        </div>
+                    </section>
+
+                    <section
                         v-show="!layout.hidden.includes('records')"
                         class="card bento-card span-7 records-card"
                         :class="{ dragging: dragKey === 'records', 'drag-over': dragOverKey === 'records' }"
@@ -541,6 +710,65 @@
                             <p class="plan-empty">还没有进行中的计划，选一个适合你的节奏。</p>
                             <button class="btn btn-soft btn-block" @click="router.push('/plans')">去看看计划</button>
                         </template>
+                    </section>
+
+                    <section
+                        v-show="!layout.hidden.includes('mood')"
+                        class="card bento-card span-7 mood-card"
+                        :class="{ dragging: dragKey === 'mood', 'drag-over': dragOverKey === 'mood' }"
+                        :style="cardStyle('mood')"
+                        :draggable="layoutEditing"
+                        @dragstart="onDragStart('mood', $event)"
+                        @dragover.prevent="onDragOver('mood')"
+                        @drop.prevent="onDrop('mood')"
+                        @dragend="onDragEnd"
+                    >
+                        <button v-if="layoutEditing" class="card-hide" title="隐藏模块" @click.stop="toggleCard('mood')">
+                            <AppIcon name="close" :size="12" />
+                        </button>
+                        <span v-if="layoutEditing" class="drag-handle"><AppIcon name="grid" :size="12" />拖动</span>
+                        <div class="section-head">
+                            <div class="row gap-8">
+                                <span class="mood-badge"><AppIcon name="heart" :size="15" /></span>
+                                <h3 class="card-title">心情与睡眠</h3>
+                            </div>
+                            <span class="tag tag-gray">{{ moodSamples }} 组样本</span>
+                        </div>
+                        <template v-if="moodUnlocked && moodInsight">
+                            <p class="mood-insight" :class="moodInsight.tone">
+                                <AppIcon name="sparkle" :size="13" />
+                                <span>{{ moodInsight.text }}</span>
+                            </p>
+                            <div class="mood-chart">
+                                <div v-for="group in moodGroups" :key="group.level" class="mood-col">
+                                    <span class="mood-score">{{ group.count ? group.avgScore : '—' }}</span>
+                                    <div class="mood-bar-track">
+                                        <span
+                                            class="mood-bar"
+                                            :class="`level-${group.level}`"
+                                            :style="{ height: group.count ? `${Math.max(8, group.avgScore)}%` : '6%' }"
+                                        />
+                                    </div>
+                                    <span class="mood-face">{{ group.label }}</span>
+                                    <span class="mood-count">{{ group.count }} 次</span>
+                                </div>
+                            </div>
+                            <p class="mood-foot">
+                                心情与睡眠评分的相关系数 r = {{ moodCorrelation.toFixed(2) }}
+                                <i>{{ moodCorrelation >= 0.3 ? '正相关' : moodCorrelation <= -0.3 ? '负相关' : '关联较弱' }}</i>
+                            </p>
+                        </template>
+                        <div v-else class="mood-empty">
+                            <div class="mood-empty-visual">
+                                <span v-for="(height, index) in [34, 56, 46, 70, 88, 76, 94]" :key="index" :style="{ height: `${height}%` }" />
+                            </div>
+                            <div class="mood-empty-copy">
+                                <p>再完成 {{ Math.max(0, 3 - moodSamples) }} 次晨间打卡，解锁心情与睡眠的关联分析</p>
+                                <button class="btn btn-soft btn-sm" @click="openMorning">
+                                    <AppIcon name="sun" :size="13" />立即打卡
+                                </button>
+                            </div>
+                        </div>
                     </section>
 
                     <section
@@ -780,11 +1008,15 @@ const DEFAULT_ORDER = [
     'insight',
     'ritual',
     'butler',
+    'weekly',
+    'achievements',
     'overview',
     'plan',
+    'prescription',
     'chart',
     'todo',
     'records',
+    'mood',
     'continue',
     'quick',
     'recommend'
@@ -794,17 +1026,21 @@ const CARD_META: Record<string, { label: string }> = {
     insight: { label: '睡眠洞察' },
     ritual: { label: '睡前仪式' },
     butler: { label: '智能管家' },
+    weekly: { label: '睡眠周报' },
+    achievements: { label: '成就徽章' },
     overview: { label: '昨晚概览' },
     plan: { label: '今日计划' },
+    prescription: { label: '睡眠处方' },
     chart: { label: '7 日趋势' },
     todo: { label: '服务待办' },
     records: { label: '最近记录' },
+    mood: { label: '心情与睡眠' },
     continue: { label: '继续收听' },
     quick: { label: '快捷入口' },
     recommend: { label: '为你推荐' }
 }
 
-const LAYOUT_KEY = 'sleep.workbench.layout.v2'
+const LAYOUT_KEY = 'sleep.workbench.layout.v3'
 const layout = reactive<{ order: string[]; hidden: string[] }>({
     order: [...DEFAULT_ORDER],
     hidden: []
@@ -817,6 +1053,8 @@ const counters = reactive({ score: 0, avgHours: 0, avgScore: 0, streak: 0 })
 const clock = ref(Date.now())
 const heroIn = ref(false)
 const butlerAnswer = ref('')
+const PRESCRIPTION_KEY = 'sleep.prescription'
+const prescriptionDone = ref<string[]>([])
 let counterFrame = 0
 let clockTimer = 0
 
@@ -993,6 +1231,263 @@ function minutesUntil(value: string) {
     if (diff < 0) diff += 24 * 60
     return diff
 }
+
+const weeklyReport = computed(() => {
+    const days = data.value?.trend7 || []
+    const valid = days.filter((day: any) => Number(day.score) > 0)
+    const totalHours = valid.reduce((sum: number, day: any) => sum + Number(day.hours || 0), 0)
+    const deepMinutes = valid.reduce((sum: number, day: any) => sum + Number(day.deep || 0), 0)
+    const best = valid.slice().sort((a: any, b: any) => Number(b.score) - Number(a.score))[0] || null
+    const worst = valid.slice().sort((a: any, b: any) => Number(a.score) - Number(b.score))[0] || null
+    return {
+        deepRate: totalHours > 0 ? Math.round((deepMinutes * 100) / (totalHours * 60)) : 0,
+        best,
+        worst
+    }
+})
+
+function barHeight(day: any) {
+    const hours = Number(day?.hours || 0)
+    if (hours <= 0) return 4
+    return Math.max(8, Math.round(Math.min(1, hours / 9) * 100))
+}
+
+function barColor(day: any) {
+    const score = Number(day?.score || 0)
+    if (!score) return 'var(--fill)'
+    const color = scoreColor(score)
+    return `linear-gradient(180deg, ${color} 0%, ${color}88 100%)`
+}
+
+const badges = computed(() => {
+    const d = data.value
+    if (!d) return []
+    const valid = (d.trend7 || []).filter((day: any) => Number(day.score) > 0)
+    const streak = Number(d.streakDays || 0)
+    const earlyCount = valid.filter((day: any) => {
+        const bed = Number(day.bedMinutes || 0)
+        return bed > 6 * 60 && bed <= 23 * 60
+    }).length
+    const deepRate = night.value?.deepRate || 0
+    const ritualDone = d.rituals.total > 0 && d.rituals.doneCount >= d.rituals.total
+    return [
+        {
+            key: 'record',
+            name: '记录新星',
+            desc: '完成首次睡眠记录',
+            icon: 'checkCircle',
+            unlocked: d.recent.length > 0 || valid.length > 0,
+            progress: d.recent.length > 0 ? 100 : 0
+        },
+        {
+            key: 'streak7',
+            name: '连续 7 天',
+            desc: '连续记录 7 天',
+            icon: 'fire',
+            unlocked: streak >= 7,
+            progress: Math.min(100, Math.round((streak * 100) / 7))
+        },
+        {
+            key: 'streak30',
+            name: '坚持 30 天',
+            desc: '连续记录 30 天',
+            icon: 'bolt',
+            unlocked: streak >= 30,
+            progress: Math.min(100, Math.round((streak * 100) / 30))
+        },
+        {
+            key: 'early',
+            name: '早睡达人',
+            desc: '近 7 天有 3 天 23 点前入睡',
+            icon: 'moon',
+            unlocked: earlyCount >= 3,
+            progress: Math.min(100, Math.round((earlyCount * 100) / 3))
+        },
+        {
+            key: 'deep',
+            name: '深睡达人',
+            desc: '单晚深睡占比达到 20%',
+            icon: 'wave',
+            unlocked: deepRate >= 20,
+            progress: Math.min(100, Math.round((deepRate * 100) / 20))
+        },
+        {
+            key: 'regular',
+            name: '规律之星',
+            desc: '睡眠规律性达到 85 分',
+            icon: 'target',
+            unlocked: d.regularity >= 85,
+            progress: Math.min(100, d.regularity)
+        },
+        {
+            key: 'full',
+            name: '周报全勤',
+            desc: '一周记录满 7 天',
+            icon: 'calendar',
+            unlocked: d.weekly.recordDays >= 7,
+            progress: Math.min(100, Math.round(((d.weekly.recordDays || 0) * 100) / 7))
+        },
+        {
+            key: 'ritual',
+            name: '仪式大师',
+            desc: '完成今日全部睡前仪式',
+            icon: 'sparkle',
+            unlocked: ritualDone,
+            progress: d.rituals.progress
+        }
+    ]
+})
+
+const unlockedBadges = computed(() => badges.value.filter((badge) => badge.unlocked))
+
+const nextBadge = computed(
+    () => badges.value.filter((badge) => !badge.unlocked).sort((a, b) => b.progress - a.progress)[0] || null
+)
+
+function shiftClock(value: string, minutes: number) {
+    const [hour, minute] = (value || '22:30').split(':').map(Number)
+    if (Number.isNaN(hour) || Number.isNaN(minute)) return value
+    const total = (((hour * 60 + minute + minutes) % 1440) + 1440) % 1440
+    return `${String(Math.floor(total / 60)).padStart(2, '0')}:${String(total % 60).padStart(2, '0')}`
+}
+
+const prescriptionSteps = computed(() => {
+    const d = data.value
+    if (!d) return []
+    const latency = Number(d.bedtime.latencyMinutes || 0)
+    const debt = Number(d.sleepDebt.hours || 0)
+    const deepRate = night.value?.deepRate || 0
+    return [
+        {
+            key: 'wind',
+            time: shiftClock(d.bedtime.remindTime, -30),
+            title: debt > 2 ? '提前 30 分钟放下手机' : '调暗灯光，放下手机',
+            sub: `为 ${d.bedtime.remindTime} 就寝留出缓冲`,
+            icon: 'moon'
+        },
+        {
+            key: 'body',
+            time: shiftClock(d.bedtime.remindTime, -10),
+            title: latency > 30 ? '4-7-8 呼吸练习 3 组' : deepRate < 20 ? '温水泡脚或淋浴' : '拉伸放松 5 分钟',
+            sub: latency > 30 ? '帮助缩短入睡时间' : '降低核心体温，加深睡眠',
+            icon: latency > 30 ? 'wave' : 'heart'
+        },
+        {
+            key: 'sound',
+            time: d.bedtime.targetSleepTime,
+            title: '播放 15 分钟白噪音',
+            sub: `目标 ${d.bedtime.targetSleepTime} 前入睡`,
+            icon: 'headphone'
+        }
+    ]
+})
+
+const prescriptionDoneCount = computed(
+    () => prescriptionSteps.value.filter((step) => prescriptionDone.value.includes(step.key)).length
+)
+
+const prescriptionProgress = computed(() =>
+    prescriptionSteps.value.length ? Math.round((prescriptionDoneCount.value * 100) / prescriptionSteps.value.length) : 0
+)
+
+function isPrescriptionDone(key: string) {
+    return prescriptionDone.value.includes(key)
+}
+
+function todayKey() {
+    const now = new Date()
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
+}
+
+function loadPrescription() {
+    try {
+        const raw = localStorage.getItem(PRESCRIPTION_KEY)
+        if (!raw) return
+        const saved = JSON.parse(raw)
+        if (saved?.date === todayKey() && Array.isArray(saved.done)) {
+            prescriptionDone.value = saved.done
+        }
+    } catch (error) {
+        // 忽略损坏的本地数据
+    }
+}
+
+function savePrescription() {
+    try {
+        localStorage.setItem(PRESCRIPTION_KEY, JSON.stringify({ date: todayKey(), done: prescriptionDone.value }))
+    } catch (error) {
+        // 忽略隐私模式下的存储异常
+    }
+}
+
+function togglePrescription(key: string) {
+    const index = prescriptionDone.value.indexOf(key)
+    if (index >= 0) {
+        prescriptionDone.value.splice(index, 1)
+    } else {
+        prescriptionDone.value.push(key)
+    }
+    savePrescription()
+}
+
+const moodPoints = computed(() =>
+    (data.value?.moodTrend || []).filter((item: any) => Number(item.score) > 0 && Number(item.mood) > 0)
+)
+
+const moodSamples = computed(() => moodPoints.value.length)
+
+const moodGroups = computed(() =>
+    [1, 2, 3, 4, 5].map((level) => {
+        const points = moodPoints.value.filter((item: any) => Number(item.mood) === level)
+        const avgScore = points.length
+            ? Math.round(points.reduce((sum: number, item: any) => sum + Number(item.score), 0) / points.length)
+            : 0
+        return { level, label: moodLabel(level), count: points.length, avgScore }
+    })
+)
+
+const moodUnlocked = computed(() => moodSamples.value >= 3)
+
+const moodCorrelation = computed(() => {
+    const points = moodPoints.value
+    const total = points.length
+    if (total < 3) return 0
+    const avgMood = points.reduce((sum: number, item: any) => sum + Number(item.mood), 0) / total
+    const avgScore = points.reduce((sum: number, item: any) => sum + Number(item.score), 0) / total
+    let covariance = 0
+    let varianceMood = 0
+    let varianceScore = 0
+    points.forEach((item: any) => {
+        const moodDiff = Number(item.mood) - avgMood
+        const scoreDiff = Number(item.score) - avgScore
+        covariance += moodDiff * scoreDiff
+        varianceMood += moodDiff * moodDiff
+        varianceScore += scoreDiff * scoreDiff
+    })
+    if (!varianceMood || !varianceScore) return 0
+    return covariance / Math.sqrt(varianceMood * varianceScore)
+})
+
+const moodInsight = computed(() => {
+    if (!moodUnlocked.value) return null
+    const highGroups = moodGroups.value.filter((group) => group.level >= 4)
+    const lowGroups = moodGroups.value.filter((group) => group.level <= 2)
+    const highCount = highGroups.reduce((sum, group) => sum + group.count, 0)
+    const lowCount = lowGroups.reduce((sum, group) => sum + group.count, 0)
+    if (highCount > 0 && lowCount > 0) {
+        const highAvg = highGroups.reduce((sum, group) => sum + group.avgScore * group.count, 0) / highCount
+        const lowAvg = lowGroups.reduce((sum, group) => sum + group.avgScore * group.count, 0) / lowCount
+        const diff = Math.round(highAvg - lowAvg)
+        if (diff > 0) {
+            return { tone: 'good', text: `心情放松的早晨，睡眠评分平均高 ${diff} 分` }
+        }
+        if (diff < 0) {
+            return { tone: 'warn', text: '心情与睡眠评分的关联还不明显，继续记录更多样本' }
+        }
+        return { tone: 'neutral', text: '心情与睡眠评分基本持平' }
+    }
+    return { tone: 'neutral', text: `已积累 ${moodSamples.value} 组样本，继续记录能看到更清晰的趋势` }
+})
 
 function animateCounters() {
     cancelAnimationFrame(counterFrame)
@@ -1285,6 +1780,7 @@ function openRecommend(item: any) {
 
 onMounted(() => {
     loadLayout()
+    loadPrescription()
     clockTimer = window.setInterval(() => {
         clock.value = Date.now()
     }, 30000)
@@ -1543,8 +2039,10 @@ onBeforeUnmount(() => {
 
 .record-head,
 .record-row {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(76px, 1.5fr) minmax(46px, 0.9fr) minmax(42px, 0.8fr) minmax(34px, 0.6fr) minmax(56px, 1.1fr) 40px;
     align-items: center;
+    column-gap: 8px;
     padding: 0 12px;
 }
 
@@ -1554,8 +2052,9 @@ onBeforeUnmount(() => {
     background: var(--fill-2);
     border-radius: 8px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 600;
+    white-space: nowrap;
 }
 
 .record-row {
@@ -1575,19 +2074,17 @@ onBeforeUnmount(() => {
 }
 
 .col-date {
-    width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
-.col-duration {
-    width: 110px;
-}
-
+.col-duration,
 .col-bed {
-    width: 110px;
+    white-space: nowrap;
 }
 
 .col-score {
-    width: 110px;
     display: flex;
     align-items: center;
     gap: 6px;
@@ -1604,15 +2101,14 @@ onBeforeUnmount(() => {
 }
 
 .col-stage {
-    flex: 1;
     min-width: 0;
-    max-width: 150px;
 }
 
 .col-action {
-    width: 80px;
     color: var(--brand);
     font-size: 12px;
+    text-align: right;
+    white-space: nowrap;
 }
 
 .plan-card {
@@ -3179,6 +3675,562 @@ onBeforeUnmount(() => {
     transform: translateX(-50%) translateY(0);
 }
 
+/* ---------- 睡眠周报 ---------- */
+.weekly-card {
+    padding: 20px;
+}
+
+.weekly-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #6c6ae8, #ff7ac6);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(108, 106, 232, 0.3);
+}
+
+.weekly-body {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.weekly-summary {
+    display: flex;
+    flex-direction: column;
+}
+
+.weekly-score {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.weekly-score b {
+    font-size: 38px;
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+}
+
+.weekly-score span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.weekly-stats {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.weekly-stats span {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.weekly-stats i {
+    width: 52px;
+    flex-shrink: 0;
+    font-style: normal;
+}
+
+.weekly-stats b {
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.weekly-stats em {
+    font-style: normal;
+    font-size: 10px;
+    color: var(--muted-2);
+}
+
+.weekly-stats em.down {
+    color: var(--danger);
+}
+
+.weekly-best {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+.weekly-best b {
+    color: var(--ink-2);
+}
+
+.weekly-chart {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 2px;
+}
+
+.weekly-bars {
+    flex: 1;
+    height: 146px;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 7px;
+}
+
+.weekly-bar-col {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.weekly-bar-hours {
+    color: var(--muted-2);
+    font-size: 9.5px;
+}
+
+.weekly-bar-track {
+    flex: 1;
+    width: 100%;
+    border-radius: 8px;
+    background: var(--fill-2);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.weekly-bar {
+    width: 100%;
+    border-radius: 7px 7px 3px 3px;
+    transition: height 0.6s cubic-bezier(0.22, 0.8, 0.32, 1);
+}
+
+.weekly-day {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* ---------- 成就徽章 ---------- */
+.achievements-card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.achieve-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #ffb340, #ff7ac6);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge-grid {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 6px;
+}
+
+.badge-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.badge-medal {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #6c6ae8, #9a98ff);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 14px rgba(108, 106, 232, 0.32);
+    transition: transform 0.18s ease;
+}
+
+.badge-item:hover .badge-medal {
+    transform: translateY(-2px);
+}
+
+.badge-item.locked .badge-medal {
+    background: var(--fill);
+    color: var(--muted-2);
+    box-shadow: none;
+}
+
+.badge-name {
+    color: var(--ink-2);
+    font-size: 9.5px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.badge-item.locked .badge-name {
+    color: var(--muted-2);
+}
+
+.badge-progress {
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.badge-progress-head {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.badge-progress-bar {
+    margin-top: 6px;
+    height: 5px;
+    border-radius: 999px;
+    background: var(--fill);
+    overflow: hidden;
+}
+
+.badge-progress-bar span {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #6c6ae8, #9a98ff);
+    transition: width 0.4s ease;
+}
+
+/* ---------- 今晚睡眠处方 ---------- */
+.prescription-card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.prescription-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: var(--brand-soft);
+    color: var(--brand);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.prescription-count {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.prescription-sub {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.prescription-list {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.prescription-step {
+    width: 100%;
+    padding: 9px 10px;
+    border-radius: 11px;
+    border: 1px solid transparent;
+    background: var(--fill-2);
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-align: left;
+    transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.prescription-step:hover {
+    border-color: var(--line);
+}
+
+.prescription-step.done {
+    opacity: 0.62;
+}
+
+.step-check {
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--muted-2);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.prescription-step.done .step-check {
+    background: var(--success-soft);
+    border-color: transparent;
+    color: var(--success-deep);
+}
+
+.step-time {
+    width: 38px;
+    flex-shrink: 0;
+    color: var(--brand);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.step-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.step-main b {
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.step-main i {
+    color: var(--muted);
+    font-size: 10px;
+    font-style: normal;
+}
+
+.step-icon {
+    color: var(--muted-2);
+    flex-shrink: 0;
+}
+
+.prescription-foot {
+    margin-top: auto;
+    padding-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.prescription-progress {
+    flex: 1;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--fill);
+    overflow: hidden;
+}
+
+.prescription-progress span {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #6c6ae8, #9a98ff);
+    transition: width 0.3s ease;
+}
+
+.prescription-cta {
+    height: 32px;
+    padding: 0 14px;
+    border-radius: 9px;
+    font-size: 11px;
+}
+
+/* ---------- 心情与睡眠 ---------- */
+.mood-card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.mood-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #34c759, #5e5ce6);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mood-insight {
+    margin-top: 12px;
+    padding: 9px 11px;
+    border-radius: 10px;
+    background: var(--brand-soft-2);
+    color: var(--ink-2);
+    font-size: 11px;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.mood-insight .app-icon {
+    color: var(--brand);
+}
+
+.mood-insight.good {
+    background: var(--success-soft);
+    color: var(--success-deep);
+}
+
+.mood-insight.warn {
+    background: var(--warn-soft);
+    color: var(--warn-deep);
+}
+
+.mood-insight.good .app-icon,
+.mood-insight.warn .app-icon {
+    color: inherit;
+}
+
+.mood-chart {
+    margin-top: 14px;
+    height: 150px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    align-items: end;
+}
+
+.mood-col {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.mood-score {
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.mood-bar-track {
+    flex: 1;
+    width: 100%;
+    max-width: 44px;
+    border-radius: 10px;
+    background: var(--fill-2);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.mood-bar {
+    width: 100%;
+    border-radius: 9px 9px 4px 4px;
+    background: linear-gradient(180deg, #7b79f2, #5e5ce6);
+    transition: height 0.6s cubic-bezier(0.22, 0.8, 0.32, 1);
+}
+
+.mood-bar.level-1 {
+    background: linear-gradient(180deg, #c7c5ff, #7b79f2);
+}
+
+.mood-bar.level-2 {
+    background: linear-gradient(180deg, #b9b8f5, #8e8cf0);
+}
+
+.mood-bar.level-4 {
+    background: linear-gradient(180deg, #8ed9a6, #34c759);
+}
+
+.mood-bar.level-5 {
+    background: linear-gradient(180deg, #5be59b, #34c759);
+}
+
+.mood-face {
+    color: var(--ink-2);
+    font-size: 10px;
+}
+
+.mood-count {
+    color: var(--muted-2);
+    font-size: 9px;
+}
+
+.mood-foot {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.mood-foot i {
+    margin-left: 4px;
+    color: var(--brand);
+    font-style: normal;
+}
+
+.mood-empty {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.mood-empty-visual {
+    width: 92px;
+    height: 84px;
+    padding: 0 4px;
+    border-radius: 10px;
+    background: var(--fill-2);
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.mood-empty-visual span {
+    flex: 1;
+    border-radius: 4px 4px 0 0;
+    background: linear-gradient(180deg, var(--muted-2), var(--line));
+    opacity: 0.6;
+}
+
+.mood-empty-copy p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.mood-empty-copy .btn {
+    margin-top: 8px;
+    height: 30px;
+    padding: 0 12px;
+    border-radius: 8px;
+    font-size: 11px;
+}
+
 @keyframes heroIn {
     from {
         opacity: 0;
@@ -3219,6 +4271,19 @@ onBeforeUnmount(() => {
     .span-7,
     .span-8 {
         grid-column: auto;
+    }
+
+    .bento .records-card {
+        grid-column: 1 / -1;
+    }
+
+    .weekly-body {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .weekly-bars {
+        height: 118px;
     }
 
     .hero-title {
@@ -3297,6 +4362,28 @@ onBeforeUnmount(() => {
     .dock {
         right: 16px;
         bottom: 16px;
+    }
+}
+
+@media (max-width: 700px) {
+    .record-head,
+    .record-row {
+        grid-template-columns: minmax(78px, 1.4fr) minmax(46px, 0.8fr) minmax(34px, 0.6fr) minmax(48px, 1fr) 36px;
+        column-gap: 6px;
+    }
+
+    .col-bed {
+        display: none;
+    }
+
+    .badge-grid {
+        gap: 10px 4px;
+    }
+
+    .mood-empty {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
     }
 }
 </style>

@@ -6,6 +6,7 @@
 
 | 端 | 技术 |
 | --- | --- |
+| 用户端 PC Web | Vue3 + TypeScript + Vite + vue-router + Pinia + axios（1440 基准） |
 | 用户端 | HTML + Vue3 + Vite + vue-router + Pinia（375 基准，纯 H5） |
 | 管理端 | HTML + Vue3 + Vite + vue-router + Pinia + Element Plus（1440 基准） |
 | 服务端 | Java 21 + SpringBoot 3 + SpringMVC + MyBatis-Plus（SSM 分层） |
@@ -18,12 +19,12 @@
 Sleep-System/
 ├─ docs/                  原型设计文档、项目实施路线文档
 ├─ apps/
+│  ├─ user-web/           用户端 PC Web
 │  ├─ user-h5/            用户端移动 H5
 │  └─ admin-web/          管理后台 PC Web
 ├─ server/                SpringBoot 服务端
 ├─ db/                    建库脚本与初始化数据
-├─ package.json           pnpm workspace 根配置
-└─ pnpm-workspace.yaml    工作区声明
+└─ package.json           npm 启动/构建脚本入口
 ```
 
 ## 端口
@@ -34,32 +35,64 @@ Sleep-System/
 | 8080 | 后端 API |
 | 5173 | 用户端 H5 |
 | 5174 | 管理后台 |
+| 5175 | 用户端 PC Web |
 
 前端通过 Vite 代理将 `/api` 转发至 `http://127.0.0.1:8080`。
 
 ## 启动方式
 
-前置：JDK 21、Maven 3.9+、Node 20+、pnpm、MySQL 8。
+前置：JDK 21、Maven 3.9+、Node 20+、npm、MySQL 8。
+
+### 1. 初始化数据库（首次执行）
 
 ```bash
-# 1. 初始化数据库（首次执行）
 mysql -u root -p < db/01-schema.sql
 mysql -u root -p sleep_system < db/02-seed.sql
-
-# 2. 安装前端依赖（根目录）
-pnpm install
-
-# 3. 启动后端
-cd server && mvn spring-boot:run
-
-# 4. 启动用户端
-pnpm dev:user
-
-# 5. 启动管理端
-pnpm dev:admin
+mysql -u root -p < db/03-pc-schema.sql
+mysql -u root -p sleep_system < db/04-pc-seed.sql
 ```
 
-默认管理员账号：`admin` / `admin123`（首次登录后请修改）。
+### 2. 安装依赖
+
+三个前端工程各自独立安装（在项目根目录执行）：
+
+```bash
+cd apps/user-web  && npm install
+cd ../user-h5     && npm install
+cd ../admin-web   && npm install
+```
+
+### 3. 启动后端
+
+```bash
+cd server
+mvn spring-boot:run
+```
+
+后端启动在 `http://localhost:8080`。
+
+### 4. 启动前端
+
+在项目根目录执行，各端独立启动：
+
+```bash
+npm run dev:web     # 用户端 PC Web   http://localhost:5175
+npm run dev:h5      # 用户端移动 H5   http://localhost:5173
+npm run dev:admin   # 管理后台 PC Web  http://localhost:5174
+```
+
+构建命令：
+
+```bash
+npm run build:web
+npm run build:h5
+npm run build:admin
+```
+
+登录账号：
+
+- 用户端 PC Web：`13888992046`，验证码登录（开发环境验证码固定为 `123456`）
+- 管理后台：`admin` / `admin123`（首次登录后请修改）
 
 > 数据库连接配置位于 `server/src/main/resources/application-local.yml`，该文件不纳入版本管理。
 
