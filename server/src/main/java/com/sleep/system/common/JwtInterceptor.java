@@ -18,6 +18,12 @@ public class JwtInterceptor implements HandlerInterceptor {
         if (token != null && token.startsWith("Bearer ")) {
             token = token.substring(7);
         }
+        if (token == null || token.isBlank()) {
+            if (request.getRequestURI().startsWith("/api/pc/ai/")) {
+                return true;
+            }
+            throw new BusinessException(401, "请先登录");
+        }
         JwtUtil.Claims claims = JwtUtil.parse(token);
         UserContext.set(new LoginUser(claims.subjectId(), claims.type()));
         return true;

@@ -958,6 +958,8 @@
                 </div>
             </div>
         </transition>
+
+        <AiAssistant />
     </div>
 </template>
 
@@ -965,6 +967,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import AppIcon from '../components/AppIcon.vue'
+import AiAssistant from '../components/AiAssistant.vue'
 import ProgressRing from '../components/ProgressRing.vue'
 import LineChart from '../components/LineChart.vue'
 import StageBar from '../components/StageBar.vue'

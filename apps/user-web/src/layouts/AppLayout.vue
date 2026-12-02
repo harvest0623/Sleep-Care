@@ -4,9 +4,7 @@
             <div class="sidebar-top">
                 <div class="brand">
                     <div class="brand-main">
-                        <div class="brand-logo">
-                            <AppIcon name="moon" :size="17" />
-                        </div>
+                        <BrandMark :size="32" />
                         <span class="brand-name">夜栖</span>
                     </div>
                     <span class="brand-badge">Web</span>
@@ -156,6 +154,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AppIcon from '../components/AppIcon.vue'
+import BrandMark from '../components/BrandMark.vue'
 import { contentApi, messageApi } from '../api'
 import { readUser } from '../api/http'
 import { useUserStore } from '../stores/user'
@@ -326,17 +325,6 @@ onBeforeUnmount(() => {
     display: flex;
     align-items: center;
     gap: 10px;
-}
-
-.brand-logo {
-    width: 32px;
-    height: 32px;
-    border-radius: 10px;
-    background: var(--brand);
-    color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 .brand-name {

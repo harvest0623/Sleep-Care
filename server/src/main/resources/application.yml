@@ -25,6 +25,14 @@ mybatis-plus:
             logic-delete-value: 1
             logic-not-delete-value: 0
 
+sleep:
+    ai:
+        deepseek:
+            api-key: ${DEEPSEEK_API:}
+            base-url: https://api.deepseek.com
+            model: deepseek-chat
+            temperature: 0.4
+
 logging:
     level:
         com.sleep.system: debug

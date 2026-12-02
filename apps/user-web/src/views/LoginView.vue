@@ -293,6 +293,8 @@
                 </label>
             </section>
         </div>
+
+        <AiAssistant />
     </div>
 </template>
 
@@ -300,6 +302,7 @@
 import { ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AppIcon from '../components/AppIcon.vue'
+import AiAssistant from '../components/AiAssistant.vue'
 import { authApi } from '../api'
 import { useUserStore } from '../stores/user'
 import { toast } from '../utils/toast'

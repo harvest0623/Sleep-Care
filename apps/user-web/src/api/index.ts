@@ -106,3 +106,8 @@ export const workspaceApi = {
         http.post('/pc/workspace/morning-checkin', data),
     toggleRitual: (key: string) => http.post(`/pc/workspace/rituals/${key}/toggle`)
 }
+
+export const aiApi = {
+    chat: (message: string, history: Array<{ role: string; content: string }>) =>
+        http.post('/pc/ai/chat', { message, history }, { timeout: 60000 })
+}
