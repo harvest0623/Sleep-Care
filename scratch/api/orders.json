@@ -1,0 +1,120 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 3,
+      "orderNo": "SO202603100003",
+      "orderType": "商品",
+      "totalAmount": 129,
+      "payAmount": 129,
+      "discountAmount": 0,
+      "status": "待付款",
+      "receiver": "张小夜",
+      "phone": "138****2046",
+      "address": "上海市徐汇区漕溪北路 88 号 1203 室",
+      "remark": null,
+      "payTime": null,
+      "createdAt": "2026-12-01T15:01:15",
+      "items": [
+        {
+          "id": 4,
+          "orderId": 3,
+          "productId": 2,
+          "productName": "3D 遮光眼罩 · 云朵版",
+          "coverColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)",
+          "price": 129,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "orderNo": "SO202603060002",
+      "orderType": "商品",
+      "totalAmount": 399,
+      "payAmount": 359,
+      "discountAmount": 40,
+      "status": "待收货",
+      "receiver": "张小夜",
+      "phone": "138****2046",
+      "address": "上海市徐汇区漕溪北路 88 号 1203 室",
+      "remark": "工作日送货",
+      "payTime": "2026-11-28T15:01:15",
+      "createdAt": "2026-11-28T15:01:15",
+      "items": [
+        {
+          "id": 3,
+          "orderId": 2,
+          "productId": 7,
+          "productName": "白噪音助眠音箱",
+          "coverColor": "linear-gradient(135deg,#2F3E63,#6D7FB8)",
+          "price": 399,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "orderNo": "SO202602280001",
+      "orderType": "商品",
+      "totalAmount": 288,
+      "payAmount": 268,
+      "discountAmount": 20,
+      "status": "已完成",
+      "receiver": "张小夜",
+      "phone": "138****2046",
+      "address": "上海市徐汇区漕溪北路 88 号 1203 室",
+      "remark": null,
+      "payTime": "2026-11-20T15:01:15",
+      "createdAt": "2026-11-20T15:01:15",
+      "items": [
+        {
+          "id": 1,
+          "orderId": 1,
+          "productId": 2,
+          "productName": "3D 遮光眼罩 · 云朵版",
+          "coverColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)",
+          "price": 129,
+          "quantity": 1
+        },
+        {
+          "id": 2,
+          "orderId": 1,
+          "productId": 5,
+          "productName": "凉感天丝枕套",
+          "coverColor": "linear-gradient(135deg,#204B3D,#6C9A72)",
+          "price": 159,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "orderNo": "SO202602150004",
+      "orderType": "商品",
+      "totalAmount": 199,
+      "payAmount": 179,
+      "discountAmount": 20,
+      "status": "已退款",
+      "receiver": "张小夜",
+      "phone": "138****2046",
+      "address": "上海市徐汇区漕溪北路 88 号 1203 室",
+      "remark": "香味不合适",
+      "payTime": "2026-11-14T15:01:15",
+      "createdAt": "2026-11-13T15:01:15",
+      "items": [
+        {
+          "id": 5,
+          "orderId": 4,
+          "productId": 1,
+          "productName": "夜栖助眠香薰礼盒",
+          "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+          "price": 199,
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "timestamp": 1796196334395
+}

@@ -1,0 +1,184 @@
+- frame | "W-24 PC 我的订单与售后" | w=1440 h=1132 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1132 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-账户" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="账户" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-个人中心" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="个人中心" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-我的订单" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center justify=space_between | bg=rgb(238, 238, 251) | r=9
+        - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="我的订单" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+        - frame | "角标" | w=16 h=16 | layout=horizontal pad=[0,4,0,4] align=center justify=center | bg=rgb(255, 59, 48) | r=9999
+          - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(255, 255, 255) | fs=9 | fw=600 | lh=1.3
+      - frame | "导航-我的预约" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的预约" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-我的收藏" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的收藏" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-会员中心" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="会员中心" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+          - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="个人中心" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="我的订单" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "搜索框" | w=320 h=36 | layout=horizontal gap=8 pad=[0,12,0,12] align=center | bg=rgb(245, 245, 247) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="搜索订单号或商品名" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "头像" | w=32 h=32 | bg=rgb(242, 242, 247) | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "页头" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[0,0,16,0]
+          - rectangle | "图层" | w=fill_container h=fit_content | text="我的订单" | color=rgb(29, 29, 31) | fs=24 | fw=600 | lh=1.3 | ls=0
+          - rectangle | "图层" | w=fill_container h=fit_content | text="共 12 笔订单 · 1 笔待付款 · 1 笔待收货" | color=rgb(142, 142, 147) | fs=13 | lh=1.5
+        - frame | "状态 Tab 栏" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[0,0,20,0] align=center justify=space_between
+          - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - frame | "Tab-全部" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(29, 29, 31) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="全部" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+            - frame | "Tab-待付款" | w=fit_content h=32 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="待付款" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+              - frame | "计数" | w=16 h=16 | layout=horizontal pad=[0,4,0,4] align=center justify=center | bg=rgb(255, 59, 48) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(255, 255, 255) | fs=9 | fw=600 | lh=1.3
+            - frame | "Tab-待发货" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="待发货" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - frame | "Tab-待收货" | w=fit_content h=32 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="待收货" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+              - frame | "计数" | w=16 h=16 | layout=horizontal pad=[0,4,0,4] align=center justify=center | bg=rgb(255, 59, 48) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(255, 255, 255) | fs=9 | fw=600 | lh=1.3
+            - frame | "Tab-已完成" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="已完成" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - frame | "Tab-售后" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="售后" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "时间筛选" | w=fit_content h=32 | layout=horizontal gap=6 pad=[0.57,12.57,0.57,12.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=13 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="近 3 个月" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=13 | ff=remixicon | lh=1.5
+        - frame | "订单列表" | w=fill_container h=fit_content | layout=vertical gap=16
+          - frame | "订单卡-待付款" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "订单头部" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[0,0,12,0] align=center justify=space_between
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="订单号 NX20240314008241" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "分隔点" | w=3 h=3 | bg=rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 14 日 20:31 下单" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+              - frame | "状态标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(255, 244, 229) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="待付款 · 剩 14:32 自动取消" | color=rgb(178, 106, 0) | fs=11 | fw=600 | lh=1.5
+            - frame | "订单内容行" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[12.57,0,12,0] align=center | border=1,0,0,0px rgb(242, 242, 247)
+              - rectangle | "商品图" | w=76 h=76 | bg=rgb(242, 242, 247) | r=12 | fs=16 | lh=1.5
+              - frame | "信息" | w=fill_container h=fit_content | layout=vertical
+                - rectangle | "图层" | w=fill_container h=fit_content | text="超声波助眠香薰机" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="雾白 · 主机 + 精油 · × 1" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                  - frame | "店铺行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=11 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖官方旗舰店" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+              - frame | "金额区" | w=120 h=fit_content | layout=vertical gap=2 align=end
+                - rectangle | "图层" | w=fit_content h=fit_content | text="应付" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥239.00" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+              - frame | "操作组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                - frame | "取消订单" | w=fit_content h=32 | layout=horizontal pad=[0.57,14.57,0.57,14.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="取消订单" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - frame | "去支付" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(94, 92, 230) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="去支付" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+          - frame | "订单卡-待收货" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "订单头部" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[0,0,12,0] align=center justify=space_between
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="订单号 NX20240313007120" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "分隔点" | w=3 h=3 | bg=rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 13 日 09:12 下单" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+              - frame | "状态标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="待收货 · 运输中" | color=rgb(94, 92, 230) | fs=11 | fw=600 | lh=1.5
+            - frame | "订单内容行" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[12.57,0,12,0] align=center | border=1,0,0,0px rgb(242, 242, 247)
+              - rectangle | "商品图" | w=76 h=76 | bg=rgb(242, 242, 247) | r=12 | fs=16 | lh=1.5
+              - rectangle | "商品图" | w=76 h=76 | bg=rgb(242, 242, 247) | r=12 | fs=16 | lh=1.5
+              - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=8
+                - rectangle | "图层" | w=fill_container h=fit_content | text="真丝遮光眼罩 等 2 件商品" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - frame | "物流行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=12 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="顺丰速运 SF7842091355 · 已到达上海徐汇分拨中心" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "金额区" | w=120 h=fit_content | layout=vertical gap=2 align=end
+                - rectangle | "图层" | w=fit_content h=fit_content | text="实付" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥188.00" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+              - frame | "操作组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                - frame | "查看物流" | w=fit_content h=32 | layout=horizontal pad=[0.57,14.57,0.57,14.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="查看物流" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - frame | "确认收货" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(94, 92, 230) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="确认收货" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+          - frame | "订单卡-已完成" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "订单头部" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[0,0,12,0] align=center justify=space_between
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="订单号 NX20240302005517" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "分隔点" | w=3 h=3 | bg=rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 02 日 15:40 下单" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+              - frame | "状态标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(242, 242, 247) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已完成" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+            - frame | "订单内容行" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[12.57,0,12,0] align=center | border=1,0,0,0px rgb(242, 242, 247)
+              - rectangle | "商品图" | w=76 h=76 | bg=rgb(242, 242, 247) | r=12 | fs=16 | lh=1.5
+              - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="助眠师 3 次咨询套餐" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="图文 + 语音 · 90 天有效 · 剩余 1 次" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "金额区" | w=120 h=fit_content | layout=vertical gap=2 align=end
+                - rectangle | "图层" | w=fit_content h=fit_content | text="实付" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥699.00" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+              - frame | "操作组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                - frame | "申请售后" | w=fit_content h=32 | layout=horizontal pad=[0.57,14.57,0.57,14.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="申请售后" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - frame | "去评价" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(29, 29, 31) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="去评价" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+          - frame | "订单卡-售后中" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "订单头部" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[0,0,12,0] align=center justify=space_between
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="订单号 NX20240225003308" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "分隔点" | w=3 h=3 | bg=rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="2 月 25 日 11:02 下单" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+              - frame | "状态标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(255, 244, 229) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="售后中 · 商家待处理" | color=rgb(178, 106, 0) | fs=11 | fw=600 | lh=1.5
+            - frame | "订单内容行" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[12.57,0,12,0] align=center | border=1,0,0,0px rgb(242, 242, 247)
+              - rectangle | "商品图" | w=76 h=76 | bg=rgb(242, 242, 247) | r=12 | fs=16 | lh=1.5
+              - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="雪松木质助眠香薰烛" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="售后原因：蜡体表面不平 · 申请退货退款" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "金额区" | w=120 h=fit_content | layout=vertical gap=2 align=end
+                - rectangle | "图层" | w=fit_content h=fit_content | text="退款金额" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥168.00" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+              - frame | "操作组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                - frame | "售后详情" | w=fit_content h=32 | layout=horizontal pad=[0.57,14.57,0.57,14.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="售后详情" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - frame | "联系客服" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(245, 245, 247) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="联系客服" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "分页行" | w=fill_container h=fit_content | layout=horizontal pad=[8,0,0,0] align=center justify=space_between
+            - rectangle | "图层" | w=fit_content h=fit_content | text="共 12 笔订单 · 当前第 1 / 2 页" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "分页按钮组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "上一页" | w=fit_content h=32 | layout=horizontal pad=[0,12,0,12] align=center justify=center | bg=rgb(242, 242, 247) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="上一页" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+              - frame | "页码1" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(29, 29, 31) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - frame | "页码2" | w=32 h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="2" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+              - frame | "下一页" | w=fit_content h=32 | layout=horizontal pad=[0.57,12.57,0.57,12.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="下一页" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+        - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+          - frame | "空态提示卡" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[20.57,24.57,20.57,24.57] align=center justify=space_between | border=1px rgb(209, 209, 214) | r=18
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=22 | ff=remixicon | lh=1.5
+              - frame | "文本" | w=288 h=fit_content | layout=vertical gap=2
+                - rectangle | "图层" | w=fill_container h=fit_content | text="该状态下暂无订单" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="切换「全部」查看历史订单，或前往商城逛逛助眠好物" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+            - frame | "去逛逛" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(29, 29, 31) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="去商城逛逛" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3

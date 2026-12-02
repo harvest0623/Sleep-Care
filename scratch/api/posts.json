@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 1,
+      "userId": 2,
+      "authorName": "小夜猫",
+      "authorColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "content": "连着打卡第 6 天，昨晚居然在 12 点前睡着了。没有做什么特别的事，只是把手机放到了客厅。",
+      "images": null,
+      "topic": "打卡日记",
+      "likeCount": 128,
+      "commentCount": 24,
+      "createdAt": "2026-12-02T12:01:15",
+      "liked": false
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "authorName": "眠眠不休",
+      "authorColor": "linear-gradient(135deg,#1F3D2B,#4E7D5A)",
+      "content": "分享一个对我有效的办法：睡不着时不要数羊，试着把注意力放在脚趾的温度上，慢慢往上移动。",
+      "images": null,
+      "topic": "助眠技巧",
+      "likeCount": 256,
+      "commentCount": 42,
+      "createdAt": "2026-12-02T07:01:15",
+      "liked": false
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "authorName": "晚风",
+      "authorColor": "linear-gradient(135deg,#123A4D,#3C8FA8)",
+      "content": "凌晨三点的城市真的很安静。以前我会因为醒来而焦虑，现在干脆听十分钟海浪再睡。",
+      "images": null,
+      "topic": "夜醒陪伴",
+      "likeCount": 86,
+      "commentCount": 18,
+      "createdAt": "2026-12-01T15:01:15",
+      "liked": false
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "authorName": "一只刺猬",
+      "authorColor": "linear-gradient(135deg,#7A4B2A,#C98B5E)",
+      "content": "求推荐适合侧睡不压耳朵的耳塞，试过三款都会掉。",
+      "images": null,
+      "topic": "求助",
+      "likeCount": 34,
+      "commentCount": 51,
+      "createdAt": "2026-12-01T15:01:15",
+      "liked": false
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "authorName": "小行星",
+      "authorColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)",
+      "content": "今天完成了 7 天计划的第一天，最喜欢「雨落屋檐」，像是回到小时候的外婆家。",
+      "images": null,
+      "topic": "声音推荐",
+      "likeCount": 97,
+      "commentCount": 12,
+      "createdAt": "2026-11-30T15:01:15",
+      "liked": false
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "authorName": "阿昼",
+      "authorColor": "linear-gradient(135deg,#204B3D,#6C9A72)",
+      "content": "早睡早起第 14 天，早上多出来的那一小时，居然成了我一天里最清醒的时间。",
+      "images": null,
+      "topic": "打卡日记",
+      "likeCount": 173,
+      "commentCount": 29,
+      "createdAt": "2026-11-30T15:01:15",
+      "liked": false
+    }
+  ],
+  "timestamp": 1796196334425
+}

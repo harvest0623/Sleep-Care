@@ -1,0 +1,231 @@
+- frame | "W-09 PC 助眠商城" | w=1440 h=1263.4 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1263.4 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-睡眠" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-睡眠日报" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日报" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-趋势分析" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="趋势分析" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠日历" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日历" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠测评" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠测评" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-内容" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-声音库" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-我的收藏" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的收藏" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠计划" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠计划" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-服务" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="服务" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-找助眠师" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="找助眠师" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠商城" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠商城" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+      - frame | "导航-睡前社区" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡前社区" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+          - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="服务" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="助眠商城" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "搜索框" | w=320 h=36 | layout=horizontal gap=8 pad=[0,12,0,12] align=center | bg=rgb(245, 245, 247) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="搜索商品" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - frame | "购物车" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=18 | ff=remixicon | lh=1.5
+            - frame | "角标" | w=16 h=16 | layout=horizontal pad=[0,4,0,4] align=center justify=center | bg=rgb(255, 59, 48) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="3" | color=rgb(255, 255, 255) | fs=9 | fw=600 | lh=1.3
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "头像" | w=32 h=32 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "页头" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,20,0] align=end justify=space_between
+          - frame | "标题组" | w=265.9 h=fit_content | layout=vertical gap=2
+            - rectangle | "图层" | w=fill_container h=fit_content | text="助眠商城" | color=rgb(29, 29, 31) | fs=24 | fw=600 | lh=1.3 | ls=0
+            - rectangle | "图层" | w=fill_container h=fit_content | text="实物好物与服务包 · 全场支持 7 天无理由退换" | color=rgb(142, 142, 147) | fs=13 | lh=1.5
+          - frame | "我的订单" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="我的订单" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+        - frame | "活动横幅" | w=fill_container h=180 | layout=horizontal pad=[0,40,0,40] align=center justify=space_between | bg=[object Object] | r=20
+          - frame | "横幅文案" | w=379.5 h=fit_content | layout=vertical
+            - frame | "活动标签" | w=fill_container h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgba(255, 255, 255, 0.1) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="3 月睡眠季" | color=rgb(165, 163, 245) | fs=11 | fw=600 | lh=1.5
+            - frame | "container" | w=379.5 h=fit_content | layout=vertical pad=[12,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="把卧室，变成一个更好的睡眠空间" | color=rgb(255, 255, 255) | fs=26 | fw=600 | lh=1.3 | ls=0
+            - frame | "container" | w=379.5 h=fit_content | layout=vertical pad=[6,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="香薰 / 眼罩耳塞 / 床品 / 睡眠监测 · 新客首单立减 30 元" | color=rgb(142, 142, 147) | fs=13 | lh=1.5
+            - frame | "container" | w=fit_content h=fit_content | layout=vertical pad=[16,0,0,0]
+              - frame | "横幅按钮" | w=110 h=36 | layout=horizontal gap=6 pad=[0,16,0,16] align=center | bg=rgb(94, 92, 230) | r=10
+                - rectangle | "图层" | w=fit_content h=fit_content | text="去逛逛" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=14 | ff=remixicon | lh=1.5
+          - frame | "横幅右侧图占位" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+            - rectangle | "小图1" | w=92 h=92 | bg=[object Object] | r=14 | fs=16 | lh=1.5
+            - rectangle | "小图2" | w=92 h=92 | bg=[object Object] | r=14 | fs=16 | lh=1.5
+            - rectangle | "小图3" | w=92 h=92 | bg=[object Object] | r=14 | fs=16 | lh=1.5
+        - frame | "分类导航" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[24,0,8,0] align=center
+          - frame | "分类-香薰" | w=fill_container h=fit_content | layout=vertical gap=7 pad=[16.57,0.57,16.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="助眠香薰" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "分类-眼罩耳塞" | w=fill_container h=fit_content | layout=vertical gap=7 pad=[16.57,0.57,16.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="眼罩耳塞" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "分类-床品" | w=fill_container h=fit_content | layout=vertical gap=7 pad=[16.57,0.57,16.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="床品家居" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "分类-监测设备" | w=fill_container h=fit_content | layout=vertical gap=7 pad=[16.57,0.57,16.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+              - rectangle | "图层" | w=0 h=fit_content | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠监测" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "分类-服务包" | w=fill_container h=fit_content | layout=vertical gap=7 pad=[16.57,0.57,16.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="服务套餐" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "分类-礼盒" | w=fill_container h=fit_content | layout=vertical gap=7 pad=[16.57,0.57,16.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="助眠礼盒" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+        - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+          - frame | "会员引导条" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14,20,14,20] align=center justify=space_between | bg=rgb(238, 238, 251) | r=14
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=18 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="开通夜栖会员，全场 9 折 · 每月 1 张咨询券 · 免运费" | color=rgb(60, 58, 143) | fs=13 | fw=600 | lh=1.4
+            - frame | "去开通" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+              - rectangle | "图层" | w=fit_content h=fit_content | text="立即开通" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+        - frame | "商品区标题行" | w=fill_container h=fit_content | layout=horizontal pad=[24,0,16,0] align=center justify=space_between
+          - rectangle | "图层" | w=fit_content h=fit_content | text="为你推荐" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+          - frame | "排序组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - frame | "排序-综合" | w=fit_content h=32 | layout=horizontal pad=[0,14,0,14] align=center justify=center | bg=rgb(29, 29, 31) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="综合" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+            - frame | "排序-销量" | w=fit_content h=32 | layout=horizontal pad=[0.57,14.57,0.57,14.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="销量" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - frame | "排序-价格" | w=fit_content h=32 | layout=horizontal pad=[0.57,14.57,0.57,14.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="价格" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+        - frame | "商品行1" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[0,0,16,0] align=center
+          - frame | "商品卡1" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - frame | "标签行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,6,0,6] align=center | bg=rgb(238, 238, 251) | r=5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="会员价" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[7,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="超声波助眠香薰机" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="静音雾化 · 3 档定时" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=8 align=end
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 189" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 249" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 2.3k" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+          - frame | "商品卡2" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - frame | "标签行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,6,0,6] align=center | bg=rgb(255, 244, 229) | r=5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="热销" | color=rgb(178, 106, 0) | fs=10 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[7,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="真丝遮光眼罩" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="6A 级桑蚕丝 · 全遮光" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=8 align=end
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 129" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 169" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 5.1k" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+          - frame | "商品卡3" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - frame | "标签行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,6,0,6] align=center | bg=rgb(242, 242, 247) | r=5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="新品" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[7,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="记忆棉护颈枕" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="慢回弹 · 中高双枕型" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 259" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 860" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+          - frame | "商品卡4-售罄" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "商品图" | w=fill_container h=172 | layout=horizontal align=center justify=center | bg=[object Object]
+              - frame | "售罄标签" | w=fit_content h=28 | layout=horizontal pad=[0,12,0,12] align=center | bg=rgb(29, 29, 31) | r=9999
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售罄" | color=rgb(255, 255, 255) | fs=11 | fw=600 | lh=1.3
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - frame | "标签行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,6,0,6] align=center | bg=rgb(242, 242, 247) | r=5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="监测" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[7,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠监测手环 Pro" | color=rgb(142, 142, 147) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="血氧 + 体动 + 心率" | color=rgb(199, 199, 204) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 699" | color=rgb(199, 199, 204) | fs=17 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="补货中" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+        - frame | "商品行2" | w=fill_container h=fit_content | layout=horizontal gap=16 align=center
+          - frame | "商品卡5" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="降噪耳塞 12 只装" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="NRR 33dB · 柔软慢回弹" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 59" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 9.6k" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+          - frame | "商品卡6" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="天丝凉感床品四件套" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="亲肤透气 · 适合 20℃ 卧室" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 459" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 420" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+          - frame | "商品卡7" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="雪松木质助眠香薰烛" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="大豆蜡 · 约 40 小时" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 168" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 1.4k" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+          - frame | "商品卡8" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "商品图" | w=fill_container h=172 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息区" | w=fill_container h=fit_content | layout=vertical pad=[14,16,14,16]
+              - frame | "标签行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,6,0,6] align=center | bg=rgb(238, 238, 251) | r=5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="服务包" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[7,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="助眠师 3 次咨询套餐" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[3,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="图文 + 语音 · 90 天有效" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=end justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 699" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已售 320" | color=rgb(142, 142, 147) | fs=10 | lh=1.4

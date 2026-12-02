@@ -1,0 +1,134 @@
+- frame | "W-13 PC 测评答题页" | w=1440 h=769.1 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "答题页面" | w=1440 h=fit_content | layout=vertical | bg=rgb(245, 245, 247)
+    - frame | "顶部条" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+      - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=40 align=center
+        - frame | "返回退出" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+          - frame | "返回按钮" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="退出测评" | color=rgb(142, 142, 147) | fs=13 | lh=1.4
+        - frame | "标题" | w=170.7 h=fit_content | layout=vertical gap=1
+          - rectangle | "图层" | w=fill_container h=fit_content | text="匹兹堡睡眠质量指数 PSQI" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+          - rectangle | "图层" | w=fill_container h=fit_content | text="共 19 题 · 已用 2 分 12 秒" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+      - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+        - frame | "进度区" | w=360 h=fit_content | layout=horizontal gap=12 align=center
+          - frame | "进度轨道" | w=fill_container h=6 | layout=vertical | bg=rgb(242, 242, 247) | r=9999
+            - rectangle | "进度值" | w=50.7 h=6 | bg=rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="3 / 19" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+        - frame | "保存提示" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=14 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="已自动保存" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+    - frame | "内容区" | w=fill_container h=fit_content | layout=horizontal gap=20 pad=[32,32,48,32]
+      - frame | "答题主卡" | w=740 h=fit_content | layout=vertical pad=40.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+        - frame | "题号行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+          - frame | "题号标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9999
+            - rectangle | "图层" | w=fit_content h=fit_content | text="第 3 题 / 19" | color=rgb(94, 92, 230) | fs=11 | fw=600 | lh=1.5
+          - frame | "维度标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(242, 242, 247) | r=9999
+            - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠时间因子" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+        - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+          - rectangle | "图层" | w=fill_container h=fit_content | text="近一个月，你通常需要多长时间才能真正入睡？" | color=rgb(29, 29, 31) | fs=26 | fw=600 | lh=1.5 | ls=0
+        - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+          - rectangle | "图层" | w=fill_container h=fit_content | text="请回顾最近 4 周的整体情况，选择最接近的一项。" | color=rgb(142, 142, 147) | fs=13 | lh=1.7
+        - frame | "选项组" | w=fill_container h=fit_content | layout=vertical gap=12 pad=[32,0,0,0]
+          - frame | "选项A-未选" | w=fill_container h=60 | layout=horizontal gap=16 pad=[0.57,20.57,0.57,20.57] align=center justify=space_between | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+              - rectangle | "单选圈" | w=18 h=18 | bg=rgb(255, 255, 255) | border=1px rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="15 分钟以内" | color=rgb(29, 29, 31) | fs=15 | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="0 分" | color=rgb(199, 199, 204) | fs=11 | lh=1.5
+          - frame | "选项B-未选" | w=fill_container h=60 | layout=horizontal gap=16 pad=[0.57,20.57,0.57,20.57] align=center justify=space_between | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+              - rectangle | "单选圈" | w=18 h=18 | bg=rgb(255, 255, 255) | border=1px rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="16 - 30 分钟" | color=rgb(29, 29, 31) | fs=15 | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="1 分" | color=rgb(199, 199, 204) | fs=11 | lh=1.5
+          - frame | "选项C-已选" | w=fill_container h=60 | layout=horizontal gap=16 pad=[0.57,20.57,0.57,20.57] align=center justify=space_between | bg=rgb(238, 238, 251) | border=1px rgb(94, 92, 230) | r=14
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+              - rectangle | "单选圈-选中" | w=18 h=18 | bg=rgb(255, 255, 255) | border=5px rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="31 - 60 分钟" | color=rgb(94, 92, 230) | fs=15 | fw=600 | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="2 分" | color=rgb(94, 92, 230) | fs=11 | lh=1.5
+          - frame | "选项D-未选" | w=fill_container h=60 | layout=horizontal gap=16 pad=[0.57,20.57,0.57,20.57] align=center justify=space_between | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+              - rectangle | "单选圈" | w=18 h=18 | bg=rgb(255, 255, 255) | border=1px rgb(209, 209, 214) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="60 分钟以上" | color=rgb(29, 29, 31) | fs=15 | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="3 分" | color=rgb(199, 199, 204) | fs=11 | lh=1.5
+        - frame | "底部导航" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[40,0,0,0] align=center
+          - frame | "上一题按钮" | w=fit_content h=46 | layout=horizontal gap=6 pad=[0.57,20.57,0.57,20.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=16 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="上一题" | color=rgb(29, 29, 31) | fs=14 | lh=1.4
+          - frame | "下一题按钮" | w=fill_container h=46 | layout=horizontal gap=6 align=center justify=center | bg=rgb(94, 92, 230) | r=12
+            - rectangle | "图层" | w=fit_content h=fit_content | text="下一题" | color=rgb(255, 255, 255) | fs=15 | fw=600 | lh=1.3
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - frame | "退出提示行" | w=fill_container h=fit_content | layout=horizontal gap=6 pad=[16,0,0,0] align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=12 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="中途退出会保存当前进度，下次可从这里继续" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+      - frame | "右侧答题卡导航" | w=fill_container h=fit_content | layout=vertical gap=16
+        - frame | "题号导航卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+          - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+            - rectangle | "图层" | w=fit_content h=fit_content | text="答题卡" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="已答 2 / 19" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+          - frame | "题号行1" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[16,0,0,0] align=center
+            - frame | "题号-1-已答" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(94, 92, 230) | fs=11 | fw=600 | lh=1.3
+            - frame | "题号-2-已答" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="2" | color=rgb(94, 92, 230) | fs=11 | fw=600 | lh=1.3
+            - frame | "题号-3-当前" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="3" | color=rgb(255, 255, 255) | fs=11 | fw=600 | lh=1.3
+            - frame | "题号-4-未答" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="4" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-5-未答" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="5" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-6-未答" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="6" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+          - frame | "题号行2" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+            - frame | "题号-7" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="7" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-8" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="8" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-9" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="9" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-10" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="10" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-11" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="11" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-12" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="12" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+          - frame | "题号行3" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+            - frame | "题号-13" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="13" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-14" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="14" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-15" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="15" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-16" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="16" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-17" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="17" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "题号-18" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="18" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+          - frame | "题号行4" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+            - frame | "题号-19" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=8
+              - rectangle | "图层" | w=fit_content h=fit_content | text="19" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - rectangle | "占位1" | w=fill_container h=32 | fs=16 | lh=1.5
+            - rectangle | "占位2" | w=fill_container h=32 | fs=16 | lh=1.5
+            - rectangle | "占位3" | w=fill_container h=32 | fs=16 | lh=1.5
+            - rectangle | "占位4" | w=fill_container h=32 | fs=16 | lh=1.5
+            - rectangle | "占位5" | w=fill_container h=32 | fs=16 | lh=1.5
+          - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+            - frame | "图例行" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[20.57,0,0,0] align=center | border=1,0,0,0px rgb(242, 242, 247)
+              - frame | "图例-当前" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+                - rectangle | "色块" | w=10 h=10 | bg=rgb(94, 92, 230) | r=3 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="当前" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "图例-已答" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+                - rectangle | "色块" | w=10 h=10 | bg=rgb(238, 238, 251) | r=3 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="已答" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "图例-未答" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+                - rectangle | "色块" | w=10 h=10 | bg=rgb(245, 245, 247) | border=1px rgb(237, 237, 240) | r=3 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="未答" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+        - frame | "作答提示卡" | w=fill_container h=fit_content | layout=vertical gap=6 pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+          - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=14 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="作答建议" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.5
+          - rectangle | "图层" | w=fill_container h=fit_content | text="按第一反应作答即可，不需要反复斟酌。也可以使用键盘数字键 1-4 快速选择，左右方向键切换题目。" | color=rgb(142, 142, 147) | fs=12 | lh=1.7
+        - frame | "退出确认提示卡" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=18
+          - frame | "提示行" | w=fill_container h=fit_content | layout=horizontal gap=8
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[2,0,0,0]
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(178, 106, 0) | fs=14 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="退出时将弹出确认弹层：「进度将保存，下次可继续作答」，确认后返回测评列表。" | color=rgb(142, 142, 147) | fs=12 | lh=1.6

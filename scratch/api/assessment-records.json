@@ -1,0 +1,49 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 1,
+      "title": "失眠严重程度指数（ISI）",
+      "shortName": "ISI",
+      "description": "评估最近两周的失眠严重程度与影响。",
+      "questionCount": 7,
+      "durationMinutes": 3,
+      "participants": 42680,
+      "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "recordId": 1,
+      "score": 14,
+      "level": "中度失眠",
+      "createdAt": "2026-11-23T15:01:15"
+    },
+    {
+      "id": 2,
+      "title": "睡眠卫生习惯评估",
+      "shortName": "SHI",
+      "description": "看看你的日常习惯里，藏着哪些影响睡眠的细节。",
+      "questionCount": 6,
+      "durationMinutes": 3,
+      "participants": 28120,
+      "coverColor": "linear-gradient(135deg,#1F3D2B,#4E7D5A)",
+      "recordId": 3,
+      "score": 8,
+      "level": "习惯良好",
+      "createdAt": "2026-11-16T15:01:15"
+    },
+    {
+      "id": 1,
+      "title": "失眠严重程度指数（ISI）",
+      "shortName": "ISI",
+      "description": "评估最近两周的失眠严重程度与影响。",
+      "questionCount": 7,
+      "durationMinutes": 3,
+      "participants": 42680,
+      "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "recordId": 2,
+      "score": 9,
+      "level": "轻度失眠",
+      "createdAt": "2026-10-31T15:01:15"
+    }
+  ],
+  "timestamp": 1796196334323
+}

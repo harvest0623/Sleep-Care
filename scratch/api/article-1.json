@@ -1,0 +1,33 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "id": 1,
+    "title": "为什么总在凌晨 3 点醒",
+    "category": "睡眠科普",
+    "summary": "夜间后半段的觉醒并不罕见，理解它才能不被它吓到。",
+    "coverColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)",
+    "coverUrl": null,
+    "readMinutes": 6,
+    "viewCount": 28402,
+    "author": "夜栖睡眠研究院",
+    "publishedAt": "2026-11-30T15:01:14",
+    "content": "## 凌晨觉醒的三个常见原因\n\n**1. 睡眠周期自然切换**\n\n人的睡眠以约 90 分钟为一个周期，凌晨 3 点前后正好处于浅睡窗口，容易被细微刺激唤醒。\n\n**2. 皮质醇开始回升**\n\n凌晨 2—4 点皮质醇逐渐上升，为清晨做准备。如果前一晚压力较大，这个上升会更明显。\n\n**3. 环境与习惯**\n\n卧室温度过高、睡前饮酒、晚间大量饮水，都可能让觉醒更容易发生。\n\n## 可以怎么做\n\n- 醒来后不要看时间，避免建立\"到点就醒\"的条件反射；\n- 尝试 4-7-8 呼吸，把注意力放回身体；\n- 如果 20 分钟仍无法入睡，起身到微光环境下做安静的事。",
+    "favorited": true,
+    "related": [
+      {
+        "id": 3,
+        "title": "深睡、浅睡、REM：一晚到底经历了什么",
+        "category": "睡眠科普",
+        "summary": "看懂睡眠结构，才能读懂你的睡眠报告。",
+        "coverColor": "linear-gradient(135deg,#123A4D,#3C8FA8)",
+        "coverUrl": null,
+        "readMinutes": 7,
+        "viewCount": 33200,
+        "author": "夜栖睡眠研究院",
+        "publishedAt": "2026-11-24T15:01:14"
+      }
+    ]
+  },
+  "timestamp": 1796196334503
+}

@@ -1,0 +1,270 @@
+- frame | "W-05 PC 声音库" | w=1440 h=878.3 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=878.3 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-睡眠" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-睡眠日报" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日报" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-趋势分析" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="趋势分析" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠日历" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日历" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠测评" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠测评" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-内容" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-声音库" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+      - frame | "导航-我的收藏" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的收藏" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠计划" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠计划" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-服务" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="服务" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-找助眠师" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="找助眠师" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠商城" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠商城" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡前社区" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡前社区" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+          - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "搜索框" | w=320 h=36 | layout=horizontal gap=8 pad=[0,12,0,12] align=center | bg=rgb(245, 245, 247) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="搜索音频、场景、作者" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "头像" | w=32 h=32 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "页头" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,20,0] align=end justify=space_between
+          - frame | "标题组" | w=304.1 h=fit_content | layout=vertical gap=2
+            - rectangle | "图层" | w=fill_container h=fit_content | text="声音库" | color=rgb(29, 29, 31) | fs=24 | fw=600 | lh=1.3 | ls=0
+            - rectangle | "图层" | w=fill_container h=fit_content | text="共 1,286 个音频 · 按场景与类型快速找到今晚的声音" | color=rgb(142, 142, 147) | fs=13 | lh=1.5
+          - frame | "操作组" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+            - frame | "声音混合按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="声音混合" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+            - frame | "随机播放按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0,16,0,16] align=center | bg=rgb(94, 92, 230) | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=15 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="随机播放" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+        - frame | "场景卡组" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[0,0,24,0] align=center
+          - frame | "场景-入睡" | w=272 h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - frame | "图标底" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=10
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=17 | ff=remixicon | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[10,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="入睡" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="42 个音频 · 平均 35 分钟" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+          - frame | "场景-深睡" | w=272 h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - frame | "图标底" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=10
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=17 | ff=remixicon | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[10,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="深睡" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="28 个音频 · 平均 60 分钟" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+          - frame | "场景-午休" | w=272 h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - frame | "图标底" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=10
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=17 | ff=remixicon | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[10,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="午休" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="16 个音频 · 平均 20 分钟" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+          - frame | "场景-减压" | w=272 h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - frame | "图标底" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=10
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=17 | ff=remixicon | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[10,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="减压" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="35 个音频 · 平均 25 分钟" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+        - frame | "筛选与排序栏" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[0,0,16,0] align=center justify=space_between
+          - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - frame | "筛选-全部" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(29, 29, 31) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="全部类型" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+            - frame | "筛选-白噪音" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="白噪音" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - frame | "筛选-自然声-选中" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(238, 238, 251) | border=1px rgb(94, 92, 230) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="自然声" | color=rgb(94, 92, 230) | fs=12 | fw=600 | lh=1.3
+            - frame | "筛选-冥想" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="冥想" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - frame | "筛选-故事" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="故事" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - frame | "筛选-音乐" | w=fit_content h=32 | layout=horizontal pad=[0.57,16.57,0.57,16.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+              - rectangle | "图层" | w=fit_content h=fit_content | text="音乐" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "排序下拉" | w=fit_content h=32 | layout=horizontal gap=6 pad=[0.57,12.57,0.57,12.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=14 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="按热度排序" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=14 | ff=remixicon | lh=1.5
+        - frame | "音频列表卡" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+          - frame | "列表表头" | w=fill_container h=36 | layout=horizontal pad=[0,12,0,12] align=center | bg=rgb(250, 250, 252) | r=8
+            - frame | "播放列" | w=56 h=fit_content | layout=vertical
+              - rectangle | "图层" | w=fill_container h=fit_content | text="播放" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+            - rectangle | "图层" | w=300 h=fit_content | text="音频名称" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+            - rectangle | "图层" | w=120 h=fit_content | text="类型" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="时长" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+            - rectangle | "图层" | w=150 h=fit_content | text="播放量" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+            - rectangle | "图层" | w=fit_content h=fit_content | text="标签" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="操作" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+          - frame | "音频行1" | w=fill_container h=60 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+            - frame | "播放列" | w=56 h=fit_content | layout=vertical
+              - frame | "播放按钮" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9999
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=14 | ff=remixicon | lh=1.5
+            - frame | "名称列" | w=300 h=fit_content | layout=horizontal gap=12 align=center
+              - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+              - frame | "文本" | w=77 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="雨落屋檐" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖声场工作室" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - rectangle | "图层" | w=120 h=fit_content | text="自然声" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="32:00" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=150 h=fit_content | text="328,412 次" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "标签列" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(238, 238, 251) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="播放中" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+              - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="助眠推荐" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "操作列" | w=110 h=fit_content | layout=horizontal gap=10 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+          - frame | "音频行2" | w=fill_container h=60 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+            - frame | "播放列" | w=56 h=fit_content | layout=vertical
+              - frame | "播放按钮" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(242, 242, 247) | r=9999
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=14 | ff=remixicon | lh=1.5
+            - frame | "名称列" | w=300 h=fit_content | layout=horizontal gap=12 align=center
+              - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+              - frame | "文本" | w=77 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="深海潮汐" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖声场工作室" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - rectangle | "图层" | w=120 h=fit_content | text="自然声" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="45:00" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=150 h=fit_content | text="214,908 次" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "标签列" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="深度放松" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "操作列" | w=110 h=fit_content | layout=horizontal gap=10 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+          - frame | "音频行3" | w=fill_container h=60 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+            - frame | "播放列" | w=56 h=fit_content | layout=vertical
+              - frame | "播放按钮" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(242, 242, 247) | r=9999
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=14 | ff=remixicon | lh=1.5
+            - frame | "名称列" | w=300 h=fit_content | layout=horizontal gap=12 align=center
+              - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+              - frame | "文本" | w=77 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="森林夜行" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖声场工作室" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - rectangle | "图层" | w=120 h=fit_content | text="自然声" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="60:00" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=150 h=fit_content | text="186,204 次" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "标签列" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="整夜播放" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "操作列" | w=110 h=fit_content | layout=horizontal gap=10 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+          - frame | "音频行4" | w=fill_container h=60 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+            - frame | "播放列" | w=56 h=fit_content | layout=vertical
+              - frame | "播放按钮" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(242, 242, 247) | r=9999
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=14 | ff=remixicon | lh=1.5
+            - frame | "名称列" | w=300 h=fit_content | layout=horizontal gap=12 align=center
+              - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+              - frame | "文本" | w=52 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="篝火微响" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="林间录音" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - rectangle | "图层" | w=120 h=fit_content | text="自然声" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="40:00" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=150 h=fit_content | text="98,342 次" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "标签列" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(255, 244, 229) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="会员专享" | color=rgb(178, 106, 0) | fs=10 | lh=1.4
+            - frame | "操作列" | w=110 h=fit_content | layout=horizontal gap=10 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+          - frame | "音频行5" | w=fill_container h=60 | layout=horizontal pad=[0,12,0,12] align=center
+            - frame | "播放列" | w=56 h=fit_content | layout=vertical
+              - frame | "播放按钮" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(242, 242, 247) | r=9999
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=14 | ff=remixicon | lh=1.5
+            - frame | "名称列" | w=300 h=fit_content | layout=horizontal gap=12 align=center
+              - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+              - frame | "文本" | w=52 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="深夜钢琴" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖音乐" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - rectangle | "图层" | w=120 h=fit_content | text="音乐" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=110 h=fit_content | text="28:00" | color=rgb(58, 58, 60) | fs=12 | lh=1.3
+            - rectangle | "图层" | w=150 h=fit_content | text="76,510 次" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "标签列" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="轻音乐" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "操作列" | w=110 h=fit_content | layout=horizontal gap=10 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+          - frame | "分页行" | w=fill_container h=fit_content | layout=horizontal pad=[16,0,0,0] align=center justify=space_between
+            - rectangle | "图层" | w=fit_content h=fit_content | text="共 1,286 条 · 当前第 1 / 108 页" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "分页按钮组" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+              - frame | "上一页" | w=fit_content h=32 | layout=horizontal pad=[0,12,0,12] align=center justify=center | bg=rgb(242, 242, 247) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="上一页" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+              - frame | "页码1" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(29, 29, 31) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - frame | "页码2" | w=32 h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="2" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+              - frame | "页码3" | w=32 h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="3" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+              - frame | "下一页" | w=fit_content h=32 | layout=horizontal pad=[0.57,12.57,0.57,12.57] align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="下一页" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+      - frame | "底部迷你播放器" | w=fill_container h=72 | layout=horizontal gap=16 pad=[0.57,32,0,32] align=center | bg=rgb(255, 255, 255) | border=1,0,0,0px rgb(237, 237, 240)
+        - rectangle | "封面" | w=44 h=44 | bg=[object Object] | r=9 | fs=16 | lh=1.5
+        - frame | "曲目信息" | w=200 h=fit_content | layout=vertical gap=1
+          - rectangle | "图层" | w=fill_container h=fit_content | text="雨落屋檐" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+          - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖声场工作室" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+        - frame | "控制组" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(58, 58, 60) | fs=18 | ff=remixicon | lh=1.5
+          - frame | "播放暂停" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=16 | ff=remixicon | lh=1.5
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(58, 58, 60) | fs=18 | ff=remixicon | lh=1.5
+        - frame | "进度区" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+          - rectangle | "图层" | w=fit_content h=fit_content | text="12:34" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+          - frame | "进度轨道" | w=fill_container h=4 | layout=vertical | bg=rgb(242, 242, 247) | r=9999
+            - rectangle | "进度值" | w=208.3 h=4 | bg=rgb(29, 29, 31) | r=9999 | fs=16 | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="32:00" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+        - frame | "右侧控制" | w=fit_content h=fit_content | layout=horizontal gap=14 align=center
+          - frame | "定时" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="30:00" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5

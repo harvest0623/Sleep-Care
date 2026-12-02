@@ -27,7 +27,7 @@ public class UserAuthController {
     public record CaptchaBody(String phone) {
     }
 
-    public record LoginBody(String phone, String code) {
+    public record LoginBody(String phone, String code, String password) {
     }
 
     public record RegisterBody(String phone, String code, String password) {
@@ -51,6 +51,9 @@ public class UserAuthController {
 
     @PostMapping("/auth/login")
     public Result<Map<String, Object>> login(@RequestBody LoginBody body) {
+        if (body.password() != null && !body.password().isBlank()) {
+            return Result.success(authService.userLoginByPassword(body.phone(), body.password()));
+        }
         return Result.success(authService.userLogin(body.phone(), body.code()));
     }
 

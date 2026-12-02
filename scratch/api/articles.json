@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 1,
+      "title": "为什么总在凌晨 3 点醒",
+      "category": "睡眠科普",
+      "summary": "夜间后半段的觉醒并不罕见，理解它才能不被它吓到。",
+      "coverColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)",
+      "coverUrl": null,
+      "readMinutes": 6,
+      "viewCount": 28401,
+      "author": "夜栖睡眠研究院",
+      "publishedAt": "2026-11-30T15:01:14"
+    },
+    {
+      "id": 2,
+      "title": "睡前 30 分钟，给大脑一个下坡道",
+      "category": "睡眠习惯",
+      "summary": "入睡不是开关，而是一段缓慢减速的过程。",
+      "coverColor": "linear-gradient(135deg,#1F3D2B,#4E7D5A)",
+      "coverUrl": null,
+      "readMinutes": 5,
+      "viewCount": 19600,
+      "author": "林医生",
+      "publishedAt": "2026-11-27T15:01:14"
+    },
+    {
+      "id": 3,
+      "title": "深睡、浅睡、REM：一晚到底经历了什么",
+      "category": "睡眠科普",
+      "summary": "看懂睡眠结构，才能读懂你的睡眠报告。",
+      "coverColor": "linear-gradient(135deg,#123A4D,#3C8FA8)",
+      "coverUrl": null,
+      "readMinutes": 7,
+      "viewCount": 33200,
+      "author": "夜栖睡眠研究院",
+      "publishedAt": "2026-11-24T15:01:14"
+    },
+    {
+      "id": 4,
+      "title": "午睡多久不会影响晚上入睡",
+      "category": "睡眠习惯",
+      "summary": "20 分钟与 90 分钟，是完全不同的两种午睡。",
+      "coverColor": "linear-gradient(135deg,#7A4B2A,#C98B5E)",
+      "coverUrl": null,
+      "readMinutes": 4,
+      "viewCount": 15200,
+      "author": "周眠",
+      "publishedAt": "2026-11-20T15:01:14"
+    },
+    {
+      "id": 5,
+      "title": "白噪音不是越响越好",
+      "category": "声音疗愈",
+      "summary": "合适的音量，应该刚好盖住环境里的突兀声。",
+      "coverColor": "linear-gradient(135deg,#26303F,#5C6B82)",
+      "coverUrl": null,
+      "readMinutes": 4,
+      "viewCount": 12100,
+      "author": "声音实验室",
+      "publishedAt": "2026-11-17T15:01:14"
+    },
+    {
+      "id": 6,
+      "title": "越努力睡，越睡不着",
+      "category": "心理调节",
+      "summary": "睡眠焦虑的悖论，以及打破它的方法。",
+      "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "coverUrl": null,
+      "readMinutes": 6,
+      "viewCount": 21000,
+      "author": "夜栖心理组",
+      "publishedAt": "2026-11-12T15:01:14"
+    },
+    {
+      "id": 7,
+      "title": "卧室的温度与湿度，影响比你想象的大",
+      "category": "睡眠环境",
+      "summary": "18—22℃ 是多数人的舒适睡眠区间。",
+      "coverColor": "linear-gradient(135deg,#4B3B2A,#A98C61)",
+      "coverUrl": null,
+      "readMinutes": 5,
+      "viewCount": 9800,
+      "author": "夜栖睡眠研究院",
+      "publishedAt": "2026-11-08T15:01:14"
+    },
+    {
+      "id": 8,
+      "title": "咖啡因的半衰期，比你以为的长",
+      "category": "饮食与睡眠",
+      "summary": "下午那杯咖啡，可能还在影响深夜的深睡。",
+      "coverColor": "linear-gradient(135deg,#0F4C5C,#3FA7A0)",
+      "coverUrl": null,
+      "readMinutes": 4,
+      "viewCount": 14300,
+      "author": "林医生",
+      "publishedAt": "2026-11-04T15:01:14"
+    }
+  ],
+  "timestamp": 1796196334491
+}

@@ -1,0 +1,189 @@
+- frame | "W-18 PC 会员中心" | w=1440 h=1052.5 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1052.5 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-睡眠" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-睡眠日报" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日报" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠测评" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠测评" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-内容" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-声音库" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠计划" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠计划" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-服务" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="服务" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-找助眠师" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="找助眠师" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠商城" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠商城" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-会员中心" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="会员中心" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+          - rectangle | "图层" | w=fit_content h=fit_content | text="账户" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="会员中心" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "头像" | w=32 h=32 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "会员卡横幅" | w=fill_container h=fit_content | layout=horizontal pad=[28,32,28,32] align=center justify=space_between | bg=rgb(11, 11, 16) | r=20
+          - frame | "左侧信息" | w=fit_content h=fit_content | layout=horizontal gap=20 align=center
+            - rectangle | "头像大" | w=68 h=68 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+            - frame | "文本" | w=261.5 h=fit_content | layout=vertical gap=5
+              - frame | "姓名行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="小夜猫" | color=rgb(255, 255, 255) | fs=20 | fw=600 | lh=1.3 | ls=0
+                - frame | "会员标签" | w=fit_content h=24 | layout=horizontal gap=4 pad=[0,10,0,10] align=center | bg=rgb(94, 92, 230) | r=9999
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=11 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="年卡会员" | color=rgb(255, 255, 255) | fs=10 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="有效期至 2025 年 3 月 12 日 · 已享受权益 128 天" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+          - frame | "右侧权益值" | w=fit_content h=fit_content | layout=horizontal gap=32 align=center
+            - frame | "权益值-省下" | w=fit_content h=fit_content | layout=vertical gap=2 align=end
+              - rectangle | "图层" | w=fit_content h=fit_content | text="¥ 386" | color=rgb(255, 255, 255) | fs=20 | fw=600 | lh=1.3 | ls=0
+              - rectangle | "图层" | w=fit_content h=fit_content | text="累计节省" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - frame | "权益值-咨询券" | w=fit_content h=fit_content | layout=vertical gap=2 align=end
+              - rectangle | "图层" | w=fit_content h=fit_content | text="2 张" | color=rgb(255, 255, 255) | fs=20 | fw=600 | lh=1.3 | ls=0
+              - rectangle | "图层" | w=fit_content h=fit_content | text="可用咨询券" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - frame | "续费按钮" | w=fit_content h=40 | layout=horizontal gap=6 pad=[0,20,0,20] align=center | bg=rgb(255, 255, 255) | r=11
+              - rectangle | "图层" | w=fit_content h=fit_content | text="立即续费" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+        - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+          - frame | "权益网格卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,16,0] align=center justify=space_between
+              - rectangle | "图层" | w=fit_content h=fit_content | text="会员权益" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5 | ls=0
+              - rectangle | "图层" | w=fit_content h=fit_content | text="共 8 项 · 当前均已生效" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+            - frame | "权益行1" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "权益-折扣" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14.57,16.57,14.57,16.57] align=center | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                - frame | "文本" | w=80 h=fit_content | layout=vertical gap=1
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="全场 9 折" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="商城与服务包通用" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "权益-专属音频" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14.57,16.57,14.57,16.57] align=center | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                - frame | "文本" | w=88.9 h=fit_content | layout=vertical gap=1
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="专属助眠音频" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="128 个会员限定内容" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "权益-咨询券" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14.57,16.57,14.57,16.57] align=center | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                - frame | "文本" | w=86.7 h=fit_content | layout=vertical gap=1
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="每月 1 张咨询券" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="可抵扣 ¥100 咨询费" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "权益-免运费" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14.57,16.57,14.57,16.57] align=center | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                - frame | "文本" | w=70 h=fit_content | layout=vertical gap=1
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="全场免运费" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="不限金额与次数" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+        - frame | "套餐区标题行" | w=fill_container h=fit_content | layout=horizontal pad=[24,0,16,0] align=center justify=space_between
+          - rectangle | "图层" | w=fit_content h=fit_content | text="选择套餐" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+          - frame | "自动续费开关" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="自动续费" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "开关-开" | w=44 h=26 | layout=horizontal pad=[0,3,0,3] align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+              - rectangle | "滑块" | w=20 h=20 | bg=rgb(255, 255, 255) | r=9999 | fs=16 | lh=1.5
+        - frame | "套餐卡组" | w=fill_container h=fit_content | layout=horizontal gap=16 align=center
+          - frame | "套餐-月卡" | w=368 h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - rectangle | "图层" | w=fit_content h=fit_content | text="月卡" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+              - frame | "周期标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="30 天" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[12,0,0,0] align=end
+              - rectangle | "图层" | w=fit_content h=fit_content | text="¥25" | color=rgb(29, 29, 31) | fs=28 | fw=600 | lh=1.2 | ls=0
+              - rectangle | "图层" | w=fit_content h=fit_content | text="/ 月" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="折合 0.83 元 / 天" | color=rgb(142, 142, 147) | fs=11 | lh=1.6
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+              - frame | "选择按钮" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(29, 29, 31) | r=10
+                - rectangle | "图层" | w=fit_content h=fit_content | text="选择月卡" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+          - frame | "套餐-年卡" | w=368.1 h=fit_content | layout=vertical pad=[21.71,25.71,21.71,25.71] | bg=rgb(238, 238, 251) | border=2px rgb(94, 92, 230) | r=18
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - rectangle | "图层" | w=fit_content h=fit_content | text="年卡" | color=rgb(94, 92, 230) | fs=15 | fw=600 | lh=1.5
+              - frame | "推荐标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(94, 92, 230) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="最省 · 推荐" | color=rgb(255, 255, 255) | fs=10 | fw=600 | lh=1.4
+            - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[12,0,0,0] align=end
+              - rectangle | "图层" | w=fit_content h=fit_content | text="¥198" | color=rgb(29, 29, 31) | fs=28 | fw=600 | lh=1.2 | ls=0
+              - rectangle | "图层" | w=fit_content h=fit_content | text="/ 年" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="折合 0.54 元 / 天 · 立省 ¥102" | color=rgb(94, 92, 230) | fs=11 | lh=1.6
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+              - frame | "已选中按钮" | w=fill_container h=36 | layout=horizontal gap=6 align=center justify=center | bg=rgb(94, 92, 230) | r=10
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=13 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="当前方案" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+          - frame | "套餐-季卡" | w=368 h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - rectangle | "图层" | w=fit_content h=fit_content | text="季卡" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+              - frame | "周期标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="90 天" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "价格行" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[12,0,0,0] align=end
+              - rectangle | "图层" | w=fit_content h=fit_content | text="¥68" | color=rgb(29, 29, 31) | fs=28 | fw=600 | lh=1.2 | ls=0
+              - rectangle | "图层" | w=fit_content h=fit_content | text="/ 季" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="折合 0.76 元 / 天" | color=rgb(142, 142, 147) | fs=11 | lh=1.6
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+              - frame | "选择按钮" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(29, 29, 31) | r=10
+                - rectangle | "图层" | w=fit_content h=fit_content | text="选择季卡" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+        - frame | "专享内容标题行" | w=fill_container h=fit_content | layout=horizontal pad=[24,0,16,0] align=center justify=space_between
+          - rectangle | "图层" | w=fit_content h=fit_content | text="会员专享内容" | color=rgb(29, 29, 31) | fs=18 | fw=600 | lh=1.3 | ls=0
+          - frame | "全部内容" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="全部 128 个" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+        - frame | "专享内容行" | w=fill_container h=fit_content | layout=horizontal gap=16 align=center
+          - frame | "专享-1" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "封面" | w=fill_container h=132 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=8 pad=[12,16,12,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="雨夜长录 8 小时" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "元信息行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="白噪音 · 会员限定" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+          - frame | "专享-2" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "封面" | w=fill_container h=132 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+            - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=8 pad=[12,16,12,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="深度睡眠引导课" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "元信息行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="冥想 · 12 集" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+          - frame | "专享-3" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "封面" | w=fill_container h=132 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=8 pad=[12,16,12,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="海浪声场 5.1 声道" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "元信息行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="自然声 · 会员限定" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+          - frame | "专享-4" | w=272 h=fit_content | layout=vertical pad=0.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=16
+            - rectangle | "封面" | w=fill_container h=132 | bg=[object Object] | fs=16 | lh=1.5
+            - frame | "信息" | w=fill_container h=fit_content | layout=vertical gap=8 pad=[12,16,12,16]
+              - rectangle | "图层" | w=fill_container h=fit_content | text="深夜钢琴精选集" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "元信息行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="音乐 · 会员限定" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+          - frame | "规则说明卡" | w=fill_container h=fit_content | layout=vertical gap=6 pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+              - rectangle | "图层" | w=fit_content h=fit_content | text="会员规则说明" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "展开" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="展开" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=14 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fill_container h=fit_content | text="会员权益自支付成功即时生效；自动续费可在到期前 24 小时随时关闭；咨询券不可转赠、不折现，有效期与会员期一致。" | color=rgb(142, 142, 147) | fs=12 | lh=1.7

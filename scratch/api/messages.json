@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "list": [
+      {
+        "id": 1,
+        "userId": 2,
+        "msgType": "服务",
+        "title": "你的预约已确认",
+        "content": "林知远 · 视频咨询，后天 19:00-19:50，请提前 5 分钟进入会话。",
+        "readFlag": 0,
+        "bizType": "appointment",
+        "bizId": 1,
+        "createdAt": "2026-12-02T14:21:15",
+        "deleted": 0
+      },
+      {
+        "id": 2,
+        "userId": 2,
+        "msgType": "互动",
+        "title": "你的动态收到 12 条新评论",
+        "content": "「连着打卡第 6 天……」有新的互动，去看看大家的回复吧。",
+        "readFlag": 0,
+        "bizType": "post",
+        "bizId": 1,
+        "createdAt": "2026-12-02T13:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 3,
+        "userId": 2,
+        "msgType": "系统",
+        "title": "睡眠周报已生成",
+        "content": "过去 7 天平均睡眠 6.9 小时，比上周多 0.3 小时。",
+        "readFlag": 0,
+        "bizType": "report",
+        "bizId": null,
+        "createdAt": "2026-12-02T10:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 4,
+        "userId": 2,
+        "msgType": "服务",
+        "title": "订单已发货",
+        "content": "白噪音助眠音箱已由上海仓发出，预计明天送达。",
+        "readFlag": 1,
+        "bizType": "order",
+        "bizId": 2,
+        "createdAt": "2026-12-01T15:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 5,
+        "userId": 2,
+        "msgType": "系统",
+        "title": "打卡提醒",
+        "content": "今天的计划还差 1 项，完成后即可连续打卡 6 天。",
+        "readFlag": 1,
+        "bizType": "plan",
+        "bizId": 1,
+        "createdAt": "2026-12-01T15:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 6,
+        "userId": 2,
+        "msgType": "互动",
+        "title": "晚风回复了你",
+        "content": "「把手机放客厅真的有用，我也坚持了一周。」",
+        "readFlag": 1,
+        "bizType": "post",
+        "bizId": 1,
+        "createdAt": "2026-11-30T15:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 7,
+        "userId": 2,
+        "msgType": "系统",
+        "title": "会员权益到账",
+        "content": "你的夜栖会员已生效，全场商品享 9 折。",
+        "readFlag": 1,
+        "bizType": "member",
+        "bizId": null,
+        "createdAt": "2026-11-29T15:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 8,
+        "userId": 2,
+        "msgType": "服务",
+        "title": "测评报告已生成",
+        "content": "你的 ISI 测评结果为「中度失眠」，建议查看解读。",
+        "readFlag": 1,
+        "bizType": "assessment",
+        "bizId": 1,
+        "createdAt": "2026-11-23T15:01:15",
+        "deleted": 0
+      }
+    ],
+    "unread": 3
+  },
+  "timestamp": 1796196334446
+}

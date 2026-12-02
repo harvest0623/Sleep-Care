@@ -1,0 +1,65 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "appointment": {
+      "id": 1,
+      "appointmentNo": "AP20260312001",
+      "therapistId": 1,
+      "therapistName": "林知远",
+      "therapistTitle": "睡眠医学心理咨询师",
+      "avatarColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "date": "2026-12-04",
+      "dateLabel": "12 月 4 日",
+      "timeSlot": "19:00-19:50",
+      "mode": "视频",
+      "price": 299,
+      "status": "已确认",
+      "remark": "最近两周入睡困难",
+      "createdAt": "2026-12-02T15:01:15"
+    },
+    "messages": [
+      {
+        "id": 1,
+        "appointmentId": 1,
+        "senderType": "therapist",
+        "senderName": "林知远",
+        "content": "你好，我是林知远。可以先说说最近一周的入睡时间和夜醒情况吗？",
+        "createdAt": "2026-12-02T13:01:15"
+      },
+      {
+        "id": 2,
+        "appointmentId": 1,
+        "senderType": "user",
+        "senderName": "小夜猫",
+        "content": "最近一般 23:30 上床，要到 0:30 左右才睡着，凌晨 3 点会醒一次。",
+        "createdAt": "2026-12-02T13:21:15"
+      },
+      {
+        "id": 3,
+        "appointmentId": 1,
+        "senderType": "therapist",
+        "senderName": "林知远",
+        "content": "收到。先不加睡前的\"必须睡着\"压力，我们这周先做两件事：固定起床时间，睡前 30 分钟不听带歌词的内容。",
+        "createdAt": "2026-12-02T13:41:15"
+      },
+      {
+        "id": 4,
+        "appointmentId": 1,
+        "senderType": "user",
+        "senderName": "小夜猫",
+        "content": "好的，我先试三天，再和你说感受。",
+        "createdAt": "2026-12-02T14:01:15"
+      },
+      {
+        "id": 5,
+        "appointmentId": 1,
+        "senderType": "therapist",
+        "senderName": "林知远",
+        "content": "很好，记得把夜醒时间也记录一下。",
+        "createdAt": "2026-12-02T14:16:15"
+      }
+    ]
+  },
+  "timestamp": 1796196334586
+}

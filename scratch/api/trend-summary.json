@@ -1,0 +1,119 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "days": 7,
+    "list": [
+      {
+        "date": "2026-11-26",
+        "label": "四",
+        "day": 26,
+        "hours": 7.4,
+        "score": 90,
+        "deep": 97,
+        "light": 212,
+        "rem": 106,
+        "awake": 27,
+        "latency": 36,
+        "wakeCount": 1
+      },
+      {
+        "date": "2026-11-27",
+        "label": "五",
+        "day": 27,
+        "hours": 7.3,
+        "score": 79,
+        "deep": 96,
+        "light": 209,
+        "rem": 104,
+        "awake": 26,
+        "latency": 33,
+        "wakeCount": 3
+      },
+      {
+        "date": "2026-11-28",
+        "label": "六",
+        "day": 28,
+        "hours": 7.1,
+        "score": 68,
+        "deep": 94,
+        "light": 205,
+        "rem": 103,
+        "awake": 26,
+        "latency": 30,
+        "wakeCount": 2
+      },
+      {
+        "date": "2026-11-29",
+        "label": "日",
+        "day": 29,
+        "hours": 7,
+        "score": 93,
+        "deep": 93,
+        "light": 202,
+        "rem": 101,
+        "awake": 25,
+        "latency": 27,
+        "wakeCount": 1
+      },
+      {
+        "date": "2026-11-30",
+        "label": "一",
+        "day": 30,
+        "hours": 6.9,
+        "score": 82,
+        "deep": 91,
+        "light": 199,
+        "rem": 99,
+        "awake": 25,
+        "latency": 24,
+        "wakeCount": 3
+      },
+      {
+        "date": "2026-12-01",
+        "label": "二",
+        "day": 1,
+        "hours": 7.2,
+        "score": 82,
+        "deep": 96,
+        "light": 208,
+        "rem": 104,
+        "awake": 24,
+        "latency": 22,
+        "wakeCount": 2
+      },
+      {
+        "date": "2026-12-02",
+        "label": "三",
+        "day": 2,
+        "hours": 6.7,
+        "score": 60,
+        "deep": 88,
+        "light": 192,
+        "rem": 96,
+        "awake": 24,
+        "latency": 18,
+        "wakeCount": 1
+      }
+    ],
+    "avgHours": 7.1,
+    "avgScore": 79,
+    "avgLatency": 27,
+    "avgWake": 2,
+    "best": {
+      "date": "2026-11-29",
+      "label": "日",
+      "day": 29,
+      "hours": 7,
+      "score": 93,
+      "deep": 93,
+      "light": 202,
+      "rem": 101,
+      "awake": 25,
+      "latency": 27,
+      "wakeCount": 1
+    },
+    "regularity": 92
+  },
+  "timestamp": 1796196334570
+}

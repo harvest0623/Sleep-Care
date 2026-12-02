@@ -1,0 +1,63 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 1,
+      "title": "7 天入睡改善计划",
+      "subtitle": "用一周时间，把入睡时间缩短到 30 分钟以内",
+      "goal": "入睡快",
+      "days": 7,
+      "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "coverUrl": null,
+      "tags": "新手友好,每晚 15 分钟",
+      "participants": 24860,
+      "completionRate": 86,
+      "description": "每天一个轻量任务：呼吸练习、声音陪伴与睡前记录，逐步建立稳定的入睡信号。",
+      "joined": true
+    },
+    {
+      "id": 4,
+      "title": "7 天减压助眠计划",
+      "subtitle": "给高压力人群的夜间放松练习",
+      "goal": "减压",
+      "days": 7,
+      "coverColor": "linear-gradient(135deg,#204B3D,#6C9A72)",
+      "coverUrl": null,
+      "tags": "正念,高压人群",
+      "participants": 20150,
+      "completionRate": 82,
+      "description": "身体扫描、书写释放与呼吸练习组合，帮助大脑从工作模式切换。",
+      "joined": false
+    },
+    {
+      "id": 2,
+      "title": "14 天少夜醒计划",
+      "subtitle": "减少凌晨觉醒，提升连续睡眠",
+      "goal": "少夜醒",
+      "days": 14,
+      "coverColor": "linear-gradient(135deg,#0F4C5C,#3FA7A0)",
+      "coverUrl": null,
+      "tags": "进阶,含睡眠日志",
+      "participants": 18320,
+      "completionRate": 78,
+      "description": "从环境、饮食到情绪三条线索排查夜醒原因，并给出可执行的调整方案。",
+      "joined": false
+    },
+    {
+      "id": 3,
+      "title": "21 天早睡早起计划",
+      "subtitle": "把生物钟缓慢前移，而不是硬扛",
+      "goal": "早睡早起",
+      "days": 21,
+      "coverColor": "linear-gradient(135deg,#7A4B2A,#C98B5E)",
+      "coverUrl": null,
+      "tags": "生物钟,打卡",
+      "participants": 15680,
+      "completionRate": 71,
+      "description": "每 3 天提前 15 分钟，配合晨间光照与固定起床时间。",
+      "joined": false
+    }
+  ],
+  "timestamp": 1796196334284
+}

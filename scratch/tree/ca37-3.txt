@@ -1,0 +1,171 @@
+- frame | "W-28 PC 文章详情" | w=1440 h=1400 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1400 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-内容" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-声音库" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠知识" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠知识" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+      - frame | "导航-助眠计划" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠计划" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+          - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠知识" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠科学" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠周期到底是什么" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+          - frame | "收藏" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="收藏" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "分享" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="分享" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - rectangle | "头像" | w=32 h=32 | bg=rgb(242, 242, 247) | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "两栏布局" | w=fill_container h=fit_content | layout=horizontal gap=20
+          - frame | "左栏正文" | w=760 h=fit_content | layout=vertical gap=24 pad=[32.57,40.57,32.57,40.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=14
+                  - frame | "标签行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                    - frame | "分类标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(238, 238, 251) | r=5
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠科学" | color=rgb(94, 92, 230) | fs=10 | fw=600 | lh=1.4
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="8 分钟阅读" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                    - frame | "精选标签" | w=fit_content h=20 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(255, 244, 229) | r=5
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="编辑精选" | color=rgb(178, 106, 0) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠周期到底是什么？一篇讲清深睡与 REM" | color=rgb(29, 29, 31) | fs=30 | fw=600 | lh=1.4 | ls=0
+                - frame | "作者行" | w=fill_container h=fit_content | layout=horizontal pad=[20,0,24,0] align=center justify=space_between
+                  - frame | "作者信息" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+                    - rectangle | "作者头像" | w=36 h=36 | bg=rgb(242, 242, 247) | r=9999 | fs=16 | lh=1.5
+                    - frame | "文本" | w=189.2 h=fit_content | layout=vertical gap=1
+                      - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖睡眠研究院" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                      - rectangle | "图层" | w=fill_container h=fit_content | text="2024-03-11 · 12,840 阅读 · 326 收藏" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+                  - frame | "关注按钮" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(29, 29, 31) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="关注" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - rectangle | "首图" | w=fill_container h=280 | bg=rgb(242, 242, 247) | r=16 | fs=16 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=14
+              - rectangle | "图层" | w=fill_container h=fit_content | text="如果你曾经在凌晨三点醒来，或是在闹钟响前的十分钟突然清醒，你已经体验过睡眠周期的作用了。" | color=rgb(29, 29, 31) | fs=15 | lh=2
+              - rectangle | "图层" | w=fill_container h=fit_content | text="整晚睡眠并不是一条平缓的直线，而是由「非快速眼动睡眠（NREM）」和「快速眼动睡眠（REM）」交替构成的循环，每个周期大约 90 分钟。" | color=rgb(29, 29, 31) | fs=15 | lh=2
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=12
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="一个周期里发生了什么" | color=rgb(29, 29, 31) | fs=19 | fw=600 | lh=1.5 | ls=0
+              - rectangle | "图层" | w=fill_container h=fit_content | text="NREM 又可细分为 N1、N2、N3 三个阶段，其中 N3 即我们常说的深睡，是身体修复、免疫调节与记忆巩固最关键的窗口。" | color=rgb(29, 29, 31) | fs=15 | lh=2
+            - frame | "要点卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=16
+              - frame | "要点1" | w=fill_container h=fit_content | layout=horizontal gap=12
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[3,0,0,0]
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(255, 255, 255) | fs=10 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fit_content h=fit_content | text="前半夜以深睡为主，后半夜 REM 占比逐步升高" | color=rgb(58, 58, 60) | fs=13 | lh=1.7
+              - frame | "要点2" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[12,0,0,0]
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[3,0,0,0]
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="2" | color=rgb(255, 255, 255) | fs=10 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fit_content h=fit_content | text="每个周期末尾会有一次短暂觉醒，属于正常现象" | color=rgb(58, 58, 60) | fs=13 | lh=1.7
+              - frame | "要点3" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[12,0,0,0]
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[3,0,0,0]
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="3" | color=rgb(255, 255, 255) | fs=10 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fit_content h=fit_content | text="在周期末尾醒来，通常比深睡中被唤醒更清醒" | color=rgb(58, 58, 60) | fs=13 | lh=1.7
+            - rectangle | "图层" | w=fill_container h=fit_content | text="理解了这一点，你就能解释很多现象：为什么「睡够 8 小时却依然疲惫」，为什么被闹钟从深睡中叫醒会一整上午都昏沉。" | color=rgb(29, 29, 31) | fs=15 | lh=2
+            - frame | "引用区块" | w=fill_container h=fit_content | layout=vertical pad=[8,0,8,24] | border=0,0,0,4px rgb(94, 92, 230)
+              - rectangle | "图层" | w=fill_container h=fit_content | text="「不要追求睡满 8 小时，而要追求在合适的时间点醒来。」" | color=rgb(58, 58, 60) | fs=14 | lh=1.9
+            - frame | "数据卡" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "数据项" | w=fill_container h=fit_content | layout=vertical gap=3 pad=16.57 | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - rectangle | "图层" | w=fill_container h=fit_content | text="深睡占比参考" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                - rectangle | "图层" | w=fill_container h=fit_content | text="20% - 25%" | color=rgb(29, 29, 31) | fs=20 | fw=600 | lh=1.3 | ls=0
+              - frame | "数据项" | w=fill_container h=fit_content | layout=vertical gap=3 pad=16.57 | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - rectangle | "图层" | w=fill_container h=fit_content | text="REM 占比参考" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                - rectangle | "图层" | w=fill_container h=fit_content | text="20% - 25%" | color=rgb(29, 29, 31) | fs=20 | fw=600 | lh=1.3 | ls=0
+              - frame | "数据项" | w=fill_container h=fit_content | layout=vertical gap=3 pad=16.57 | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=14
+                - rectangle | "图层" | w=fill_container h=fit_content | text="单周期时长" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                - rectangle | "图层" | w=fill_container h=fit_content | text="约 90 分钟" | color=rgb(29, 29, 31) | fs=20 | fw=600 | lh=1.3 | ls=0
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+              - frame | "底部互动栏" | w=fill_container h=fit_content | layout=horizontal gap=24 pad=[32.57,0,0,0] align=center justify=space_between | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+                  - frame | "点赞按钮" | w=fit_content h=36 | layout=horizontal gap=8 pad=[0,16,0,16] align=center | bg=rgb(245, 245, 247) | r=9999
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=16 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="有帮助 238" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "收藏按钮" | w=fit_content h=36 | layout=horizontal gap=8 pad=[0,16,0,16] align=center | bg=rgb(245, 245, 247) | r=9999
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=16 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="收藏" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "分享按钮" | w=fit_content h=36 | layout=horizontal gap=8 pad=[0,16,0,16] align=center | bg=rgb(245, 245, 247) | r=9999
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=16 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="分享" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - frame | "商品入口" | w=fit_content h=36 | layout=horizontal gap=8 pad=[0,16,0,16] align=center | bg=rgb(29, 29, 31) | r=9999
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=15 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="文中同款助眠好物" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+          - frame | "右栏" | w=fill_container h=fit_content | layout=vertical gap=16
+            - frame | "目录卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="本文目录" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "目录项1" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[12,0,0,0] align=center
+                - rectangle | "竖条" | w=2 h=16 | bg=rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="一个周期里发生了什么" | color=rgb(94, 92, 230) | fs=12 | fw=600 | lh=1.3
+              - frame | "目录项2" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=center
+                - rectangle | "竖条" | w=2 h=16 | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="深睡为什么重要" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+              - frame | "目录项3" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=center
+                - rectangle | "竖条" | w=2 h=16 | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="如何顺应周期入睡" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+              - frame | "目录项4" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,0,0] align=center
+                - rectangle | "竖条" | w=2 h=16 | r=9999 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="常见误区与小结" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+            - frame | "作者卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="关于作者" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "作者主体" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14,0,0,0] align=center
+                - rectangle | "头像" | w=44 h=44 | bg=rgb(242, 242, 247) | r=9999 | fs=16 | lh=1.5
+                - frame | "文本" | w=91 h=fit_content | layout=vertical gap=1
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="夜栖睡眠研究院" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="已发布 286 篇科普" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[10,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="由睡眠医学与心理学背景的研究者组成，持续输出可验证、可执行的睡眠改善知识。" | color=rgb(142, 142, 147) | fs=12 | lh=1.7
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+                - frame | "关注" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="关注作者" | color=rgb(94, 92, 230) | fs=12 | fw=600 | lh=1.3
+            - frame | "相关音频卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="相关助眠音频" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "音频项1" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14,0,0,0] align=center justify=space_between
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+                  - rectangle | "封面" | w=40 h=40 | bg=rgb(242, 242, 247) | r=8 | fs=16 | lh=1.5
+                  - frame | "信息" | w=77.8 h=fit_content | layout=vertical gap=1
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="雨落屋檐" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 32 分钟" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=18 | ff=remixicon | lh=1.5
+              - frame | "音频项2" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[12,0,0,0] align=center justify=space_between
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+                  - rectangle | "封面" | w=40 h=40 | bg=rgb(242, 242, 247) | r=8 | fs=16 | lh=1.5
+                  - frame | "信息" | w=77.8 h=fit_content | layout=vertical gap=1
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="深海潮汐" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 45 分钟" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=18 | ff=remixicon | lh=1.5
+            - frame | "相关阅读卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="继续阅读" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "阅读项1" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14,0,0,0]
+                - rectangle | "缩略图" | w=48 h=48 | bg=rgb(242, 242, 247) | r=8 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="睡前刷手机，究竟影响了什么" | color=rgb(58, 58, 60) | fs=12 | lh=1.6
+              - frame | "阅读项2" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[12,0,0,0]
+                - rectangle | "缩略图" | w=48 h=48 | bg=rgb(242, 242, 247) | r=8 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="4-7-8 呼吸法：三分钟降低交感神经兴奋" | color=rgb(58, 58, 60) | fs=12 | lh=1.6
+              - frame | "阅读项3" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[12,0,0,0]
+                - rectangle | "缩略图" | w=48 h=48 | bg=rgb(242, 242, 247) | r=8 | fs=16 | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="焦虑性失眠：先安抚情绪，再谈睡着" | color=rgb(58, 58, 60) | fs=12 | lh=1.6
+            - frame | "加载失败态卡" | w=fill_container h=fit_content | layout=vertical pad=[16.57,20.57,16.57,20.57] | border=1px rgb(209, 209, 214) | r=18
+              - frame | "提示行" | w=fill_container h=fit_content | layout=horizontal gap=8
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[2,0,0,0]
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=14 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=292.3 h=fit_content | text="正文加载失败时将展示「内容加载失败，点击重试」，重试期间保留阅读位置与目录状态。" | color=rgb(142, 142, 147) | fs=11 | lh=1.6

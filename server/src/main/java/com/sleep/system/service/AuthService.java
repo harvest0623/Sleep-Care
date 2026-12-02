@@ -115,6 +115,36 @@ public class AuthService {
 
     public Map<String, Object> userLogin(String phone, String code) {
         verifyCode(phone, code);
+        return loginUser(phone);
+    }
+
+    public Map<String, Object> userLoginByPassword(String phone, String password) {
+        if (phone == null || !phone.matches("^1\\d{10}$")) {
+            throw new BusinessException("请输入正确的手机号");
+        }
+        AppUser user = userMapper.selectOne(new LambdaQueryWrapper<AppUser>()
+                .eq(AppUser::getPhone, phone));
+        if (user == null) {
+            throw new BusinessException(404, "该手机号尚未注册，请先注册");
+        }
+        if (user.getPassword() == null || user.getPassword().isBlank()) {
+            throw new BusinessException("该账号未设置密码，请使用验证码登录");
+        }
+        if (!passwordEncoder.matches(password, user.getPassword())) {
+            throw new BusinessException("手机号或密码错误");
+        }
+        if (user.getStatus() != null && user.getStatus() == 0) {
+            throw new BusinessException(403, "账号已被冻结，请联系客服");
+        }
+        user.setLastLoginTime(LocalDateTime.now());
+        userMapper.updateById(user);
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("token", JwtUtil.create(user.getId(), "user"));
+        result.put("user", toUserVO(user));
+        return result;
+    }
+
+    private Map<String, Object> loginUser(String phone) {
         AppUser user = userMapper.selectOne(new LambdaQueryWrapper<AppUser>()
                 .eq(AppUser::getPhone, phone));
         if (user == null) {

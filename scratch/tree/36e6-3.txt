@@ -1,0 +1,155 @@
+- frame | "W-21 PC 声音混合器" | w=1440 h=869.4 | layout=vertical | bg=rgb(11, 11, 16)
+  - frame | "页面容器" | w=1440 h=fit_content | layout=vertical pad=[32,40,48,40] | bg=rgb(11, 11, 16)
+    - frame | "顶部栏" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,32,0] align=center justify=space_between
+      - frame | "左侧返回" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+        - frame | "返回按钮" | w=36 h=36 | layout=horizontal pad=0.57 align=center justify=center | border=1px rgba(255, 255, 255, 0.1) | r=9999
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=19 | ff=remixicon | lh=1.5
+        - frame | "标题组" | w=170 h=fit_content | layout=vertical gap=1
+          - rectangle | "图层" | w=fill_container h=fit_content | text="声音混合" | color=rgb(255, 255, 255) | fs=18 | fw=600 | lh=1.3 | ls=0
+          - rectangle | "图层" | w=fill_container h=fit_content | text="最多同时混合 5 条音轨 · 当前 3 条" | color=rgb(110, 110, 115) | fs=11 | lh=1.3
+      - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+        - frame | "重置按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | border=1px rgba(255, 255, 255, 0.1) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="重置" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+        - frame | "保存预设按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0,16,0,16] align=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=15 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="保存为我的预设" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+    - frame | "主体两栏" | w=fill_container h=fit_content | layout=horizontal gap=24
+      - frame | "左声场区" | w=420 h=fit_content | layout=vertical pad=[28.57,24.57,28.57,24.57] align=center | bg=rgba(255, 255, 255, 0.05) | border=1px rgb(229, 231, 235) | r=20
+        - frame | "声场可视化" | w=300 h=300 | layout=horizontal align=center justify=center
+          - frame | "外环" | w=300 h=300 | layout=horizontal pad=0.57 align=center justify=center | border=1px rgb(229, 231, 235) | r=9999
+            - frame | "中环" | w=224 h=224 | layout=horizontal pad=0.57 align=center justify=center | border=1px rgba(94, 92, 230, 0.4) | r=9999
+              - frame | "内环" | w=148 h=148 | layout=horizontal pad=0.57 align=center justify=center | border=1px rgba(94, 92, 230, 0.5) | r=9999
+                - frame | "中心图标" | w=76 h=76 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9999
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=30 | ff=remixicon | lh=1.5
+        - frame | "声场标签行" | w=fit_content h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+          - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | r=9999
+            - rectangle | "图层" | w=fit_content h=fit_content | text="雨声 62%" | color=rgb(165, 163, 245) | fs=10 | lh=1.4
+          - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | r=9999
+            - rectangle | "图层" | w=fit_content h=fit_content | text="海浪 38%" | color=rgb(165, 163, 245) | fs=10 | lh=1.4
+          - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | r=9999
+            - rectangle | "图层" | w=fit_content h=fit_content | text="钢琴 26%" | color=rgb(165, 163, 245) | fs=10 | lh=1.4
+        - frame | "主控区" | w=fit_content h=fit_content | layout=horizontal gap=24 pad=[28,0,0,0] align=center
+          - frame | "定时按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | border=1px rgba(255, 255, 255, 0.1) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="定时 30 分钟" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+          - frame | "播放暂停" | w=62 h=62 | layout=horizontal align=center justify=center | bg=rgb(255, 255, 255) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(11, 11, 16) | fs=26 | ff=remixicon | lh=1.5
+          - frame | "导出按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | border=1px rgba(255, 255, 255, 0.1) | r=9999
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="分享" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+        - frame | "container" | w=fit_content h=fit_content | layout=vertical pad=[14,0,0,0]
+          - rectangle | "图层" | w=fit_content h=fit_content | text="正在播放 · 已持续 08:24 / 时长不限" | color=rgb(110, 110, 115) | fs=11 | lh=1.5
+      - frame | "右音轨区" | w=fill_container h=fit_content | layout=vertical gap=16
+        - frame | "音轨列表卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgba(255, 255, 255, 0.05) | border=1px rgb(229, 231, 235) | r=20
+          - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,16,0] align=center justify=space_between
+            - rectangle | "图层" | w=fit_content h=fit_content | text="音轨列表" | color=rgb(255, 255, 255) | fs=14 | fw=600 | lh=1.4
+            - frame | "数量提示" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+              - rectangle | "图层" | w=fit_content h=fit_content | text="已启用 3 / 5 条" | color=rgb(110, 110, 115) | fs=11 | lh=1.3
+          - frame | "音轨行-雨声" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[16.57,0,16,0] align=center | border=1,0,0,0px rgb(229, 231, 235)
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(165, 163, 245) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "名称区" | w=110 h=fit_content | layout=vertical gap=1
+              - rectangle | "图层" | w=fill_container h=fit_content | text="雨声" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 已缓存" | color=rgb(110, 110, 115) | fs=10 | lh=1.4
+            - frame | "滑杆区" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "滑杆轨道" | w=fill_container h=6 | layout=vertical | bg=rgba(255, 255, 255, 0.1) | r=9999
+                - frame | "滑杆值" | w=361.4 h=6 | layout=horizontal align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+                  - rectangle | "滑块" | w=14 h=14 | bg=rgb(255, 255, 255) | border=2px rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=36 h=fit_content | text="62%" | color=rgb(199, 199, 204) | fs=11 | lh=1.3 | ta=right
+            - frame | "开关-开" | w=42 h=24 | layout=horizontal pad=[0,3,0,3] align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+              - rectangle | "滑块" | w=18 h=18 | bg=rgb(255, 255, 255) | r=9999 | fs=16 | lh=1.5
+          - frame | "音轨行-海浪" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[16.57,0,16,0] align=center | border=1,0,0,0px rgb(229, 231, 235)
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(165, 163, 245) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "名称区" | w=110 h=fit_content | layout=vertical gap=1
+              - rectangle | "图层" | w=fill_container h=fit_content | text="海浪" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 已缓存" | color=rgb(110, 110, 115) | fs=10 | lh=1.4
+            - frame | "滑杆区" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "滑杆轨道" | w=fill_container h=6 | layout=vertical | bg=rgba(255, 255, 255, 0.1) | r=9999
+                - frame | "滑杆值" | w=221.5 h=6 | layout=horizontal align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+                  - rectangle | "滑块" | w=14 h=14 | bg=rgb(255, 255, 255) | border=2px rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=36 h=fit_content | text="38%" | color=rgb(199, 199, 204) | fs=11 | lh=1.3 | ta=right
+            - frame | "开关-开" | w=42 h=24 | layout=horizontal pad=[0,3,0,3] align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+              - rectangle | "滑块" | w=18 h=18 | bg=rgb(255, 255, 255) | r=9999 | fs=16 | lh=1.5
+          - frame | "音轨行-钢琴" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[16.57,0,16,0] align=center | border=1,0,0,0px rgb(229, 231, 235)
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(165, 163, 245) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "名称区" | w=110 h=fit_content | layout=vertical gap=1
+              - rectangle | "图层" | w=fill_container h=fit_content | text="钢琴" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="音乐 · 已缓存" | color=rgb(110, 110, 115) | fs=10 | lh=1.4
+            - frame | "滑杆区" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "滑杆轨道" | w=fill_container h=6 | layout=vertical | bg=rgba(255, 255, 255, 0.1) | r=9999
+                - frame | "滑杆值" | w=151.5 h=6 | layout=horizontal align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+                  - rectangle | "滑块" | w=14 h=14 | bg=rgb(255, 255, 255) | border=2px rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=36 h=fit_content | text="26%" | color=rgb(199, 199, 204) | fs=11 | lh=1.3 | ta=right
+            - frame | "开关-开" | w=42 h=24 | layout=horizontal pad=[0,3,0,3] align=center justify=end | bg=rgb(94, 92, 230) | r=9999
+              - rectangle | "滑块" | w=18 h=18 | bg=rgb(255, 255, 255) | r=9999 | fs=16 | lh=1.5
+          - frame | "音轨行-篝火-未启用" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[16.57,0,16,0] align=center | border=1,0,0,0px rgb(229, 231, 235)
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(72, 72, 74) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "名称区" | w=110 h=fit_content | layout=vertical gap=1
+              - rectangle | "图层" | w=fill_container h=fit_content | text="篝火" | color=rgb(142, 142, 147) | fs=13 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 需下载" | color=rgb(72, 72, 74) | fs=10 | lh=1.4
+            - frame | "滑杆区" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "滑杆轨道" | w=fill_container h=6 | layout=vertical | r=9999
+                - rectangle | "滑杆值" | w=233.1 h=6 | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=36 h=fit_content | text="40%" | color=rgb(72, 72, 74) | fs=11 | lh=1.3 | ta=right
+            - frame | "开关-关" | w=42 h=24 | layout=horizontal pad=[0,3,0,3] align=center | r=9999
+              - rectangle | "滑块" | w=18 h=18 | bg=rgba(255, 255, 255, 0.7) | r=9999 | fs=16 | lh=1.5
+          - frame | "音轨行-虫鸣-未启用" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[16.57,0,16,0] align=center | border=1,0,0,0px rgb(229, 231, 235)
+            - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(72, 72, 74) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "名称区" | w=110 h=fit_content | layout=vertical gap=1
+              - rectangle | "图层" | w=fill_container h=fit_content | text="虫鸣" | color=rgb(142, 142, 147) | fs=13 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 需下载" | color=rgb(72, 72, 74) | fs=10 | lh=1.4
+            - frame | "滑杆区" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+              - frame | "滑杆轨道" | w=fill_container h=6 | layout=vertical | r=9999
+                - rectangle | "滑杆值" | w=174.9 h=6 | r=9999 | fs=16 | lh=1.5
+              - rectangle | "图层" | w=36 h=fit_content | text="30%" | color=rgb(72, 72, 74) | fs=11 | lh=1.3 | ta=right
+            - frame | "开关-关" | w=42 h=24 | layout=horizontal pad=[0,3,0,3] align=center | r=9999
+              - rectangle | "滑块" | w=18 h=18 | bg=rgba(255, 255, 255, 0.7) | r=9999 | fs=16 | lh=1.5
+          - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+            - frame | "上限提示" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,12,10,12] align=center | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=14 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="同时最多混合 5 种声音，达到上限后开启新音轨将提示关闭其他音轨" | color=rgb(255, 184, 77) | fs=11 | lh=1.5
+        - frame | "预设卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgba(255, 255, 255, 0.05) | border=1px rgb(229, 231, 235) | r=20
+          - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,16,0] align=center justify=space_between
+            - rectangle | "图层" | w=fit_content h=fit_content | text="我的预设" | color=rgb(255, 255, 255) | fs=14 | fw=600 | lh=1.4
+            - frame | "新建预设" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(165, 163, 245) | fs=13 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="新建" | color=rgb(165, 163, 245) | fs=11 | lh=1.3
+          - frame | "预设行" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+            - frame | "预设-深度睡眠-选中" | w=fill_container h=fit_content | layout=vertical pad=[12.57,16.57,12.57,16.57] | border=1px rgb(94, 92, 230) | r=14
+              - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(165, 163, 245) | fs=15 | ff=remixicon | lh=1.5
+                - rectangle | "选中点" | w=6 h=6 | bg=rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="深度睡眠" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="雨声 + 海浪 + 钢琴" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "预设-专注" | w=fill_container h=fit_content | layout=vertical pad=[12.57,16.57,12.57,16.57] | bg=rgba(255, 255, 255, 0.05) | border=1px rgba(255, 255, 255, 0.1) | r=14
+              - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="专注" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="雨声 + 虫鸣" | color=rgb(110, 110, 115) | fs=10 | lh=1.4
+            - frame | "预设-冥想" | w=fill_container h=fit_content | layout=vertical pad=[12.57,16.57,12.57,16.57] | bg=rgba(255, 255, 255, 0.05) | border=1px rgba(255, 255, 255, 0.1) | r=14
+              - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="冥想" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="钢琴 + 海浪" | color=rgb(110, 110, 115) | fs=10 | lh=1.4
+            - frame | "预设-我的雨夜" | w=fill_container h=fit_content | layout=vertical pad=[12.57,16.57,12.57,16.57] | bg=rgba(255, 255, 255, 0.05) | border=1px rgba(255, 255, 255, 0.1) | r=14
+              - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(72, 72, 74) | fs=13 | ff=remixicon | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="我的雨夜" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="雨声 80% + 篝火 20%" | color=rgb(110, 110, 115) | fs=10 | lh=1.4
+        - frame | "离线提示" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[12.57,16.57,12.57,16.57] align=center | bg=rgba(255, 255, 255, 0.05) | border=1px rgb(229, 231, 235) | r=12
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+          - rectangle | "图层" | w=fit_content h=fit_content | text="当前处于弱网状态，仅可播放已缓存的 3 条音轨；未缓存音轨将在联网后自动补齐" | color=rgb(142, 142, 147) | fs=11 | lh=1.5

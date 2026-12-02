@@ -1,0 +1,156 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "id": 1,
+    "title": "7 天入睡改善计划",
+    "subtitle": "用一周时间，把入睡时间缩短到 30 分钟以内",
+    "goal": "入睡快",
+    "days": 7,
+    "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+    "coverUrl": null,
+    "tags": "新手友好,每晚 15 分钟",
+    "participants": 24860,
+    "completionRate": 86,
+    "description": "每天一个轻量任务：呼吸练习、声音陪伴与睡前记录，逐步建立稳定的入睡信号。",
+    "schedule": [
+      {
+        "day": 1,
+        "tasks": [
+          {
+            "id": 1,
+            "title": "听 15 分钟「雨落屋檐」",
+            "type": "listen"
+          },
+          {
+            "id": 2,
+            "title": "完成睡前呼吸练习",
+            "type": "breath"
+          },
+          {
+            "id": 3,
+            "title": "记录今晚入睡时间",
+            "type": "record"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "tasks": [
+          {
+            "id": 4,
+            "title": "睡前 1 小时调暗灯光",
+            "type": "habit"
+          },
+          {
+            "id": 5,
+            "title": "听 20 分钟「深夜身体扫描」",
+            "type": "listen"
+          },
+          {
+            "id": 6,
+            "title": "记录今晚入睡时间",
+            "type": "record"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "tasks": [
+          {
+            "id": 7,
+            "title": "听 15 分钟「雨落屋檐」",
+            "type": "listen"
+          },
+          {
+            "id": 8,
+            "title": "完成睡前呼吸练习",
+            "type": "breath"
+          },
+          {
+            "id": 9,
+            "title": "记录今晚入睡时间",
+            "type": "record"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "tasks": [
+          {
+            "id": 10,
+            "title": "睡前远离屏幕 30 分钟",
+            "type": "habit"
+          },
+          {
+            "id": 11,
+            "title": "听 20 分钟「凌晨的海」",
+            "type": "listen"
+          },
+          {
+            "id": 12,
+            "title": "记录今晚入睡时间",
+            "type": "record"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "tasks": [
+          {
+            "id": 13,
+            "title": "完成 4-7-8 呼吸三组",
+            "type": "breath"
+          },
+          {
+            "id": 14,
+            "title": "听 15 分钟「月光钢琴」",
+            "type": "listen"
+          },
+          {
+            "id": 15,
+            "title": "记录今晚入睡时间",
+            "type": "record"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "tasks": [
+          {
+            "id": 16,
+            "title": "睡前写下明天的三件事",
+            "type": "habit"
+          },
+          {
+            "id": 17,
+            "title": "听 20 分钟「森林夜行」",
+            "type": "listen"
+          },
+          {
+            "id": 18,
+            "title": "记录今晚入睡时间",
+            "type": "record"
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "tasks": [
+          {
+            "id": 19,
+            "title": "回顾本周入睡时间变化",
+            "type": "review"
+          },
+          {
+            "id": 20,
+            "title": "选择一首固定的睡前声音",
+            "type": "listen"
+          }
+        ]
+      }
+    ],
+    "joined": true
+  },
+  "timestamp": 1796196334293
+}

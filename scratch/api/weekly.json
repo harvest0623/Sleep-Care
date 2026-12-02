@@ -1,0 +1,136 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "list": [
+      {
+        "date": "2026-11-26",
+        "label": "四",
+        "day": 26,
+        "hours": 7.4,
+        "score": 90,
+        "deep": 97,
+        "light": 212,
+        "rem": 106,
+        "awake": 27,
+        "latency": 36,
+        "wakeCount": 1
+      },
+      {
+        "date": "2026-11-27",
+        "label": "五",
+        "day": 27,
+        "hours": 7.3,
+        "score": 79,
+        "deep": 96,
+        "light": 209,
+        "rem": 104,
+        "awake": 26,
+        "latency": 33,
+        "wakeCount": 3
+      },
+      {
+        "date": "2026-11-28",
+        "label": "六",
+        "day": 28,
+        "hours": 7.1,
+        "score": 68,
+        "deep": 94,
+        "light": 205,
+        "rem": 103,
+        "awake": 26,
+        "latency": 30,
+        "wakeCount": 2
+      },
+      {
+        "date": "2026-11-29",
+        "label": "日",
+        "day": 29,
+        "hours": 7,
+        "score": 93,
+        "deep": 93,
+        "light": 202,
+        "rem": 101,
+        "awake": 25,
+        "latency": 27,
+        "wakeCount": 1
+      },
+      {
+        "date": "2026-11-30",
+        "label": "一",
+        "day": 30,
+        "hours": 6.9,
+        "score": 82,
+        "deep": 91,
+        "light": 199,
+        "rem": 99,
+        "awake": 25,
+        "latency": 24,
+        "wakeCount": 3
+      },
+      {
+        "date": "2026-12-01",
+        "label": "二",
+        "day": 1,
+        "hours": 7.2,
+        "score": 82,
+        "deep": 96,
+        "light": 208,
+        "rem": 104,
+        "awake": 24,
+        "latency": 22,
+        "wakeCount": 2
+      },
+      {
+        "date": "2026-12-02",
+        "label": "三",
+        "day": 2,
+        "hours": 6.7,
+        "score": 60,
+        "deep": 88,
+        "light": 192,
+        "rem": 96,
+        "awake": 24,
+        "latency": 18,
+        "wakeCount": 1
+      }
+    ],
+    "avgHours": 7.1,
+    "avgScore": 79,
+    "avgLatency": 27,
+    "avgWake": 2,
+    "days": 7,
+    "stages": [
+      {
+        "name": "深睡",
+        "minutes": 655,
+        "label": "10h55m",
+        "color": "#3C3A8F"
+      },
+      {
+        "name": "浅睡",
+        "minutes": 1427,
+        "label": "23h47m",
+        "color": "#7A78E8"
+      },
+      {
+        "name": "REM",
+        "minutes": 713,
+        "label": "11h53m",
+        "color": "#B9B8F5"
+      },
+      {
+        "name": "清醒",
+        "minutes": 177,
+        "label": "2h57m",
+        "color": "#E5E5EA"
+      }
+    ],
+    "insights": [
+      "本周有 7 晚记录，平均睡眠 7.1 小时。",
+      "深睡总时长为 10 小时，占全部睡眠的 23%。",
+      "建议继续保持固定起床时间，让生物钟更稳定。"
+    ]
+  },
+  "timestamp": 1796196334576
+}

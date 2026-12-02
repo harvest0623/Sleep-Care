@@ -4,9 +4,11 @@
     "private": true,
     "description": "助眠服务管理系统",
     "scripts": {
-        "dev:user": "pnpm --filter user-h5 dev",
-        "dev:admin": "pnpm --filter admin-web dev",
-        "build:user": "pnpm --filter user-h5 build",
-        "build:admin": "pnpm --filter admin-web build"
+        "dev:web": "npm --prefix apps/user-web run dev",
+        "dev:h5": "npm --prefix apps/user-h5 run dev",
+        "dev:admin": "npm --prefix apps/admin-web run dev",
+        "build:web": "npm --prefix apps/user-web run build",
+        "build:h5": "npm --prefix apps/user-h5 run build",
+        "build:admin": "npm --prefix apps/admin-web run build"
     }
 }

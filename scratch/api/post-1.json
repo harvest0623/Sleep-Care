@@ -1,0 +1,40 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "id": 1,
+    "userId": 2,
+    "authorName": "小夜猫",
+    "authorColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+    "content": "连着打卡第 6 天，昨晚居然在 12 点前睡着了。没有做什么特别的事，只是把手机放到了客厅。",
+    "images": null,
+    "topic": "打卡日记",
+    "likeCount": 128,
+    "commentCount": 24,
+    "createdAt": "2026-12-02T12:01:15",
+    "liked": false,
+    "comments": [
+      {
+        "id": 1,
+        "postId": 1,
+        "userId": 2,
+        "authorName": "晚风",
+        "authorColor": "linear-gradient(135deg,#123A4D,#3C8FA8)",
+        "content": "把手机放客厅真的有用，我也坚持了一周。",
+        "createdAt": "2026-12-02T13:01:15",
+        "deleted": 0
+      },
+      {
+        "id": 2,
+        "postId": 1,
+        "userId": 2,
+        "authorName": "阿昼",
+        "authorColor": "linear-gradient(135deg,#204B3D,#6C9A72)",
+        "content": "恭喜！继续打卡。",
+        "createdAt": "2026-12-02T13:31:15",
+        "deleted": 0
+      }
+    ]
+  },
+  "timestamp": 1796196334438
+}

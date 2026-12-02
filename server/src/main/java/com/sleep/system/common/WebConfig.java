@@ -14,7 +14,7 @@ public class WebConfig implements WebMvcConfigurer {
     @Override
     public void addInterceptors(InterceptorRegistry registry) {
         registry.addInterceptor(new JwtInterceptor())
-                .addPathPatterns("/api/admin/**", "/api/user/**")
+                .addPathPatterns("/api/admin/**", "/api/user/**", "/api/pc/**")
                 .excludePathPatterns(
                         "/api/health",
                         "/api/admin/auth/login",

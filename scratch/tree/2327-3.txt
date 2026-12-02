@@ -1,0 +1,175 @@
+- frame | "W-26 PC 帮助中心与客服" | w=1440 h=1058.4 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1058.4 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-账户" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="账户" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-个人中心" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="个人中心" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-帮助中心" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="帮助与客服" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+      - frame | "分组-其他" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="快捷" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-我的订单" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的订单" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-我的预约" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的预约" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+          - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="账户" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="帮助与客服" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "搜索框" | w=360 h=36 | layout=horizontal gap=8 pad=[0,12,0,12] align=center | bg=rgb(245, 245, 247) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="搜索问题关键词，如「退款」「取消预约」" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "头像" | w=32 h=32 | bg=rgb(242, 242, 247) | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "页头" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[0,0,20,0]
+          - rectangle | "图层" | w=fill_container h=fit_content | text="帮助与客服" | color=rgb(29, 29, 31) | fs=24 | fw=600 | lh=1.3 | ls=0
+          - rectangle | "图层" | w=fill_container h=fit_content | text="自助查询常见问题，或转接人工客服（服务时间 09:00 - 22:00）" | color=rgb(142, 142, 147) | fs=13 | lh=1.5
+        - frame | "两栏布局" | w=fill_container h=fit_content | layout=horizontal gap=20
+          - frame | "左栏分类" | w=260 h=fit_content | layout=vertical gap=4 pad=[16.57,12.57,16.57,12.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - rectangle | "图层" | w=fill_container h=fit_content | text="问题分类" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[4,0,0,0]
+              - frame | "分类-全部-选中" | w=fill_container h=40 | layout=horizontal gap=10 pad=[0,12,0,12] align=center justify=space_between | bg=rgb(238, 238, 251) | r=10
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="全部问题" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+                - rectangle | "图层" | w=fit_content h=fit_content | text="48" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+            - frame | "分类-账号相关" | w=fill_container h=40 | layout=horizontal gap=10 pad=[0,12,0,12] align=center justify=space_between | r=10
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="账号相关" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+              - rectangle | "图层" | w=fit_content h=fit_content | text="9" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+            - frame | "分类-睡眠记录" | w=fill_container h=40 | layout=horizontal gap=10 pad=[0,12,0,12] align=center justify=space_between | r=10
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠记录" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+              - rectangle | "图层" | w=fit_content h=fit_content | text="11" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+            - frame | "分类-会员与订单" | w=fill_container h=40 | layout=horizontal gap=10 pad=[0,12,0,12] align=center justify=space_between | r=10
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="会员与订单" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+              - rectangle | "图层" | w=fit_content h=fit_content | text="14" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+            - frame | "分类-预约咨询" | w=fill_container h=40 | layout=horizontal gap=10 pad=[0,12,0,12] align=center justify=space_between | r=10
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="预约咨询" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+              - rectangle | "图层" | w=fit_content h=fit_content | text="8" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+            - frame | "分类-内容播放" | w=fill_container h=40 | layout=horizontal gap=10 pad=[0,12,0,12] align=center justify=space_between | r=10
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="内容播放" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+              - rectangle | "图层" | w=fit_content h=fit_content | text="6" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+              - rectangle | "分隔线" | w=fill_container h=1 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+              - frame | "客服入口卡" | w=fill_container h=fit_content | layout=vertical pad=12.57 | bg=rgb(250, 250, 252) | border=1px rgb(237, 237, 240) | r=12
+                - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=14 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="在线客服" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                  - frame | "状态行" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                    - rectangle | "点" | w=6 h=6 | bg=rgb(52, 199, 89) | r=9999 | fs=16 | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="在线 · 平均响应 2 分钟" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[10,0,0,0]
+                  - frame | "去咨询" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=8
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="立即咨询" | color=rgb(255, 255, 255) | fs=11 | fw=600 | lh=1.3
+          - frame | "右栏" | w=fill_container h=fit_content | layout=vertical gap=16
+            - frame | "热门问题卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,12,0] align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="热门问题" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="点击展开答案" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+              - frame | "问答项1-展开" | w=fill_container h=fit_content | layout=vertical gap=12 pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "问题行" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(94, 92, 230) | fs=10 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠数据没有同步，怎么补录？" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.5
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[0,0,0,32]
+                  - frame | "答案区" | w=fill_container h=fit_content | layout=vertical pad=[12,16,12,16] | bg=rgb(250, 250, 252) | r=10
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="进入「睡眠日历」，点击无记录的日期即可补录；也可在「睡眠日报」页右上角选择「编辑记录」。补录最多可回溯 30 天，超过 30 天的数据不支持修改。" | color=rgb(58, 58, 60) | fs=12 | lh=1.8
+              - frame | "问答项2" | w=fill_container h=fit_content | layout=vertical pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "问题行" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="2" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="预约成功后可以改期或退款吗？" | color=rgb(58, 58, 60) | fs=13 | lh=1.5
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+              - frame | "问答项3" | w=fill_container h=fit_content | layout=vertical pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "问题行" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="3" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="会员自动续费怎么关闭？" | color=rgb(58, 58, 60) | fs=13 | lh=1.5
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+              - frame | "问答项4" | w=fill_container h=fit_content | layout=vertical pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "问题行" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="4" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="播放音频时息屏会中断吗？" | color=rgb(58, 58, 60) | fs=13 | lh=1.5
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+              - frame | "问答项5" | w=fill_container h=fit_content | layout=vertical pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "问题行" | w=fill_container h=fit_content | layout=horizontal gap=12 align=center
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="5" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="咨询内容会被其他人看到吗？" | color=rgb(58, 58, 60) | fs=13 | lh=1.5
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "客服渠道卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="联系客服" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5 | ls=0
+              - frame | "渠道行" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[16,0,0,0] align=center
+                - frame | "渠道-在线客服" | w=fill_container h=fit_content | layout=vertical pad=16.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+                  - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=11
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[9,0,0,0]
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="在线客服" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="09:00 - 22:00 · 立即响应" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+                    - frame | "按钮" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=8
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="开始咨询" | color=rgb(255, 255, 255) | fs=11 | fw=600 | lh=1.3
+                - frame | "渠道-电话客服" | w=fill_container h=fit_content | layout=vertical pad=16.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+                  - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=11
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=16 | ff=remixicon | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[9,0,0,0]
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="电话客服" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="400-820-3040（转 2）" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+                    - frame | "按钮" | w=fill_container h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(29, 29, 31) | r=8
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="拨打" | color=rgb(29, 29, 31) | fs=11 | fw=600 | lh=1.3
+                - frame | "渠道-意见反馈" | w=fill_container h=fit_content | layout=vertical pad=16.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+                  - frame | "图标底" | w=36 h=36 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=11
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=16 | ff=remixicon | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[9,0,0,0]
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="意见反馈" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[2,0,0,0]
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="提交后生成工单号" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+                    - frame | "按钮" | w=fill_container h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(29, 29, 31) | r=8
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="去反馈" | color=rgb(29, 29, 31) | fs=11 | fw=600 | lh=1.3
+            - frame | "非工作时间卡" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[16,24,16,24] align=center | bg=rgb(255, 244, 229) | r=18
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(178, 106, 0) | fs=16 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="当前为非客服工作时间（22:00 后），在线客服按钮置灰，可提交工单或留言，次日 09:00 前回复。" | color=rgb(178, 106, 0) | fs=12 | lh=1.5
+            - frame | "搜索无结果卡" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[20.57,24.57,20.57,24.57] align=center justify=space_between | border=1px rgb(209, 209, 214) | r=18
+              - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=22 | ff=remixicon | lh=1.5
+                - frame | "文本" | w=228 h=fit_content | layout=vertical gap=2
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="未找到相关问题" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="试试更换关键词，或直接联系客服帮你处理" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+              - frame | "联系客服" | w=fit_content h=32 | layout=horizontal pad=[0,16,0,16] align=center justify=center | bg=rgb(29, 29, 31) | r=8
+                - rectangle | "图层" | w=fit_content h=fit_content | text="联系客服" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3

@@ -1,0 +1,48 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "id": 1,
+    "name": "夜栖助眠香薰礼盒",
+    "category": "香薰",
+    "price": 199,
+    "memberPrice": 179,
+    "currentPrice": 179,
+    "stock": 320,
+    "sales": 2186,
+    "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+    "coverUrl": null,
+    "description": "雪松与薰衣草复方精油，配合藤条缓慢扩香，适合 15-20㎡ 卧室。",
+    "tags": "天然精油,附扩香藤条",
+    "rating": 4.9,
+    "status": 1,
+    "images": [
+      "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "linear-gradient(135deg,#3C3A8F,#7A78E8)"
+    ],
+    "highlights": [
+      "天然材质",
+      "7 天无理由退换",
+      "满 199 包邮"
+    ],
+    "related": [
+      {
+        "id": 10,
+        "name": "薰衣草睡眠喷雾",
+        "category": "香薰",
+        "price": 99,
+        "memberPrice": 85,
+        "currentPrice": 85,
+        "stock": 640,
+        "sales": 2310,
+        "coverColor": "linear-gradient(135deg,#4B3B2A,#A98C61)",
+        "coverUrl": null,
+        "description": "细雾型枕边喷雾，淡淡草本气息，睡前轻喷两下。",
+        "tags": "便携,无酒精",
+        "rating": 4.5,
+        "status": 1
+      }
+    ]
+  },
+  "timestamp": 1796196334376
+}

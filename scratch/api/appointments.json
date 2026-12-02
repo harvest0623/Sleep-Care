@@ -1,0 +1,55 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 1,
+      "appointmentNo": "AP20260312001",
+      "therapistId": 1,
+      "therapistName": "林知远",
+      "therapistTitle": "睡眠医学心理咨询师",
+      "avatarColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "date": "2026-12-04",
+      "dateLabel": "12 月 4 日",
+      "timeSlot": "19:00-19:50",
+      "mode": "视频",
+      "price": 299,
+      "status": "已确认",
+      "remark": "最近两周入睡困难",
+      "createdAt": "2026-12-02T15:01:15"
+    },
+    {
+      "id": 2,
+      "appointmentNo": "AP20260225002",
+      "therapistId": 2,
+      "therapistName": "苏晚",
+      "therapistTitle": "注册心理师 · 正念导师",
+      "avatarColor": "linear-gradient(135deg,#1F3D2B,#4E7D5A)",
+      "date": "2026-11-26",
+      "dateLabel": "11 月 26 日",
+      "timeSlot": "20:00-20:50",
+      "mode": "语音",
+      "price": 239,
+      "status": "已完成",
+      "remark": "压力较大，夜间易醒",
+      "createdAt": "2026-12-02T15:01:15"
+    },
+    {
+      "id": 3,
+      "appointmentNo": "AP20260402003",
+      "therapistId": 4,
+      "therapistName": "顾言",
+      "therapistTitle": "中医睡眠调理师",
+      "avatarColor": "linear-gradient(135deg,#7A4B2A,#C98B5E)",
+      "date": "2026-12-11",
+      "dateLabel": "12 月 11 日",
+      "timeSlot": "18:00-18:50",
+      "mode": "图文",
+      "price": 219,
+      "status": "待确认",
+      "remark": "想了解体质调理",
+      "createdAt": "2026-12-02T15:01:15"
+    }
+  ],
+  "timestamp": 1796196334357
+}

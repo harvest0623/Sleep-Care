@@ -1,0 +1,14 @@
+UPDATE message SET read_flag=0 WHERE id IN (1,2,3);
+DELETE FROM sleep_record WHERE sleep_date='2026-09-01';
+DELETE c FROM plan_checkin c JOIN app_user u ON c.user_id=u.id WHERE u.phone='13997294399';
+DELETE p FROM user_plan p JOIN app_user u ON p.user_id=u.id WHERE u.phone='13997294399';
+DELETE f FROM app_user_profile f JOIN app_user u ON f.user_id=u.id WHERE u.phone='13997294399';
+DELETE FROM app_user WHERE phone='13997294399';
+DELETE FROM assessment_record WHERE id=5;
+DELETE FROM appointment WHERE id=5;
+DELETE FROM consult_message WHERE appointment_id=1 AND content LIKE '闭环测试%';
+DELETE FROM order_logistics WHERE order_id=6;
+DELETE FROM order_item WHERE order_id=6;
+DELETE FROM orders WHERE id=6;
+DELETE FROM post_comment WHERE content LIKE '闭环测试评论%';
+DELETE FROM mix_preset WHERE id=3;

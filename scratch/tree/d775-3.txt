@@ -1,0 +1,277 @@
+- frame | "W-15 PC 助眠师详情与预约" | w=1440 h=1157.9 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1157.9 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-睡眠" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-睡眠日报" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日报" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-趋势分析" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="趋势分析" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠日历" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日历" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-内容" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-声音库" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-我的收藏" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的收藏" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠计划" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠计划" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-服务" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="服务" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-找助眠师" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="找助眠师" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+      - frame | "导航-助眠商城" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠商城" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡前社区" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡前社区" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+          - rectangle | "图层" | w=fit_content h=fit_content | text="找助眠师" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+          - rectangle | "图层" | w=fit_content h=fit_content | text="陈静" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+          - frame | "收藏" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="收藏" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "分享" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="分享" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - rectangle | "头像" | w=32 h=32 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "两栏布局" | w=fill_container h=fit_content | layout=horizontal gap=20
+          - frame | "左栏个人卡" | w=360 h=fit_content | layout=vertical gap=16
+            - frame | "资料卡" | w=fill_container h=fit_content | layout=vertical gap=20 pad=24.57 align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "container" | w=fit_content h=fit_content | layout=vertical align=center
+                - frame | "container" | w=fit_content h=fit_content | layout=vertical gap=5 align=center
+                  - frame | "container" | w=fit_content h=fit_content | layout=vertical gap=16 align=center
+                    - rectangle | "头像" | w=104 h=104 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+                    - frame | "姓名行" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="陈静" | color=rgb(29, 29, 31) | fs=20 | fw=600 | lh=1.3 | ls=0
+                      - frame | "在线状态" | w=fit_content h=20 | layout=horizontal gap=6 pad=[0,8,0,8] align=center | bg=rgb(233, 249, 239) | r=9999
+                        - rectangle | "点" | w=6 h=6 | bg=rgb(52, 199, 89) | r=9999 | fs=16 | lh=1.5
+                        - rectangle | "图层" | w=fit_content h=fit_content | text="今日可约" | color=rgb(36, 138, 61) | fs=10 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="国家二级心理咨询师 · 从业 9 年" | color=rgb(142, 142, 147) | fs=12 | lh=1.5
+                - frame | "标签行" | w=fit_content h=fit_content | layout=horizontal gap=8 pad=[16,0,0,0] align=center
+                  - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(238, 238, 251) | r=6
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="焦虑性失眠" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+                  - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(238, 238, 251) | r=6
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="情绪调节" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+              - frame | "数据行" | w=fill_container h=fit_content | layout=horizontal pad=[20.57,0,0,0] align=center | border=1,0,0,0px rgb(242, 242, 247)
+                - frame | "数据-评分" | w=fill_container h=fit_content | layout=vertical gap=1 align=center
+                  - frame | "值行" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=12 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="4.9" | color=rgb(29, 29, 31) | fs=16 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="评分" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - rectangle | "竖分隔" | w=1 h=32 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+                - frame | "数据-咨询量" | w=fill_container h=fit_content | layout=vertical gap=1 align=center
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="1,248" | color=rgb(29, 29, 31) | fs=16 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="咨询次数" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - rectangle | "竖分隔" | w=1 h=32 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+                - frame | "数据-响应" | w=fill_container h=fit_content | layout=vertical gap=1 align=center
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="12 分" | color=rgb(29, 29, 31) | fs=16 | fw=600 | lh=1.4
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="平均响应" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=10 align=center
+                - frame | "预约主按钮" | w=fill_container h=46 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="立即预约 · ¥299 起" | color=rgb(255, 255, 255) | fs=15 | fw=600 | lh=1.3
+                - frame | "私信按钮" | w=fill_container h=42 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - frame | "按钮内容" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="先咨询一个问题" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+            - frame | "简介卡" | w=fill_container h=fit_content | layout=vertical gap=8 pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="个人简介" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="专注睡眠与情绪议题，擅长用 CBT-I 认知行为疗法帮助长期入睡困难、夜间易醒的来访者重建睡眠节律。咨询风格温和克制，重视可执行的小步骤。" | color=rgb(142, 142, 147) | fs=12 | lh=1.8
+              - frame | "展开按钮" | w=fill_container h=fit_content | layout=horizontal gap=4 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="展开全部" | color=rgb(94, 92, 230) | fs=11 | lh=1.5
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=14 | ff=remixicon | lh=1.5
+            - frame | "资质卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="资质认证" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[4,0,0,0]
+                - frame | "资质行1" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,10.57,0] align=center | border=0,0,1,0px rgb(242, 242, 247)
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(52, 199, 89) | fs=15 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="国家二级心理咨询师" | color=rgb(58, 58, 60) | fs=12 | lh=1.5
+              - frame | "资质行2" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,10.57,0] align=center | border=0,0,1,0px rgb(242, 242, 247)
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(52, 199, 89) | fs=15 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="CBT-I 失眠治疗认证" | color=rgb(58, 58, 60) | fs=12 | lh=1.5
+              - frame | "资质行3" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[10,0,10,0] align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(52, 199, 89) | fs=15 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="平台实名与背景审核已通过" | color=rgb(58, 58, 60) | fs=12 | lh=1.5
+          - frame | "右栏" | w=fill_container h=fit_content | layout=vertical gap=16
+            - frame | "服务项目卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,16,0] align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="服务项目" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="可预约时段以助眠师排班为准" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+              - frame | "服务项目行" | w=fill_container h=fit_content | layout=horizontal gap=16 align=center
+                - frame | "服务-图文" | w=fill_container h=fit_content | layout=vertical gap=8 pad=16.57 | bg=rgb(238, 238, 251) | border=1px rgb(94, 92, 230) | r=14
+                  - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=16 | ff=remixicon | lh=1.5
+                    - frame | "推荐标签" | w=fit_content h=20 | layout=horizontal pad=[0,6,0,6] align=center | bg=rgb(94, 92, 230) | r=5
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="推荐" | color=rgb(255, 255, 255) | fs=9 | fw=600 | lh=1.3
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=2
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="图文咨询" | color=rgb(94, 92, 230) | fs=14 | fw=600 | lh=1.4
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="48 小时内不限次沟通" | color=rgb(94, 92, 230) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="¥ 299" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3
+                - frame | "服务-语音" | w=fill_container h=fit_content | layout=vertical gap=8 pad=16.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+                  - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=2
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="语音咨询" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="50 分钟语音通话" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="¥ 399" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3
+                - frame | "服务-视频" | w=fill_container h=fit_content | layout=vertical gap=8 pad=16.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=14
+                  - frame | "顶部行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=16 | ff=remixicon | lh=1.5
+                  - frame | "container" | w=fill_container h=fit_content | layout=vertical gap=2
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="视频咨询" | color=rgb(29, 29, 31) | fs=14 | fw=600 | lh=1.4
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="50 分钟视频面谈" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="¥ 499" | color=rgb(29, 29, 31) | fs=17 | fw=600 | lh=1.3
+            - frame | "时段选择卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,16,0] align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="选择可约时段" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5 | ls=0
+                - frame | "已选摘要" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="已选" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 16 日 20:30 · 图文咨询" | color=rgb(94, 92, 230) | fs=11 | fw=600 | lh=1.3
+              - frame | "日期横滑行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                - frame | "日期-今天" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="今天" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="14" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                - frame | "日期-15" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="周五" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="15" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                - frame | "日期-16-选中" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(238, 238, 251) | border=1px rgb(94, 92, 230) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="周六" | color=rgb(94, 92, 230) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="16" | color=rgb(94, 92, 230) | fs=12 | fw=600 | lh=1.3
+                - frame | "日期-17" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="周日" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="17" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                - frame | "日期-18" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="周一" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="18" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                - frame | "日期-19" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="周二" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="19" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                - frame | "日期-20" | w=fill_container h=fit_content | layout=vertical gap=2 pad=[10.57,0.57,10.57,0.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=12
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="周三" | color=rgb(142, 142, 147) | fs=11 | lh=1.3
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="20" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+              - frame | "时段分组-上午" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="上午" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+                - frame | "时段行1" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+                  - frame | "时段-09:00-不可约" | w=fill_container h=36 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="09:00 已约满" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+                  - frame | "时段-10:00" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="10:00" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-11:00" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="11:00" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-11:30-不可约" | w=fill_container h=36 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="11:30 已约满" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+              - frame | "时段分组-下午" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="下午" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+                - frame | "时段行2" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+                  - frame | "时段-14:00" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="14:00" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-15:00" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="15:00" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-16:00" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="16:00" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-17:00" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="17:00" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+              - frame | "时段分组-晚上" | w=fill_container h=fit_content | layout=vertical pad=[16,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="晚上" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+                - frame | "时段行3" | w=fill_container h=fit_content | layout=horizontal gap=8 pad=[8,0,0,0] align=center
+                  - frame | "时段-19:30" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="19:30" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-20:30-选中" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(94, 92, 230) | border=1px rgb(94, 92, 230) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="20:30" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3
+                  - frame | "时段-21:30" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="21:30" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                  - frame | "时段-22:30-不可约" | w=fill_container h=36 | layout=horizontal align=center justify=center | bg=rgb(245, 245, 247) | r=9
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="22:30 不可约" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+                - frame | "确认条" | w=fill_container h=fit_content | layout=horizontal gap=16 pad=[20.57,0,0,0] align=center justify=space_between | border=1,0,0,0px rgb(242, 242, 247)
+                  - frame | "左侧摘要" | w=177.4 h=fit_content | layout=vertical gap=2
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="图文咨询 · 48 小时内不限次沟通" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 16 日 周六 20:30 开始" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5
+                  - frame | "下一步按钮" | w=fit_content h=44 | layout=horizontal gap=6 pad=[0,24,0,24] align=center | bg=rgb(94, 92, 230) | r=12
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="下一步 · 确认预约" | color=rgb(255, 255, 255) | fs=14 | fw=600 | lh=1.4
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=16 | ff=remixicon | lh=1.5
+            - frame | "评价卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,16,0] align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="用户评价 · 328 条" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.5 | ls=0
+                - frame | "排序" | w=fit_content h=28 | layout=horizontal gap=6 pad=[0,12,0,12] align=center | bg=rgb(242, 242, 247) | r=9999
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="最热" | color=rgb(29, 29, 31) | fs=11 | lh=1.3
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=13 | ff=remixicon | lh=1.5
+              - frame | "评分分布行" | w=fill_container h=fit_content | layout=horizontal gap=20 pad=[0,0,16,0] align=center
+                - frame | "总评分" | w=fit_content h=fit_content | layout=vertical gap=4 align=center
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="4.9" | color=rgb(29, 29, 31) | fs=28 | fw=600 | lh=1.2 | ls=0
+                  - frame | "星行" | w=fit_content h=fit_content | layout=horizontal gap=2 align=center
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=11 | ff=remixicon | lh=1.5
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=11 | ff=remixicon | lh=1.5
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=11 | ff=remixicon | lh=1.5
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=11 | ff=remixicon | lh=1.5
+                    - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=11 | ff=remixicon | lh=1.5
+                - frame | "分布条组" | w=fill_container h=fit_content | layout=vertical gap=6
+                  - frame | "分布行-5星" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                    - rectangle | "图层" | w=24 h=fit_content | text="5 星" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                    - frame | "轨道" | w=fill_container h=6 | layout=vertical | bg=rgb(242, 242, 247) | r=9999
+                      - rectangle | "值" | w=505.6 h=6 | bg=rgb(255, 149, 0) | r=9999 | fs=16 | lh=1.5
+                    - rectangle | "图层" | w=32 h=fit_content | text="302" | color=rgb(199, 199, 204) | fs=10 | lh=1.4 | ta=right
+                  - frame | "分布行-4星" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                    - rectangle | "图层" | w=24 h=fit_content | text="4 星" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                    - frame | "轨道" | w=fill_container h=6 | layout=vertical | bg=rgb(242, 242, 247) | r=9999
+                      - rectangle | "值" | w=44 h=6 | bg=rgb(255, 149, 0) | r=9999 | fs=16 | lh=1.5
+                    - rectangle | "图层" | w=32 h=fit_content | text="20" | color=rgb(199, 199, 204) | fs=10 | lh=1.4 | ta=right
+                  - frame | "分布行-3星以下" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                    - rectangle | "图层" | w=24 h=fit_content | text="3 星" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                    - frame | "轨道" | w=fill_container h=6 | layout=vertical | bg=rgb(242, 242, 247) | r=9999
+                      - rectangle | "值" | w=11 h=6 | bg=rgb(255, 149, 0) | r=9999 | fs=16 | lh=1.5
+                    - rectangle | "图层" | w=32 h=fit_content | text="6" | color=rgb(199, 199, 204) | fs=10 | lh=1.4 | ta=right
+              - frame | "评价项1" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - rectangle | "头像" | w=36 h=36 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+                - frame | "内容" | w=fill_container h=fit_content | layout=vertical gap=5
+                  - frame | "头部行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center justify=space_between
+                    - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="用户 8842" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                      - frame | "星行" | w=fit_content h=fit_content | layout=horizontal gap=2 align=center
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 10 日" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="第一次咨询就找到了我入睡困难的真正原因，给的作息调整很具体，两周下来入睡时间从 1 小时缩到 20 分钟。" | color=rgb(58, 58, 60) | fs=12 | lh=1.7
+              - frame | "评价项2" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[16.57,0,16,0] | border=1,0,0,0px rgb(242, 242, 247)
+                - rectangle | "头像" | w=36 h=36 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+                - frame | "内容" | w=fill_container h=fit_content | layout=vertical gap=5
+                  - frame | "头部行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center justify=space_between
+                    - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="用户 1203" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                      - frame | "星行" | w=fit_content h=fit_content | layout=horizontal gap=2 align=center
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 149, 0) | fs=9 | ff=remixicon | lh=1.5
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 6 日" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="回复很耐心，会追问我一周的执行情况，不像有些咨询只是给一堆理论。" | color=rgb(58, 58, 60) | fs=12 | lh=1.7
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[4,0,0,0]
+                - frame | "查看更多" | w=fill_container h=36 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="查看全部 328 条评价" | color=rgb(29, 29, 31) | fs=12 | lh=1.3

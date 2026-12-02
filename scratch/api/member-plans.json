@@ -1,0 +1,37 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "id": 3,
+      "name": "连续包月",
+      "price": 19,
+      "originalPrice": 29,
+      "durationDays": 30,
+      "benefits": "全场 9 折,专属助眠音频,随时取消",
+      "recommended": 0,
+      "status": 1
+    },
+    {
+      "id": 1,
+      "name": "月度会员",
+      "price": 29,
+      "originalPrice": 39,
+      "durationDays": 30,
+      "benefits": "全场 9 折,专属助眠音频,睡眠报告进阶分析",
+      "recommended": 0,
+      "status": 1
+    },
+    {
+      "id": 2,
+      "name": "年度会员",
+      "price": 199,
+      "originalPrice": 329,
+      "durationDays": 365,
+      "benefits": "全场 9 折,专属助眠音频,睡眠报告进阶分析,每月 1 次咨询券",
+      "recommended": 1,
+      "status": 1
+    }
+  ],
+  "timestamp": 1796196334412
+}

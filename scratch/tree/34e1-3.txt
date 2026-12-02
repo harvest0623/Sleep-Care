@@ -1,0 +1,278 @@
+- frame | "W-03 PC 睡眠日报" | w=1440 h=1005.4 | layout=vertical | bg=rgb(245, 245, 247)
+  - frame | "页面容器" | w=1440 h=1005.4 | layout=horizontal | bg=rgb(245, 245, 247)
+    - frame | "侧边导航" | w=240 h=fill_container | layout=vertical pad=[20,12.57,24,12] | bg=rgb(255, 255, 255) | border=0,1,0,0px rgb(237, 237, 240)
+      - frame | "品牌区" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[0,8,24,8] align=center
+        - frame | "Logo" | w=32 h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=10
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="夜栖" | color=rgb(29, 29, 31) | fs=15 | fw=600 | lh=1.3 | ls=0
+      - frame | "分组-总览" | w=fill_container h=fit_content | layout=vertical pad=[0,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="总览" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-首页工作台" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="首页工作台" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-睡眠" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="睡眠" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-睡眠日报" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | bg=rgb(238, 238, 251) | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日报" | color=rgb(94, 92, 230) | fs=13 | fw=600 | lh=1.4
+      - frame | "导航-趋势分析" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="趋势分析" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠日历" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日历" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡眠测评" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠测评" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-内容" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="内容" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-声音库" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="声音库" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-我的收藏" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="我的收藏" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠计划" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠计划" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "分组-服务" | w=fill_container h=fit_content | layout=vertical pad=[20,0,4,0]
+        - rectangle | "图层" | w=fill_container h=fit_content | text="服务" | color=rgb(199, 199, 204) | fs=11 | fw=600 | lh=1.3 | ls=0.1
+      - frame | "导航-找助眠师" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="找助眠师" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-助眠商城" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="助眠商城" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+      - frame | "导航-睡前社区" | w=fill_container h=36 | layout=horizontal gap=10 pad=[0,10,0,10] align=center | r=9
+        - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+        - rectangle | "图层" | w=fit_content h=fit_content | text="睡前社区" | color=rgb(58, 58, 60) | fs=13 | lh=1.4
+    - frame | "主区域" | w=fill_container h=fill_container | layout=vertical
+      - frame | "顶部栏" | w=fill_container h=64 | layout=horizontal gap=24 pad=[0,32,0.57,32] align=center justify=space_between | bg=rgb(255, 255, 255) | border=0,0,1,0px rgb(237, 237, 240)
+        - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=24 align=center
+          - frame | "面包屑" | w=fit_content h=fit_content | layout=horizontal gap=8 align=center
+            - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="/" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+            - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠日报" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+          - frame | "搜索框" | w=320 h=36 | layout=horizontal gap=8 pad=[0,12,0,12] align=center | bg=rgb(245, 245, 247) | r=10
+            - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=15 | ff=remixicon | lh=1.5
+            - rectangle | "图层" | w=fit_content h=fit_content | text="搜索日期、指标或建议" | color=rgb(199, 199, 204) | fs=13 | lh=1.4
+        - frame | "右侧操作" | w=fit_content h=fit_content | layout=horizontal gap=16 align=center
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(142, 142, 147) | fs=17 | ff=remixicon | lh=1.5
+          - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=17 | ff=remixicon | lh=1.5
+          - rectangle | "头像" | w=32 h=32 | bg=[object Object] | r=9999 | fs=16 | lh=1.5
+      - frame | "内容区" | w=fill_container h=fit_content | layout=vertical pad=[24,32,40,32]
+        - frame | "页头" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,20,0] align=center justify=space_between
+          - frame | "日期切换组" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+            - frame | "左箭头" | w=32 h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=18 | ff=remixicon | lh=1.5
+            - frame | "日期文本" | w=154 h=fit_content | layout=vertical
+              - frame | "主日期行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                - rectangle | "图层" | w=fit_content h=fit_content | text="3 月 13 日" | color=rgb(29, 29, 31) | fs=20 | fw=600 | lh=1.3 | ls=0
+                - rectangle | "图层" | w=fit_content h=fit_content | text="周三" | color=rgb(142, 142, 147) | fs=14 | lh=1.4
+              - rectangle | "图层" | w=fill_container h=fit_content | text="数据来源：夜栖手环 + 手动补录" | color=rgb(199, 199, 204) | fs=11 | lh=1.3
+            - frame | "右箭头" | w=32 h=32 | layout=horizontal pad=0.57 align=center justify=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=9
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=18 | ff=remixicon | lh=1.5
+            - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[0,0,0,8]
+              - frame | "今天按钮" | w=fit_content h=32 | layout=horizontal pad=[0,12,0,12] align=center | bg=rgb(242, 242, 247) | r=9
+                - rectangle | "图层" | w=fit_content h=fit_content | text="今天" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+          - frame | "操作组" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+            - frame | "导出按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0.57,16.57,0.57,16.57] align=center | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(29, 29, 31) | fs=15 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="导出 PDF" | color=rgb(29, 29, 31) | fs=13 | lh=1.4
+            - frame | "编辑按钮" | w=fit_content h=36 | layout=horizontal gap=6 pad=[0,16,0,16] align=center | bg=rgb(94, 92, 230) | r=10
+              - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(255, 255, 255) | fs=15 | ff=remixicon | lh=1.5
+              - rectangle | "图层" | w=fit_content h=fit_content | text="编辑记录" | color=rgb(255, 255, 255) | fs=13 | fw=600 | lh=1.4
+        - frame | "三分栏" | w=fill_container h=fit_content | layout=horizontal gap=20
+          - frame | "左栏夜晚列表" | w=220 h=fit_content | layout=vertical gap=4 pad=[16.57,12.57,16.57,12.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+            - rectangle | "图层" | w=fill_container h=fit_content | text="近 7 晚" | color=rgb(142, 142, 147) | fs=12 | fw=600 | lh=1.3
+            - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[4,0,0,0]
+              - frame | "夜晚项-1" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[10,8,10,8] align=center justify=space_between | r=10
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=10 align=center
+                  - rectangle | "色块" | w=3 h=32 | bg=rgb(122, 120, 232) | r=9999 | fs=16 | lh=1.5
+                  - frame | "文本" | w=72 h=fit_content | layout=vertical gap=1
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 12 日" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="7h 24m · 84 分" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=15 | ff=remixicon | lh=1.5
+            - frame | "夜晚项-2-选中" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[10,8,10,8] align=center | bg=rgb(238, 238, 251) | r=10
+              - rectangle | "色块" | w=3 h=32 | bg=rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - frame | "文本" | w=72 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 13 日" | color=rgb(94, 92, 230) | fs=12 | fw=600 | lh=1.3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="7h 12m · 82 分" | color=rgb(94, 92, 230) | fs=10 | lh=1.4
+            - frame | "夜晚项-3" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[10,8,10,8] align=center | r=10
+              - rectangle | "色块" | w=3 h=32 | bg=rgb(122, 120, 232) | r=9999 | fs=16 | lh=1.5
+              - frame | "文本" | w=72 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 11 日" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="6h 30m · 68 分" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "夜晚项-4" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[10,8,10,8] align=center | r=10
+              - rectangle | "色块" | w=3 h=32 | bg=rgb(185, 184, 245) | r=9999 | fs=16 | lh=1.5
+              - frame | "文本" | w=72 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 10 日" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="7h 01m · 76 分" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "夜晚项-5" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[10,8,10,8] align=center | r=10
+              - rectangle | "色块" | w=3 h=32 | bg=rgb(60, 58, 143) | r=9999 | fs=16 | lh=1.5
+              - frame | "文本" | w=72 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 9 日" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="8h 06m · 88 分" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "夜晚项-6" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[10,8,10,8] align=center | r=10
+              - rectangle | "色块" | w=3 h=32 | bg=rgb(229, 229, 234) | r=9999 | fs=16 | lh=1.5
+              - frame | "文本" | w=45.4 h=fit_content | layout=vertical gap=1
+                - rectangle | "图层" | w=fill_container h=fit_content | text="3 月 8 日" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fill_container h=fit_content | text="无记录" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+          - frame | "中栏主内容" | w=596 h=fit_content | layout=vertical gap=20
+            - frame | "评分卡" | w=fill_container h=fit_content | layout=vertical pad=24.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "评分主体" | w=fill_container h=fit_content | layout=horizontal gap=32 align=center
+                - frame | "睡眠评分环形图" | w=fit_content h=fit_content
+                  - svg | "矢量" | w=146 h=146 | border=9px #F2F2F7
+                  - svg | "矢量" | w=146 h=146 | border=9px #5E5CE6
+                  - paragraph | "82" | w=42 h=44 | text="82" | color=#1D1D1F | fs=36 | fw=600 | lh=1.2 | ta=center
+                  - paragraph | "睡眠评分" | w=44 h=14 | text="睡眠评分" | color=#8E8E93 | fs=11 | lh=1.2 | ta=center
+                - frame | "右侧解读" | w=fill_container h=fit_content | layout=vertical gap=12
+                  - frame | "评级行" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                    - frame | "评级标签" | w=fit_content h=24 | layout=horizontal pad=[0,10,0,10] align=center | bg=rgb(233, 249, 239) | r=9999
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="优秀" | color=rgb(36, 138, 61) | fs=11 | fw=600 | lh=1.5
+                    - frame | "环比标签" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+                      - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(178, 106, 0) | fs=11 | ff=remixicon | lh=1.5
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="较前晚 -2 分" | color=rgb(178, 106, 0) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="总时长优于 78% 的同龄用户，深睡占比略低于理想区间，入睡耗时较前晚延长 6 分钟。" | color=rgb(58, 58, 60) | fs=13 | lh=1.7
+                  - frame | "标签组" | w=fill_container h=fit_content | layout=horizontal gap=8 align=center
+                    - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=6
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="时长充足" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                    - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=6
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="入睡偏慢" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                    - frame | "标签" | w=fit_content h=24 | layout=horizontal pad=[0,8,0,8] align=center | bg=rgb(242, 242, 247) | r=6
+                      - rectangle | "图层" | w=fit_content h=fit_content | text="夜醒 2 次" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+            - frame | "核心指标卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="核心指标" | color=rgb(142, 142, 147) | fs=13 | fw=600 | lh=1.4 | ls=0
+              - frame | "指标行" | w=fill_container h=fit_content | layout=horizontal pad=[16,0,0,0] align=center
+                - frame | "指标-入睡" | w=121 h=fit_content | layout=vertical gap=2
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="入睡时间" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="23:24" | color=rgb(29, 29, 31) | fs=19 | fw=600 | lh=1.4 | ls=0
+                - rectangle | "竖分隔" | w=1 h=36 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+                - frame | "指标-起床" | w=141 h=fit_content | layout=vertical gap=2 pad=[0,0,0,20]
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="起床时间" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="06:36" | color=rgb(29, 29, 31) | fs=19 | fw=600 | lh=1.4 | ls=0
+                - rectangle | "竖分隔" | w=1 h=36 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+                - frame | "指标-总时长" | w=141 h=fit_content | layout=vertical gap=2 pad=[0,0,0,20]
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="总时长" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="7h 12m" | color=rgb(29, 29, 31) | fs=19 | fw=600 | lh=1.4 | ls=0
+                - rectangle | "竖分隔" | w=1 h=36 | bg=rgb(242, 242, 247) | fs=16 | lh=1.5
+                - frame | "指标-入睡耗时" | w=141 h=fit_content | layout=vertical gap=2 pad=[0,0,0,20]
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="入睡耗时" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="18m" | color=rgb(29, 29, 31) | fs=19 | fw=600 | lh=1.4 | ls=0
+              - frame | "阶段区" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+                - frame | "阶段标题行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠阶段构成" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="深睡 1h36m · 浅睡 3h28m · REM 1h44m · 清醒 24m" | color=rgb(199, 199, 204) | fs=11 | lh=1.5
+                - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+                  - frame | "堆叠条" | w=fill_container h=10 | layout=horizontal gap=3 align=center | r=9999
+                    - rectangle | "深睡" | w=118.3 h=10 | bg=rgb(60, 58, 143) | fs=16 | lh=1.5
+                    - rectangle | "浅睡" | w=258.2 h=10 | bg=rgb(122, 120, 232) | fs=16 | lh=1.5
+                    - rectangle | "REM" | w=129.1 h=10 | bg=rgb(185, 184, 245) | fs=16 | lh=1.5
+                    - rectangle | "清醒" | w=32.3 h=10 | bg=rgb(229, 229, 234) | fs=16 | lh=1.5
+                - frame | "整晚时序图" | w=fill_container h=fit_content | layout=vertical pad=[20,0,0,0]
+                  - frame | "整晚睡眠阶段时序图" | w=fill_container h=fit_content
+                    - svg | "矢量" | w=496 h=4 | bg=rgb(0, 0, 0) | border=1px #EDEDF0
+                    - svg | "矢量" | w=496 h=4 | bg=rgb(0, 0, 0) | border=1px #F2F2F7
+                    - svg | "矢量" | w=496 h=4 | bg=rgb(0, 0, 0) | border=1px #F2F2F7
+                    - svg | "矢量" | w=462 h=48 | border=2px #5E5CE6
+                    - paragraph | "清醒" | w=18 h=11 | text="清醒" | color=#C7C7CC | fs=9 | lh=1.2
+                    - paragraph | "浅睡" | w=18 h=11 | text="浅睡" | color=#C7C7CC | fs=9 | lh=1.2
+                    - paragraph | "深睡" | w=18 h=11 | text="深睡" | color=#C7C7CC | fs=9 | lh=1.2
+                    - paragraph | "23:24" | w=23 h=11 | text="23:24" | color=#C7C7CC | fs=9 | lh=1.2 | ta=center
+                    - paragraph | "01:00" | w=23 h=11 | text="01:00" | color=#C7C7CC | fs=9 | lh=1.2 | ta=center
+                    - paragraph | "03:00" | w=23 h=11 | text="03:00" | color=#C7C7CC | fs=9 | lh=1.2 | ta=center
+                    - paragraph | "05:00" | w=23 h=11 | text="05:00" | color=#C7C7CC | fs=9 | lh=1.2 | ta=center
+            - frame | "明细卡" | w=fill_container h=fit_content | layout=vertical pad=[20.57,24.57,20.57,24.57] | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal pad=[0,0,12,0] align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="睡眠明细" | color=rgb(142, 142, 147) | fs=13 | fw=600 | lh=1.4 | ls=0
+                - frame | "采集说明" | w=fit_content h=fit_content | layout=horizontal gap=6 align=center
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(199, 199, 204) | fs=12 | ff=remixicon | lh=1.5
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="「—」表示当前记录方式无法采集" | color=rgb(199, 199, 204) | fs=10 | lh=1.4
+              - frame | "明细表头" | w=fill_container h=32 | layout=horizontal pad=[0,12,0,12] align=center | bg=rgb(250, 250, 252) | r=8
+                - rectangle | "图层" | w=150 h=fit_content | text="指标" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="昨夜" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="7 日均值" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="评价" | color=rgb(142, 142, 147) | fs=11 | fw=600 | lh=1.3
+              - frame | "明细行1" | w=fill_container h=40 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+                - rectangle | "图层" | w=150 h=fit_content | text="入睡耗时" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="18 分钟" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="21 分钟" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="偏慢，建议提前上床" | color=rgb(178, 106, 0) | fs=12 | lh=1.3
+              - frame | "明细行2" | w=fill_container h=40 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+                - rectangle | "图层" | w=150 h=fit_content | text="夜醒次数" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="2 次" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="1.6 次" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="正常范围" | color=rgb(36, 138, 61) | fs=12 | lh=1.3
+              - frame | "明细行3" | w=fill_container h=40 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+                - rectangle | "图层" | w=150 h=fit_content | text="平均心率" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="58 bpm" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="60 bpm" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="优于均值" | color=rgb(36, 138, 61) | fs=12 | lh=1.3
+              - frame | "明细行4" | w=fill_container h=40 | layout=horizontal pad=[0,12,0.57,12] align=center | border=0,0,1,0px rgb(242, 242, 247)
+                - rectangle | "图层" | w=150 h=fit_content | text="血氧区间" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="95%-98%" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="95%-97%" | color=rgb(142, 142, 147) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="正常范围" | color=rgb(36, 138, 61) | fs=12 | lh=1.3
+              - frame | "明细行5" | w=fill_container h=40 | layout=horizontal pad=[0,12,0,12] align=center
+                - rectangle | "图层" | w=150 h=fit_content | text="体动次数" | color=rgb(29, 29, 31) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="—" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=120 h=fit_content | text="—" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+                - rectangle | "图层" | w=fit_content h=fit_content | text="未接入床垫设备" | color=rgb(199, 199, 204) | fs=12 | lh=1.3
+          - frame | "右栏建议" | w=fill_container h=fit_content | layout=vertical gap=20
+            - frame | "建议卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - frame | "标题行" | w=fill_container h=fit_content | layout=horizontal align=center justify=space_between
+                - rectangle | "图层" | w=fit_content h=fit_content | text="今晚可以试试" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+                - frame | "听音频" | w=fit_content h=fit_content | layout=horizontal gap=4 align=center
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="听音频" | color=rgb(94, 92, 230) | fs=11 | lh=1.3
+                  - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=14 | ff=remixicon | lh=1.5
+              - frame | "建议项1" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[16,0,0,0]
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[2,0,0,0]
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="1" | color=rgb(94, 92, 230) | fs=10 | fw=600 | lh=1.4
+                - frame | "文本" | w=151.6 h=fit_content | layout=vertical gap=2
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="把卧室温度降到 20℃" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="2 次夜醒均发生在体感偏热之后" | color=rgb(142, 142, 147) | fs=11 | lh=1.6
+              - frame | "建议项2" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[14,0,0,0]
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[2,0,0,0]
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="2" | color=rgb(94, 92, 230) | fs=10 | fw=600 | lh=1.4
+                - frame | "文本" | w=164.4 h=fit_content | layout=vertical gap=2
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="提前 20 分钟上床" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="入睡耗时偏长，建议 23:00 前熄灯" | color=rgb(142, 142, 147) | fs=11 | lh=1.6
+              - frame | "建议项3" | w=fill_container h=fit_content | layout=horizontal gap=10 pad=[14,0,0,0]
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal pad=[2,0,0,0]
+                  - frame | "序号" | w=20 h=20 | layout=horizontal align=center justify=center | bg=rgb(238, 238, 251) | r=9999
+                    - rectangle | "图层" | w=fit_content h=fit_content | text="3" | color=rgb(94, 92, 230) | fs=10 | fw=600 | lh=1.4
+                - frame | "文本" | w=143 h=fit_content | layout=vertical gap=2
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="睡前 15 分钟舒缓音频" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.5
+                  - rectangle | "图层" | w=fill_container h=fit_content | text="白噪音有助于缩短入睡潜伏期" | color=rgb(142, 142, 147) | fs=11 | lh=1.6
+            - frame | "推荐音频卡" | w=fill_container h=fit_content | layout=vertical pad=20.57 | bg=rgb(255, 255, 255) | border=1px rgb(237, 237, 240) | r=18
+              - rectangle | "图层" | w=fill_container h=fit_content | text="匹配音频" | color=rgb(29, 29, 31) | fs=13 | fw=600 | lh=1.4
+              - frame | "音频项1" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[14,0,0,0] align=center justify=space_between
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+                  - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+                  - frame | "信息" | w=77.8 h=fit_content | layout=vertical gap=1
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="雨落屋檐" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="白噪音 · 32 分钟" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=18 | ff=remixicon | lh=1.5
+              - frame | "音频项2" | w=fill_container h=fit_content | layout=horizontal gap=12 pad=[12,0,0,0] align=center justify=space_between
+                - frame | "container" | w=fit_content h=fit_content | layout=horizontal gap=12 align=center
+                  - rectangle | "封面" | w=40 h=40 | bg=[object Object] | r=8 | fs=16 | lh=1.5
+                  - frame | "信息" | w=77.8 h=fit_content | layout=vertical gap=1
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="深海潮汐" | color=rgb(29, 29, 31) | fs=12 | fw=600 | lh=1.3
+                    - rectangle | "图层" | w=fill_container h=fit_content | text="自然声 · 45 分钟" | color=rgb(142, 142, 147) | fs=10 | lh=1.4
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(94, 92, 230) | fs=18 | ff=remixicon | lh=1.5
+            - frame | "关联计划卡" | w=fill_container h=fit_content | layout=vertical pad=20 | bg=rgb(11, 11, 16) | r=18
+              - frame | "标签" | w=fill_container h=fit_content | layout=horizontal gap=6 align=center
+                - paragraph | "图层" | w=fit_content h=fit_content | text="" | color=rgb(165, 163, 245) | fs=13 | ff=remixicon | lh=1.5
+                - rectangle | "图层" | w=fit_content h=fit_content | text="进行中的计划" | color=rgb(165, 163, 245) | fs=10 | lh=1.4 | ls=0
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[8,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="7 天入睡改善计划" | color=rgb(255, 255, 255) | fs=15 | fw=600 | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[4,0,0,0]
+                - rectangle | "图层" | w=fill_container h=fit_content | text="第 3/7 天 · 连续打卡 6 天" | color=rgb(142, 142, 147) | fs=11 | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[12,0,0,0]
+                - frame | "进度轨道" | w=fill_container h=4 | layout=vertical | r=9999
+                  - rectangle | "进度值" | w=103.2 h=4 | bg=rgb(94, 92, 230) | r=9999 | fs=16 | lh=1.5
+              - frame | "container" | w=fill_container h=fit_content | layout=vertical pad=[14,0,0,0]
+                - frame | "继续按钮" | w=fill_container h=32 | layout=horizontal align=center justify=center | bg=rgb(94, 92, 230) | r=9
+                  - rectangle | "图层" | w=fit_content h=fit_content | text="去完成任务" | color=rgb(255, 255, 255) | fs=12 | fw=600 | lh=1.3

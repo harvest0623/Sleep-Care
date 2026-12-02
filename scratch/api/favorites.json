@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": [
+    {
+      "favoriteId": 7,
+      "type": "post",
+      "targetId": 2,
+      "createdAt": "2026-12-01T15:01:15",
+      "title": "社区动态",
+      "subtitle": "动态"
+    },
+    {
+      "favoriteId": 5,
+      "type": "article",
+      "targetId": 1,
+      "createdAt": "2026-11-30T15:01:15",
+      "title": "为什么总在凌晨 3 点醒",
+      "subtitle": "文章 · 6 分钟阅读",
+      "coverColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)"
+    },
+    {
+      "favoriteId": 1,
+      "type": "sound",
+      "targetId": 1,
+      "createdAt": "2026-11-29T15:01:15",
+      "title": "雨落屋檐",
+      "subtitle": "自然声 · 32 分钟",
+      "coverColor": "linear-gradient(135deg,#2F3E63,#6D7FB8)",
+      "durationSeconds": 1920
+    },
+    {
+      "favoriteId": 2,
+      "type": "sound",
+      "targetId": 2,
+      "createdAt": "2026-11-28T15:01:15",
+      "title": "深夜身体扫描",
+      "subtitle": "冥想 · 18 分钟",
+      "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+      "durationSeconds": 1080
+    },
+    {
+      "favoriteId": 3,
+      "type": "sound",
+      "targetId": 6,
+      "createdAt": "2026-11-27T15:01:15",
+      "title": "月光钢琴",
+      "subtitle": "助眠音乐 · 50 分钟",
+      "coverColor": "linear-gradient(135deg,#2B2A55,#6E6BC9)",
+      "durationSeconds": 3000
+    },
+    {
+      "favoriteId": 4,
+      "type": "sound",
+      "targetId": 12,
+      "createdAt": "2026-11-26T15:01:15",
+      "title": "城市夜雨",
+      "subtitle": "白噪音 · 48 分钟",
+      "coverColor": "linear-gradient(135deg,#26303F,#5C6B82)",
+      "durationSeconds": 2880
+    },
+    {
+      "favoriteId": 6,
+      "type": "article",
+      "targetId": 3,
+      "createdAt": "2026-11-25T15:01:15",
+      "title": "深睡、浅睡、REM：一晚到底经历了什么",
+      "subtitle": "文章 · 7 分钟阅读",
+      "coverColor": "linear-gradient(135deg,#123A4D,#3C8FA8)"
+    }
+  ],
+  "timestamp": 1796196334471
+}

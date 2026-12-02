@@ -1,0 +1,194 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "id": 1,
+    "title": "失眠严重程度指数（ISI）",
+    "shortName": "ISI",
+    "description": "评估最近两周的失眠严重程度与影响。",
+    "questionCount": 7,
+    "durationMinutes": 3,
+    "participants": 42680,
+    "coverColor": "linear-gradient(135deg,#3C3A8F,#7A78E8)",
+    "questions": [
+      {
+        "id": 1,
+        "sort": 1,
+        "title": "入睡需要多长时间？",
+        "options": [
+          {
+            "label": "≤15 分钟",
+            "score": 0
+          },
+          {
+            "label": "16-30 分钟",
+            "score": 1
+          },
+          {
+            "label": "31-60 分钟",
+            "score": 2
+          },
+          {
+            "label": "＞60 分钟",
+            "score": 3
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "sort": 2,
+        "title": "夜间醒来的次数？",
+        "options": [
+          {
+            "label": "0 次",
+            "score": 0
+          },
+          {
+            "label": "1 次",
+            "score": 1
+          },
+          {
+            "label": "2 次",
+            "score": 2
+          },
+          {
+            "label": "≥3 次",
+            "score": 3
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "sort": 3,
+        "title": "比预期更早醒来？",
+        "options": [
+          {
+            "label": "没有",
+            "score": 0
+          },
+          {
+            "label": "偶尔",
+            "score": 1
+          },
+          {
+            "label": "经常",
+            "score": 2
+          },
+          {
+            "label": "总是",
+            "score": 3
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "sort": 4,
+        "title": "对当前睡眠的满意程度？",
+        "options": [
+          {
+            "label": "很满意",
+            "score": 0
+          },
+          {
+            "label": "满意",
+            "score": 1
+          },
+          {
+            "label": "一般",
+            "score": 2
+          },
+          {
+            "label": "不满意",
+            "score": 3
+          },
+          {
+            "label": "很不满意",
+            "score": 4
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "sort": 5,
+        "title": "睡眠问题是否影响白天状态？",
+        "options": [
+          {
+            "label": "完全没有",
+            "score": 0
+          },
+          {
+            "label": "轻微",
+            "score": 1
+          },
+          {
+            "label": "明显",
+            "score": 2
+          },
+          {
+            "label": "严重",
+            "score": 3
+          },
+          {
+            "label": "非常严重",
+            "score": 4
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "sort": 6,
+        "title": "睡眠问题是否影响情绪？",
+        "options": [
+          {
+            "label": "完全没有",
+            "score": 0
+          },
+          {
+            "label": "轻微",
+            "score": 1
+          },
+          {
+            "label": "明显",
+            "score": 2
+          },
+          {
+            "label": "严重",
+            "score": 3
+          },
+          {
+            "label": "非常严重",
+            "score": 4
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "sort": 7,
+        "title": "是否担心自己睡不好？",
+        "options": [
+          {
+            "label": "完全不担心",
+            "score": 0
+          },
+          {
+            "label": "有点担心",
+            "score": 1
+          },
+          {
+            "label": "比较担心",
+            "score": 2
+          },
+          {
+            "label": "非常担心",
+            "score": 3
+          },
+          {
+            "label": "极度担心",
+            "score": 4
+          }
+        ]
+      }
+    ]
+  },
+  "timestamp": 1796196334312
+}

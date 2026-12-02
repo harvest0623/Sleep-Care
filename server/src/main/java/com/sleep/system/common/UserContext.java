@@ -23,6 +23,11 @@ public final class UserContext {
         return loginUser == null ? null : loginUser.id();
     }
 
+    public static Long getUserId() {
+        LoginUser loginUser = HOLDER.get();
+        return loginUser == null || loginUser.isAdmin() ? null : loginUser.id();
+    }
+
     public static Long requireAdminId() {
         LoginUser loginUser = HOLDER.get();
         if (loginUser == null || !loginUser.isAdmin()) {
