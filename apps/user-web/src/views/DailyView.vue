@@ -400,7 +400,7 @@ watch(
     height: 32px;
     border-radius: 9px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     justify-content: center;

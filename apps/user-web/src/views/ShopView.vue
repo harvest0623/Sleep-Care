@@ -413,7 +413,7 @@ onMounted(load)
     padding: 16px 8px;
     border-radius: 16px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -490,7 +490,7 @@ onMounted(load)
     padding: 0 12px;
     border-radius: 999px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     gap: 8px;
@@ -519,7 +519,7 @@ onMounted(load)
     padding: 0 14px;
     border-radius: 999px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink);
     font-size: 12px;
     display: inline-flex;
@@ -591,7 +591,7 @@ onMounted(load)
 }
 
 .quick-add:hover {
-    background: #fff;
+    background: var(--card);
     color: var(--brand);
 }
 

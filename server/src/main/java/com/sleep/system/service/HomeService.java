@@ -37,6 +37,8 @@ public class HomeService {
 
     private final ShopService shopService;
 
+    private final WorkspaceService workspaceService;
+
     private final AppUserMapper userMapper;
 
     private final AppUserProfileMapper profileMapper;
@@ -74,6 +76,7 @@ public class HomeService {
         result.put("recommends", recommends);
         result.put("unread", messageService.unreadCount());
         result.put("cartCount", shopService.cartCount());
+        result.putAll(workspaceService.extras());
         return result;
     }
 

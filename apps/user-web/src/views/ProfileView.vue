@@ -817,7 +817,7 @@ onMounted(load)
 
 .mini-input:focus {
     border-color: var(--brand);
-    background: #fff;
+    background: var(--card);
 }
 
 .mini-input.time {
@@ -937,7 +937,7 @@ h3 + .row-item {
     width: 20px;
     height: 20px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     box-shadow: 0 1px 2px rgba(17, 17, 26, 0.18);
     transition: transform 0.15s;
 }
@@ -960,7 +960,7 @@ h3 + .row-item {
 .dialog {
     width: 480px;
     max-width: calc(100vw - 32px);
-    background: #fff;
+    background: var(--card);
     border-radius: var(--radius-xl);
     padding: 24px;
     box-shadow: var(--shadow-float);

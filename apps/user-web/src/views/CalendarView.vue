@@ -411,7 +411,7 @@ onMounted(load)
     padding: 0 9px;
     border-radius: 10px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     gap: 8px;
@@ -521,7 +521,7 @@ onMounted(load)
 }
 
 .day-cell.today {
-    background: #fff;
+    background: var(--card);
     border-color: var(--brand);
 }
 

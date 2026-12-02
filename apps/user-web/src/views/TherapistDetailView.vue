@@ -698,7 +698,7 @@ onMounted(load)
     height: 32px;
     border-radius: 8px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink-2);
     font-size: 11px;
 }
@@ -829,7 +829,7 @@ onMounted(load)
     padding: 8px 2px;
     border-radius: 10px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     transition: border-color 0.15s, background 0.15s;
 }
 
@@ -867,7 +867,7 @@ onMounted(load)
     height: 36px;
     border-radius: 9px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink-2);
     font-size: 12px;
 }
@@ -900,7 +900,7 @@ onMounted(load)
     height: 36px;
     border-radius: 9px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink-2);
     font-size: 12px;
     display: flex;

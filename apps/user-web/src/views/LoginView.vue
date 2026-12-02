@@ -534,7 +534,7 @@ function thirdParty(name: string) {
     align-items: flex-start;
     justify-content: center;
     padding: clamp(16px, 4vh, 40px) 24px;
-    background: #F7F7FA;
+    background: var(--bg);
 }
 
 .glow-layer {
@@ -581,7 +581,7 @@ function thirdParty(name: string) {
     width: min(1040px, 100%);
     min-height: min(660px, calc(100vh - 48px));
     margin: auto;
-    background: #fff;
+    background: var(--card);
     border-radius: 28px;
     overflow: hidden;
     box-shadow: 0 30px 80px rgba(17, 17, 26, 0.14);
@@ -704,7 +704,7 @@ function thirdParty(name: string) {
     justify-content: center;
     gap: 18px;
     padding: clamp(24px, 4vh, 40px) 40px;
-    background: #FBFBFD;
+    background: var(--fill-2);
 }
 
 .form-brand {
@@ -789,7 +789,7 @@ function thirdParty(name: string) {
     width: 100%;
     max-width: 396px;
     padding: 26px 26px 22px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     border-radius: 22px;
     box-shadow: 0 16px 40px rgba(17, 17, 26, 0.06);
@@ -831,7 +831,7 @@ function thirdParty(name: string) {
 }
 
 .mode-tab.active {
-    background: #fff;
+    background: var(--card);
     color: var(--ink);
     font-weight: 600;
     box-shadow: 0 1px 2px rgba(17, 17, 26, 0.05);
@@ -875,7 +875,7 @@ function thirdParty(name: string) {
 
 .input-shell:focus-within {
     border-color: var(--brand);
-    background: #fff;
+    background: var(--card);
 }
 
 .input-shell:focus-within .field-icon {
@@ -884,7 +884,7 @@ function thirdParty(name: string) {
 
 .input-shell.error {
     border-color: var(--danger);
-    background: #fff;
+    background: var(--card);
 }
 
 .code-btn {
@@ -892,7 +892,7 @@ function thirdParty(name: string) {
     height: 28px;
     padding: 0 10px;
     border-radius: 8px;
-    background: #fff;
+    background: var(--card);
     color: var(--brand);
     font-size: 12px;
     border: 1px solid var(--line);
@@ -959,7 +959,7 @@ function thirdParty(name: string) {
     height: 16px;
     border-radius: 5px;
     border: 1px solid #D1D1D6;
-    background: #fff;
+    background: var(--card);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -1204,7 +1204,7 @@ function thirdParty(name: string) {
     .form-side {
         padding: 28px 22px 24px;
         gap: 16px;
-        background: #fff;
+        background: var(--card);
     }
 
     .form-card {

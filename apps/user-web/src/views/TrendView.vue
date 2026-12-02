@@ -418,7 +418,7 @@ onMounted(load)
 }
 
 .period-tab.active {
-    background: #fff;
+    background: var(--card);
     color: var(--ink);
     font-weight: 600;
 }
@@ -439,7 +439,7 @@ onMounted(load)
     height: 32px;
     padding: 0 16px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
     font-size: 12px;

@@ -254,7 +254,7 @@ onMounted(load)
     height: 32px;
     padding: 0 16px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
     font-size: 12px;
@@ -291,7 +291,7 @@ onMounted(load)
     padding: 0 10px 0 12px;
     border-radius: 999px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     gap: 8px;
@@ -324,7 +324,7 @@ onMounted(load)
     padding: 0 12px;
     border-radius: 999px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     gap: 6px;

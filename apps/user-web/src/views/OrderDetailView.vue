@@ -726,7 +726,7 @@ onMounted(load)
 
 .dialog {
     width: 480px;
-    background: #fff;
+    background: var(--card);
     border-radius: 18px;
     padding: 24px;
     box-shadow: var(--shadow-float);
@@ -771,7 +771,7 @@ onMounted(load)
     padding: 0 12px;
     border-radius: 999px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink-2);
     font-size: 11px;
 }

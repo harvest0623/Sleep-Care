@@ -8,14 +8,21 @@
                 :x2="width - padRight"
                 :y1="grid.y"
                 :y2="grid.y"
-                :stroke="grid.dashed ? '#C7C7CC' : '#F2F2F7'"
+                :style="{ stroke: grid.dashed ? 'var(--muted-2)' : 'var(--line-2)' }"
                 :stroke-dasharray="grid.dashed ? '4 4' : undefined"
                 stroke-width="1"
             />
             <path :d="areaPath" fill="url(#areaGradient)" stroke="none" />
             <path :d="linePath" fill="none" stroke="#5E5CE6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
             <g v-for="(point, index) in points" :key="`p-${index}`">
-                <circle :cx="point.x" :cy="point.y" :r="hoverIndex === index ? 6 : 4.5" fill="#fff" stroke="#5E5CE6" stroke-width="2" />
+                <circle
+                    :cx="point.x"
+                    :cy="point.y"
+                    :r="hoverIndex === index ? 6 : 4.5"
+                    style="fill: var(--card)"
+                    stroke="#5E5CE6"
+                    stroke-width="2"
+                />
             </g>
             <defs>
                 <linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1">
@@ -159,7 +166,7 @@ const tooltipTop = computed(() => (hoverIndex.value >= 0 ? points.value[hoverInd
     height: 26px;
     border-radius: 6px;
     background: var(--ink);
-    color: #fff;
+    color: var(--card);
     font-size: 11px;
     font-weight: 600;
     display: flex;

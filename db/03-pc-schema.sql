@@ -418,3 +418,28 @@ CREATE TABLE IF NOT EXISTS help_faq (
     sort            INT             NOT NULL DEFAULT 0,
     PRIMARY KEY (id)
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4 COMMENT = '帮助中心问答';
+
+-- 晨间状态打卡
+CREATE TABLE IF NOT EXISTS morning_checkin (
+    id              BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '主键',
+    user_id         BIGINT UNSIGNED NOT NULL COMMENT '用户 ID',
+    checkin_date    DATE            NOT NULL COMMENT '打卡日期',
+    energy          TINYINT         NOT NULL DEFAULT 3 COMMENT '精神度 1-5',
+    mood            TINYINT         NOT NULL DEFAULT 3 COMMENT '心情 1-5',
+    note            VARCHAR(255)             DEFAULT NULL COMMENT '备注',
+    created_at      DATETIME        NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at      DATETIME        NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    UNIQUE KEY uk_morning_user_date (user_id, checkin_date)
+) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4 COMMENT = '晨间状态打卡';
+
+-- 睡前仪式打卡
+CREATE TABLE IF NOT EXISTS bedtime_ritual_checkin (
+    id              BIGINT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '主键',
+    user_id         BIGINT UNSIGNED NOT NULL COMMENT '用户 ID',
+    checkin_date    DATE            NOT NULL COMMENT '打卡日期',
+    ritual_key      VARCHAR(40)     NOT NULL COMMENT '仪式标识',
+    created_at      DATETIME        NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    UNIQUE KEY uk_ritual_user_date_key (user_id, checkin_date, ritual_key)
+) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4 COMMENT = '睡前仪式打卡';

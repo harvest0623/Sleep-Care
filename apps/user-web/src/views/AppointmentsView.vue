@@ -440,7 +440,7 @@ onMounted(load)
     height: 32px;
     padding: 0 16px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
     font-size: 12px;
@@ -723,7 +723,7 @@ onMounted(load)
     width: 560px;
     max-height: 86vh;
     overflow-y: auto;
-    background: #fff;
+    background: var(--card);
     border-radius: 18px;
     padding: 24px;
     box-shadow: var(--shadow-float);
@@ -795,7 +795,7 @@ onMounted(load)
     padding: 8px 4px;
     border-radius: 10px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
 }
 
 .date-chip span {
@@ -833,7 +833,7 @@ onMounted(load)
     height: 36px;
     border-radius: 9px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink-2);
     font-size: 12px;
 }

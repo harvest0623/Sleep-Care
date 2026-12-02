@@ -258,7 +258,7 @@ onMounted(load)
     height: 32px;
     padding: 0 12px;
     border-radius: 9px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
     font-size: 12px;

@@ -303,7 +303,7 @@ onMounted(load)
     height: 34px;
     border-radius: 10px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink-2);
     display: flex;
     align-items: center;
@@ -586,7 +586,7 @@ onMounted(load)
 
 .input-box:focus-within {
     border-color: var(--brand);
-    background: #fff;
+    background: var(--card);
 }
 
 .chat-input {

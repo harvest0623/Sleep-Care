@@ -60,6 +60,13 @@
                         <AppIcon name="help" :size="17" />
                         <span>帮助</span>
                     </button>
+                    <button
+                        class="theme-toggle"
+                        :title="theme === 'dark' ? '切换到浅色模式' : '切换到深色模式'"
+                        @click="toggleTheme"
+                    >
+                        <AppIcon :name="theme === 'dark' ? 'sun' : 'moon'" :size="16" />
+                    </button>
                     <button class="bell" @click="router.push('/messages')">
                         <AppIcon name="bell" :size="16" />
                         <span v-if="unread > 0" class="bell-dot">{{ unread > 9 ? '9+' : unread }}</span>
@@ -195,6 +202,19 @@ const searchInput = ref<HTMLInputElement>()
 const keyword = ref('')
 const results = ref<any[]>([])
 const searched = ref(false)
+const theme = ref<'light' | 'dark'>(
+    document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'
+)
+
+function toggleTheme() {
+    theme.value = theme.value === 'dark' ? 'light' : 'dark'
+    document.documentElement.setAttribute('data-theme', theme.value)
+    try {
+        localStorage.setItem('sleep.theme', theme.value)
+    } catch (error) {
+        // 忽略隐私模式下的存储异常
+    }
+}
 
 const nickname = computed(() => store.user?.nickname || readUser()?.nickname || '小夜猫')
 const initial = computed(() => nickname.value.slice(-2, -1) || nickname.value.slice(0, 1))
@@ -284,13 +304,14 @@ onBeforeUnmount(() => {
 .sidebar {
     width: var(--sidebar-width);
     flex-shrink: 0;
-    background: #fff;
+    background: var(--card);
     border-right: 1px solid var(--line);
     padding: 20px 12px 24px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     overflow-y: auto;
+    transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .brand {
@@ -412,13 +433,14 @@ onBeforeUnmount(() => {
 .topbar {
     height: var(--topbar-height);
     flex-shrink: 0;
-    background: #fff;
+    background: var(--card);
     border-bottom: 1px solid var(--line);
     padding: 0 32px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 24px;
+    transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .topbar-left {
@@ -470,7 +492,7 @@ onBeforeUnmount(() => {
     display: inline-flex;
     align-items: center;
     border-radius: 5px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--muted-2);
     font-size: 10px;
@@ -494,6 +516,24 @@ onBeforeUnmount(() => {
 
 .help-link:hover {
     color: var(--ink);
+}
+
+.theme-toggle {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink);
+    transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--brand-soft);
+    color: var(--brand);
+    transform: rotate(-12deg);
 }
 
 .bell {
@@ -523,7 +563,7 @@ onBeforeUnmount(() => {
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 2px solid #fff;
+    border: 2px solid var(--card);
 }
 
 .user-area {
@@ -554,7 +594,7 @@ onBeforeUnmount(() => {
     right: 0;
     width: 176px;
     padding: 6px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     border-radius: 12px;
     box-shadow: var(--shadow-float);
@@ -626,7 +666,7 @@ onBeforeUnmount(() => {
 .search-panel {
     width: 640px;
     max-height: 540px;
-    background: #fff;
+    background: var(--card);
     border-radius: 18px;
     box-shadow: var(--shadow-float);
     overflow: hidden;

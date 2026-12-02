@@ -477,7 +477,7 @@ onBeforeUnmount(() => {
     display: block;
     height: 100%;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
 }
 
 .time-row {

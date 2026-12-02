@@ -668,7 +668,7 @@ onMounted(load)
     width: 146px;
     height: 146px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1307,7 +1307,7 @@ onMounted(load)
     max-height: 78vh;
     display: flex;
     flex-direction: column;
-    background: #fff;
+    background: var(--card);
     border-radius: 18px;
     padding: 24px;
     box-shadow: var(--shadow-float);

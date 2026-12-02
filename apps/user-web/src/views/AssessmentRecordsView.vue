@@ -298,7 +298,7 @@ onMounted(load)
     height: 32px;
     padding: 0 16px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
     font-size: 12px;
@@ -385,7 +385,7 @@ onMounted(load)
     width: 8px;
     height: 8px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 2px solid var(--brand);
     display: inline-block;
 }

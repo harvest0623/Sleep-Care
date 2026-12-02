@@ -8,6 +8,14 @@ body,
     height: 100%;
 }
 
+html {
+    color-scheme: light;
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+}
+
 body {
     margin: 0;
     font-family: var(--font);
@@ -16,6 +24,7 @@ body {
     -webkit-font-smoothing: antialiased;
     font-size: 14px;
     line-height: 1.45;
+    transition: background 0.25s ease, color 0.25s ease;
 }
 
 button,
@@ -59,7 +68,7 @@ p {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #DCDCE2;
+    background: var(--muted-2);
     border-radius: 999px;
 }
 
@@ -172,7 +181,7 @@ p {
 }
 
 .btn-ghost {
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
 }
@@ -215,7 +224,7 @@ p {
     height: 30px;
     padding: 0 14px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink-2);
     font-size: 12px;
@@ -271,7 +280,7 @@ p {
 
 .input:focus {
     border-color: var(--brand);
-    background: #fff;
+    background: var(--card);
 }
 
 .input::placeholder {
@@ -393,7 +402,7 @@ textarea.input {
 }
 
 .skeleton {
-    background: linear-gradient(90deg, #F2F2F7 25%, #F8F8FB 37%, #F2F2F7 63%);
+    background: linear-gradient(90deg, var(--fill) 25%, var(--fill-2) 37%, var(--fill) 63%);
     background-size: 400% 100%;
     animation: shimmer 1.4s ease infinite;
     border-radius: 8px;

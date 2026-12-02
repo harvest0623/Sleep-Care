@@ -521,7 +521,7 @@ onMounted(() => load())
 
 .comment-input:focus {
     border-color: var(--brand);
-    background: #fff;
+    background: var(--card);
 }
 
 .send-btn {

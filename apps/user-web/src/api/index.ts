@@ -100,3 +100,9 @@ export const profileApi = {
     get: () => http.get('/pc/profile'),
     update: (data: Record<string, unknown>) => http.put('/pc/profile', data)
 }
+
+export const workspaceApi = {
+    morningCheckin: (data: { energy: number; mood: number; note?: string }) =>
+        http.post('/pc/workspace/morning-checkin', data),
+    toggleRitual: (key: string) => http.post(`/pc/workspace/rituals/${key}/toggle`)
+}

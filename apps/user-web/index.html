@@ -4,6 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>夜栖 · 睡眠管理空间</title>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('sleep.theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = saved || (prefersDark ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (error) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
     <link rel="stylesheet" href="https://at.alicdn.com/t/c/font_5258003_ccqcnp67n8g.css" />
 </head>
 <body>

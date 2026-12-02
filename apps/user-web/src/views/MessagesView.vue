@@ -362,7 +362,7 @@ onMounted(() => fetchList(''))
     height: 32px;
     padding: 0 14px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     color: var(--ink);
     font-size: 12px;
@@ -511,7 +511,7 @@ onMounted(() => fetchList(''))
     padding: 0 12px;
     border-radius: 8px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     color: var(--ink);
     font-size: 11px;
 }

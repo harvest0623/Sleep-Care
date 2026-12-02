@@ -207,7 +207,7 @@ onMounted(load)
     height: 36px;
     padding: 0 12px;
     border-radius: 10px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     display: flex;
     align-items: center;

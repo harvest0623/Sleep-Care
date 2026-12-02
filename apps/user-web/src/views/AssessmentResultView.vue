@@ -300,7 +300,7 @@ onMounted(load)
     width: 164px;
     height: 164px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     display: flex;
     flex-direction: column;
     align-items: center;

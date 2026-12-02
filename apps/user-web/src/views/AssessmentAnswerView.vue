@@ -288,7 +288,7 @@ onMounted(load)
     width: 32px;
     height: 32px;
     border-radius: 999px;
-    background: #fff;
+    background: var(--card);
     border: 1px solid var(--line);
     display: flex;
     align-items: center;
@@ -418,7 +418,7 @@ onMounted(load)
     padding: 0 20px;
     border-radius: 14px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     gap: 16px;
@@ -440,7 +440,7 @@ onMounted(load)
     height: 18px;
     border-radius: 999px;
     border: 1px solid var(--muted-2);
-    background: #fff;
+    background: var(--card);
     flex-shrink: 0;
     box-sizing: border-box;
 }
@@ -666,7 +666,7 @@ onMounted(load)
 
 .dialog {
     width: 420px;
-    background: #fff;
+    background: var(--card);
     border-radius: 18px;
     padding: 24px;
     box-shadow: var(--shadow-float);

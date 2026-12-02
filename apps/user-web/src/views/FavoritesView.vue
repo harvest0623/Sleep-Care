@@ -507,7 +507,7 @@ onMounted(() => load(''))
     height: 16px;
     border-radius: 5px;
     border: 1px solid var(--muted-2);
-    background: #fff;
+    background: var(--card);
     display: flex;
     align-items: center;
     justify-content: center;

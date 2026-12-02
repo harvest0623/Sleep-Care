@@ -1,7 +1,14 @@
 <template>
     <div class="ring" :style="{ width: `${size}px`, height: `${size}px` }">
         <svg :width="size" :height="size" :viewBox="`0 0 ${size} ${size}`">
-            <circle :cx="size / 2" :cy="size / 2" :r="radius" fill="none" stroke="#F2F2F7" :stroke-width="stroke" />
+            <circle
+                :cx="size / 2"
+                :cy="size / 2"
+                :r="radius"
+                fill="none"
+                style="stroke: var(--line-2)"
+                :stroke-width="stroke"
+            />
             <circle
                 :cx="size / 2"
                 :cy="size / 2"
@@ -13,10 +20,11 @@
                 :stroke-dasharray="circumference"
                 :stroke-dashoffset="offset"
                 :transform="`rotate(-90 ${size / 2} ${size / 2})`"
+                class="ring-progress"
             />
         </svg>
         <div class="ring-center">
-            <strong :style="{ fontSize: `${Math.round(size / 4.1)}px`, color: valueColor }">{{ value }}</strong>
+            <strong :style="{ fontSize: `${Math.round(size / 4.1)}px`, color: centerColor }">{{ value }}</strong>
             <span>睡眠评分</span>
         </div>
     </div>
@@ -33,12 +41,13 @@ const props = withDefaults(
         color?: string
         valueColor?: string
     }>(),
-    { size: 156, stroke: 10, color: '#5E5CE6', valueColor: '#1D1D1F' }
+    { size: 156, stroke: 10, color: '#5E5CE6' }
 )
 
 const radius = computed(() => (props.size - props.stroke) / 2)
 const circumference = computed(() => 2 * Math.PI * radius.value)
 const offset = computed(() => circumference.value * (1 - Math.min(100, Math.max(0, props.value)) / 100))
+const centerColor = computed(() => props.valueColor || 'var(--ink)')
 </script>
 
 <style scoped>
