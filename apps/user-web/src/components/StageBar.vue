@@ -25,10 +25,10 @@ const props = withDefaults(
 const segments = computed(() => {
     const total = Math.max(1, props.deep + props.light + props.rem + props.awake)
     return [
-        { name: '深睡', color: '#3C3A8F', percent: (props.deep / total) * 100 },
-        { name: '浅睡', color: '#7A78E8', percent: (props.light / total) * 100 },
-        { name: 'REM', color: '#B9B8F5', percent: (props.rem / total) * 100 },
-        { name: '清醒', color: '#E5E5EA', percent: (props.awake / total) * 100 }
+        { name: '深睡', color: 'var(--deep)', percent: (props.deep / total) * 100 },
+        { name: '浅睡', color: 'var(--light)', percent: (props.light / total) * 100 },
+        { name: 'REM', color: 'var(--rem)', percent: (props.rem / total) * 100 },
+        { name: '清醒', color: 'var(--awake)', percent: (props.awake / total) * 100 }
     ]
 })
 </script>

@@ -13,20 +13,19 @@
                         :x2="width"
                         :y1="line"
                         :y2="line"
-                        :stroke="line === targetY ? '#C7C7CC' : '#F2F2F7'"
+                        :style="{ stroke: line === targetY ? 'var(--muted-2)' : 'var(--line-2)' }"
                         :stroke-dasharray="line === targetY ? '5 5' : undefined"
                         stroke-width="1"
                     />
-                    <path :d="prevPath" fill="none" stroke="#D1D1D6" stroke-width="2" stroke-linejoin="round" />
+                    <path :d="prevPath" fill="none" style="stroke: var(--muted-2)" stroke-width="2" stroke-linejoin="round" />
                     <path :d="areaPath" fill="url(#trendGradient)" stroke="none" />
-                    <path :d="linePath" fill="none" stroke="#5E5CE6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+                    <path :d="linePath" fill="none" style="stroke: var(--brand)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
                     <g v-for="(point, index) in points" :key="index">
                         <circle
                             :cx="point.x"
                             :cy="point.y"
                             :r="activeIndex === index ? 6 : showDots ? 4 : 2"
-                            fill="#fff"
-                            stroke="#5E5CE6"
+                            style="fill: var(--card); stroke: var(--brand)"
                             :stroke-width="activeIndex === index ? 3 : 2"
                         />
                     </g>
@@ -36,14 +35,14 @@
                         :x2="points[activeIndex]?.x"
                         :y1="0"
                         :y2="height"
-                        stroke="#5E5CE6"
+                        style="stroke: var(--brand)"
                         stroke-width="1"
                         stroke-dasharray="3 3"
                     />
                     <defs>
                         <linearGradient id="trendGradient" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.12" />
-                            <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0" />
+                            <stop offset="0%" style="stop-color: var(--brand)" stop-opacity="0.16" />
+                            <stop offset="100%" style="stop-color: var(--brand)" stop-opacity="0" />
                         </linearGradient>
                     </defs>
                 </svg>
@@ -219,7 +218,7 @@ function showLabel(index: number) {
     height: 40px;
     border-radius: 8px;
     background: var(--ink);
-    color: #fff;
+    color: var(--bg);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -236,7 +235,7 @@ function showLabel(index: number) {
 
 .tooltip span {
     font-size: 9px;
-    color: #C7C7CC;
+    color: var(--muted-2);
 }
 
 .x-axis {
