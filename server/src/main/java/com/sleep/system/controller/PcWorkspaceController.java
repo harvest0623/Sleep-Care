@@ -3,6 +3,7 @@ package com.sleep.system.controller;
 import com.sleep.system.common.Result;
 import com.sleep.system.service.WorkspaceService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -22,6 +23,11 @@ public class PcWorkspaceController {
     private final WorkspaceService workspaceService;
 
     public record MorningBody(Integer energy, Integer mood, String note) {
+    }
+
+    @GetMapping("/rituals")
+    public Result<Map<String, Object>> rituals() {
+        return Result.success(workspaceService.rituals());
     }
 
     @PostMapping("/morning-checkin")

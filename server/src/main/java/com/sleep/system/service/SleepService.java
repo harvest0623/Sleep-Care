@@ -4,8 +4,10 @@ import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.sleep.system.common.BusinessException;
 import com.sleep.system.common.UserContext;
 import com.sleep.system.entity.AppUser;
+import com.sleep.system.entity.MorningCheckin;
 import com.sleep.system.entity.SleepRecord;
 import com.sleep.system.mapper.AppUserMapper;
+import com.sleep.system.mapper.MorningCheckinMapper;
 import com.sleep.system.mapper.SleepRecordMapper;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -37,6 +39,8 @@ public class SleepService {
     private final SleepRecordMapper recordMapper;
 
     private final AppUserMapper userMapper;
+
+    private final MorningCheckinMapper morningCheckinMapper;
 
     public List<SleepRecord> recordsOf(Long userId) {
         return recordMapper.selectList(new LambdaQueryWrapper<SleepRecord>()
@@ -96,6 +100,7 @@ public class SleepService {
         result.put("date", target.format(DATE_FMT));
         result.put("dateLabel", dateLabel(target));
         result.put("record", record == null ? null : toVO(record));
+        result.put("morningCheckin", morningCheckinOn(target.plusDays(1)));
         if (record != null) {
             result.put("tips", buildTips(record));
             SleepRecord previous = recordMapper.selectOne(new LambdaQueryWrapper<SleepRecord>()
@@ -106,6 +111,24 @@ public class SleepService {
             result.put("previous", previous == null ? null : toVO(previous));
         }
         return result;
+    }
+
+    /**
+     * 指定日期的晨间状态打卡，用于日报的「次晨状态」联动
+     */
+    private Map<String, Object> morningCheckinOn(LocalDate date) {
+        MorningCheckin checkin = morningCheckinMapper.selectOne(new LambdaQueryWrapper<MorningCheckin>()
+                .eq(MorningCheckin::getUserId, UserContext.requireUserId())
+                .eq(MorningCheckin::getCheckinDate, date));
+        if (checkin == null) {
+            return null;
+        }
+        Map<String, Object> vo = new LinkedHashMap<>();
+        vo.put("date", checkin.getCheckinDate().format(DATE_FMT));
+        vo.put("energy", checkin.getEnergy());
+        vo.put("mood", checkin.getMood());
+        vo.put("note", checkin.getNote());
+        return vo;
     }
 
     public List<Map<String, Object>> trend(int days) {

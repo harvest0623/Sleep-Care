@@ -102,6 +102,7 @@ export const profileApi = {
 }
 
 export const workspaceApi = {
+    rituals: () => http.get('/pc/workspace/rituals'),
     morningCheckin: (data: { energy: number; mood: number; note?: string }) =>
         http.post('/pc/workspace/morning-checkin', data),
     toggleRitual: (key: string) => http.post(`/pc/workspace/rituals/${key}/toggle`)

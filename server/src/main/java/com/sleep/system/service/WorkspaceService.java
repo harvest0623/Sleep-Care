@@ -421,7 +421,7 @@ public class WorkspaceService {
         return list;
     }
 
-    private Map<String, Object> rituals() {
+    public Map<String, Object> rituals() {
         LocalDate today = LocalDate.now();
         Set<String> doneKeys = ritualCheckinMapper.selectList(new LambdaQueryWrapper<BedtimeRitualCheckin>()
                         .eq(BedtimeRitualCheckin::getUserId, UserContext.requireUserId())
