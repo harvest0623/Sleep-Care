@@ -210,6 +210,23 @@
                         <span>最佳 {{ efficiencyBest }}%</span>
                     </div>
                 </section>
+
+                <section class="card goal-card">
+                    <div class="rail-head">
+                        <span class="card-caption">睡眠目标</span>
+                        <span class="rail-sub">近 7 晚</span>
+                    </div>
+                    <div class="goal-list">
+                        <div v-for="goal in sleepGoals" :key="goal.name" class="goal-row">
+                            <div class="goal-top">
+                                <span>{{ goal.name }}</span>
+                                <b>{{ goal.hit }}/{{ goal.total }}</b>
+                            </div>
+                            <div class="goal-track"><span :style="{ width: `${goal.percent}%` }" /></div>
+                            <em>{{ goal.hint }}</em>
+                        </div>
+                    </div>
+                </section>
             </aside>
 
             <main class="main-col">
@@ -417,12 +434,61 @@
                             <span class="col-eval" :style="{ color: row.color }">{{ row.evalText }}</span>
                         </div>
                     </section>
+
+                    <section class="card trend-card">
+                        <div class="section-head">
+                            <span class="card-caption">近 7 晚评分趋势</span>
+                            <button class="link" @click="router.push('/sleep/trend')">
+                                趋势分析<AppIcon name="right" :size="13" />
+                            </button>
+                        </div>
+                        <div class="trend-chart">
+                            <svg viewBox="0 0 640 150" class="trend-svg" role="img" aria-label="近 7 晚睡眠评分趋势">
+                                <defs>
+                                    <linearGradient id="trendFill" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#7a78e8" stop-opacity="0.35" />
+                                        <stop offset="100%" stop-color="#7a78e8" stop-opacity="0" />
+                                    </linearGradient>
+                                </defs>
+                                <line x1="18" y1="120" x2="622" y2="120" class="trend-axis" />
+                                <path :d="trendArea" fill="url(#trendFill)" />
+                                <path :d="trendLine" class="trend-line" />
+                                <g v-for="point in trendPoints" :key="point.date">
+                                    <template v-if="point.has">
+                                        <circle :cx="point.x" :cy="point.y" r="4" class="trend-dot" />
+                                        <text :x="point.x" :y="point.y - 10" text-anchor="middle" class="trend-value">{{ point.score }}</text>
+                                    </template>
+                                    <text :x="point.x" y="140" text-anchor="middle" class="trend-label">{{ point.label }}</text>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="trend-foot">
+                            <span>周均 <b>{{ weeklyOverview.avgScore }}</b> 分</span>
+                            <span>最高 <b>{{ trendSummary.best }}</b> 分</span>
+                            <span>最低 <b>{{ trendSummary.worst }}</b> 分</span>
+                        </div>
+                    </section>
                 </template>
 
                 <section v-else class="card empty-card">
-                    <AppIcon name="moon" :size="30" class="muted-2" />
-                    <p>这一天还没有睡眠记录</p>
-                    <button class="btn btn-primary" @click="editRecord">补录这一晚</button>
+                    <span class="empty-orb"><AppIcon name="moon" :size="24" /></span>
+                    <h3>这一天还没有睡眠记录</h3>
+                    <p>可能昨晚没有佩戴手环，或者数据还没同步。补录入睡与起床时间，同样能生成完整的睡眠日报。</p>
+                    <div class="empty-actions">
+                        <button class="btn btn-primary" @click="editRecord">补录这一晚</button>
+                        <button
+                            v-if="latestDate && latestDate !== currentDate"
+                            class="btn btn-ghost"
+                            @click="selectDate(latestDate)"
+                        >
+                            查看最近一晚
+                        </button>
+                    </div>
+                    <div class="empty-tips">
+                        <div><AppIcon name="clock" :size="13" /><span>睡眠时长与阶段</span></div>
+                        <div><AppIcon name="chart" :size="13" /><span>评分构成与趋势</span></div>
+                        <div><AppIcon name="sparkle" :size="13" /><span>个性化睡眠建议</span></div>
+                    </div>
                 </section>
             </main>
 
@@ -1027,6 +1093,73 @@ const rhythm = computed(() => {
 
 const bedStdPercent = computed(() => Math.min(100, Math.max(6, (bedStd.value / 120) * 100)))
 
+const sleepGoals = computed(() => {
+    const valid = window7.value.filter((item) => item.score > 0)
+    const total = valid.length
+    const percent = (hit: number) => (total ? Math.round((hit * 100) / total) : 0)
+    const durationHit = valid.filter((item) => item.hours >= 7).length
+    const deepHit = valid.filter((item) => (item.deepRate || 0) >= 20).length
+    const bedHit = valid.filter((item) => item.bedTime && clockMinutes(item.bedTime) <= 23 * 60 + 30).length
+    return [
+        { name: '时长 ≥ 7 小时', hit: durationHit, total, percent: percent(durationHit), hint: '整晚睡眠达到 7 小时' },
+        { name: '深睡 ≥ 20%', hit: deepHit, total, percent: percent(deepHit), hint: '深睡处于理想区间' },
+        { name: '23:30 前入睡', hit: bedHit, total, percent: percent(bedHit), hint: '稳定就寝有助节律' }
+    ]
+})
+
+const trendPoints = computed(() => {
+    if (!currentDate.value) return []
+    const items = nights.value
+    const width = 640
+    const height = 150
+    const padX = 18
+    const padTop = 20
+    const innerW = width - padX * 2
+    const innerH = 120 - padTop
+    const scores = items.filter((item) => item.score > 0).map((item) => item.score)
+    const min = scores.length ? Math.max(0, Math.min(...scores) - 6) : 0
+    const max = scores.length ? Math.min(100, Math.max(...scores) + 6) : 100
+    const span = Math.max(1, max - min)
+    return items.map((item, index) => {
+        const date = parseDate(item.date)
+        return {
+            date: item.date,
+            score: item.score,
+            has: item.score > 0,
+            x: Math.round(padX + (innerW * index) / Math.max(1, items.length - 1)),
+            y: Math.round(padTop + innerH - (item.score ? ((item.score - min) / span) * innerH : 0)),
+            label: `${date.getMonth() + 1}/${date.getDate()}`
+        }
+    })
+})
+
+const trendLine = computed(() => {
+    const points = trendPoints.value.filter((point) => point.has)
+    return points.map((point, index) => `${index === 0 ? 'M' : 'L'}${point.x},${point.y}`).join(' ')
+})
+
+const trendArea = computed(() => {
+    const points = trendPoints.value.filter((point) => point.has)
+    if (!points.length) return ''
+    return `${trendLine.value} L${points[points.length - 1].x},120 L${points[0].x},120 Z`
+})
+
+const trendSummary = computed(() => {
+    const valid = window7.value.filter((item) => item.score > 0)
+    return {
+        best: valid.length ? Math.max(...valid.map((item) => item.score)) : 0,
+        worst: valid.length ? Math.min(...valid.map((item) => item.score)) : 0
+    }
+})
+
+const latestDate = computed(() =>
+    allRecords.value
+        .filter((item) => item.score > 0 && item.date <= todayString())
+        .map((item) => item.date)
+        .sort()
+        .pop() || ''
+)
+
 const monthStats = computed(() => {
     if (!currentDate.value) return { count: 0, avgScore: 0, streak: 0, best: null as any }
     const end = parseDate(currentDate.value)
@@ -1185,12 +1318,7 @@ function shift(delta: number) {
 }
 
 function goLatest() {
-    const latest = allRecords.value
-        .filter((item) => item.score > 0)
-        .map((item) => item.date)
-        .sort()
-        .pop()
-    selectDate(latest || todayString())
+    selectDate(latestDate.value || todayString())
 }
 
 function selectDate(date: string) {
@@ -1249,8 +1377,15 @@ async function load() {
     }
 }
 
-onMounted(() => {
-    currentDate.value = (route.query.date as string) || todayString()
+onMounted(async () => {
+    const queryDate = route.query.date as string
+    if (queryDate) {
+        currentDate.value = queryDate
+    } else {
+        const records = await sleepApi.records().catch(() => [])
+        allRecords.value = records || []
+        currentDate.value = latestDate.value || todayString()
+    }
     load()
     nowTimer = window.setInterval(() => {
         nowTick.value = Date.now()
@@ -1685,6 +1820,7 @@ watch(
     display: grid;
     grid-template-columns: repeat(7, 1fr);
     gap: 4px;
+    max-width: 196px;
 }
 
 .heat-cell {
@@ -1794,8 +1930,9 @@ watch(
 .best-night {
     width: 100%;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 6px;
+    gap: 2px 6px;
     margin-top: 10px;
     padding: 9px 10px;
     border-radius: 10px;
@@ -1808,9 +1945,9 @@ watch(
 }
 
 .best-label {
+    flex: 0 0 100%;
     color: var(--brand);
     font-size: 10px;
-    flex-shrink: 0;
 }
 
 .best-main {
@@ -1819,8 +1956,6 @@ watch(
     font-size: 11px;
     font-weight: 600;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
 
 .rhythm-tag {
@@ -1963,6 +2098,120 @@ watch(
     border-top: 1px solid var(--line-2);
     color: var(--muted);
     font-size: 10px;
+}
+
+.goal-card {
+    padding: 16px;
+    border-radius: 18px;
+}
+
+.goal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.goal-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+}
+
+.goal-top span {
+    color: var(--muted);
+}
+
+.goal-top b {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.goal-track {
+    height: 5px;
+    margin-top: 6px;
+    border-radius: 999px;
+    background: var(--fill);
+    overflow: hidden;
+}
+
+.goal-track span {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #8583ec, #5e5ce6);
+}
+
+.goal-row em {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted-2);
+    font-size: 9px;
+    font-style: normal;
+}
+
+.trend-card {
+    padding: 20px 24px;
+    border-radius: 18px;
+}
+
+.trend-chart {
+    margin-top: 8px;
+}
+
+.trend-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.trend-axis {
+    stroke: var(--line);
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+}
+
+.trend-line {
+    fill: none;
+    stroke: #7a78e8;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.trend-dot {
+    fill: var(--card);
+    stroke: #5e5ce6;
+    stroke-width: 2.5;
+}
+
+.trend-value {
+    fill: var(--ink-2);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.trend-label {
+    fill: var(--muted-2);
+    font-size: 9px;
+}
+
+.trend-foot {
+    display: flex;
+    gap: 24px;
+    margin-top: 6px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line-2);
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.trend-foot b {
+    margin: 0 2px;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
 }
 
 /* ---------- 评分构成 ---------- */
@@ -2827,13 +3076,68 @@ watch(
 }
 
 .empty-card {
-    padding: 56px;
+    min-height: 360px;
+    padding: 48px 40px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    justify-content: center;
+    text-align: center;
+}
+
+.empty-orb {
+    width: 52px;
+    height: 52px;
+    border-radius: 999px;
+    background: var(--brand-soft);
+    color: var(--brand);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.empty-card h3 {
+    margin-top: 16px;
+    color: var(--ink);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.empty-card p {
+    max-width: 380px;
+    margin-top: 8px;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.empty-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.empty-tips {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 24px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line-2);
+}
+
+.empty-tips > div {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.empty-tips svg {
+    color: var(--brand);
 }
 
 /* ---------- 分享弹窗 ---------- */
