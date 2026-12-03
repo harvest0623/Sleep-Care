@@ -173,7 +173,7 @@
                         v-for="sound in sounds"
                         :key="sound.id"
                         class="sound-row"
-                        @click="router.push(`/player/${sound.id}`)"
+                        @click="router.push(`/player/${sound.id}?play=1`)"
                     >
                         <span class="sound-cover" :style="{ background: sound.coverColor }">
                             <AppIcon name="wave" :size="15" />

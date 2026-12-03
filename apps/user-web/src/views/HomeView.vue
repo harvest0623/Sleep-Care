@@ -794,7 +794,7 @@
                             </div>
                             <span class="muted" style="font-size: 11px">{{ data.continueListening.playedLabel }}</span>
                         </div>
-                        <button class="continue-item" @click="router.push(`/player/${data.continueListening.id}`)">
+                        <button class="continue-item" @click="router.push(`/player/${data.continueListening.id}?play=1`)">
                             <span class="continue-cover" :style="{ background: data.continueListening.coverColor }">
                                 <AppIcon name="wave" :size="20" />
                             </span>
@@ -1765,7 +1765,7 @@ async function checkinNext() {
 
 function startSleep() {
     const first = recommends.value.find((item: any) => item.resultType === 'sound')
-    router.push(first ? `/player/${first.id}` : '/sounds')
+    router.push(first ? `/player/${first.id}?play=1` : '/sounds')
 }
 
 function refreshRecommend() {
@@ -1775,7 +1775,7 @@ function refreshRecommend() {
 
 function openRecommend(item: any) {
     if (item.resultType === 'sound') {
-        router.push(`/player/${item.id}`)
+        router.push(`/player/${item.id}?play=1`)
     } else {
         router.push(`/articles/${item.id}`)
     }

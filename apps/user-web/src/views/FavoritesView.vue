@@ -127,7 +127,7 @@
                         v-for="sound in playHistory.slice(0, 6)"
                         :key="sound.id"
                         class="history-row"
-                        @click="router.push(`/player/${sound.id}`)"
+                        @click="router.push(`/player/${sound.id}?play=1`)"
                     >
                         <span class="history-cover" :style="{ background: sound.coverColor }">
                             <AppIcon name="wave" :size="14" />
@@ -231,7 +231,7 @@ function formatDate(value: string) {
 }
 
 function routeOf(item: any) {
-    if (item.type === 'sound') return `/player/${item.targetId}`
+    if (item.type === 'sound') return `/player/${item.targetId}?play=1`
     if (item.type === 'article') return `/articles/${item.targetId}`
     if (item.type === 'post') return `/posts/${item.targetId}`
     return ''

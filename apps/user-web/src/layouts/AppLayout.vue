@@ -258,7 +258,7 @@ function openResult(item: any) {
     keyword.value = ''
     results.value = []
     searched.value = false
-    router.push(item.resultType === 'sound' ? `/player/${item.id}` : `/articles/${item.id}`)
+    router.push(item.resultType === 'sound' ? `/player/${item.id}?play=1` : `/articles/${item.id}`)
 }
 
 function onKeydown(event: KeyboardEvent) {

@@ -569,7 +569,7 @@
                         <span class="card-caption">匹配音频</span>
                         <span class="rail-sub">根据昨晚睡眠推荐</span>
                     </div>
-                    <button v-for="sound in sounds" :key="sound.id" class="audio-item" @click="router.push(`/player/${sound.id}`)">
+                    <button v-for="sound in sounds" :key="sound.id" class="audio-item" @click="router.push(`/player/${sound.id}?play=1`)">
                         <span class="audio-cover" :style="{ background: sound.coverColor }">
                             <AppIcon name="wave" :size="16" />
                         </span>
